@@ -333,6 +333,30 @@
     ],
     "school": [
       {
+        "title": "Fake news, finance and AI: Everything government is changing in major curriculum overhaul",
+        "url": "https://www.independent.co.uk/news/uk/home-news/curriculum-reform-education-schools-lucy-powell-b3093532.html",
+        "summary": "The measure will be compulsory for primary schools, with secondary institutions given greater flexibility",
+        "source": "The Independent — Education",
+        "published": "2026-11-29T19:51:26+00:00",
+        "region": "europe",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures",
+        "url": "https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/",
+        "summary": "A sleek Minneapolis school district webpage markets a “districtwide effort to reimagine a district where every student thrives.” A Tucson, Arizona school district presentation promises that the community is “Reimagining Our Schools Together.” In Fort Worth, Texas, parents can read about how students will be afforded “Better Spaces. Greater Opportunities.” They are moving “Forward Together.” […]",
+        "source": "The 74 Million",
+        "published": "2026-11-29T17:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "Oklahoma Added Millions for Child Literacy. Schools Are Still Waiting for It.",
         "url": "https://www.the74million.org/article/oklahoma-added-millions-in-childrens-literacy-funding-schools-are-still-waiting-for-it/",
         "summary": "OKLAHOMA CITY — While ratcheting up pressure on third-grade reading scores, Oklahoma lawmakers more than doubled state funding for early literacy support, but public school leaders complain they’re still waiting to receive the money. District leaders said the timing of the $43.57 million Strong Readers Act funding, usually delivered in December or January, no longer […]",
@@ -351,6 +375,18 @@
         "source": "BBC — Education",
         "published": "2026-11-29T00:28:45+00:00",
         "region": "global",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "The Show Goes On for an Indiana High School Band in Macy’s Parade",
+        "url": "https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html",
+        "summary": "The Concord Marching Minutemen took a bus to New York City from Elkhart, Ind. They weren’t leaving until they got to play the Macy’s parade.",
+        "source": "New York Times — Education",
+        "published": "2026-11-28T18:47:24+00:00",
+        "region": "north_america",
         "streams": [
           "school"
         ],
@@ -663,18 +699,6 @@
         "summary": "The Providence School Board approved a nearly $200,000 separation package for outgoing Providence Public School District Superintendent Javier Montañez at its Wednesday night meeting. Montañez’s resignation — first announced on Oct. 30 and formally submitted in a Nov. 4 letter — took effect at the end of the day Wednesday. The separation comes about seven […]",
         "source": "The 74 Million",
         "published": "2026-11-22T17:30:00+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Opinion: If AI Does the Junior Work, How Will Young People Become Experienced?",
-        "url": "https://www.the74million.org/article/if-ai-does-the-junior-work-how-will-young-people-become-experienced/",
-        "summary": "I serve on a local school board and have spent my career in finance and strategy. Those are very different parts of my life, but lately they have led me to the same question: How do people develop judgment and experience if artificial intelligence starts doing more of the work through which beginners used to […]",
-        "source": "The 74 Million",
-        "published": "2026-11-22T11:30:00+00:00",
         "region": "north_america",
         "streams": [
           "school"
@@ -1093,6 +1117,174 @@
     ],
     "higher": [
       {
+        "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+        "summary": "Hongkongers will have to wait three to six months to welcome home the city’s first astronaut Lai Ka-ying upon her return to Earth on Monday morning, the South China Morning Post has learned, with an expert noting that she will need rehabilitation after half a year in space. Lai landed on Earth at 5.22am after spending the past six months on China’s Tiangong space station. “As I set foot on this familiar land again, my heart is filled with excitement and gratitude,” Lai said after emerging from...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:57:57+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "White House downplays security risk of Nvidia CEO Jensen Huang’s affair",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair",
+        "summary": "US President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced US computing chips getting into the wrong hands but stopped short of confirming that China now has access to the technology. White House economic adviser Kevin Hassett defended the administration’s actions on two television programmes on Sunday, seeking to minimise the possible ramifications of Trump ally Jensen Huang being reinstated as...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:21:20+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+        "summary": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines. In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump, who met on the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:00:14+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "The EU is in decline. Asia shouldn’t be celebrating",
+        "url": "https://www.scmp.com/opinion/world-opinion/article/3375989/eu-decline-asia-shouldnt-be-celebrating",
+        "summary": "Europe is losing its ability to shape its own future. That is the conclusion of two essays published last week, one from within the Western foreign-policy establishment and one from among its sharpest critics. Neither predicts a sudden collapse, but both describe something slower and arguably more serious. Asia should take note, and it should not be pleased. Writing in Foreign Affairs, Mujtaba Rahman, managing director for Europe at the political risk consultancy Eurasia Group, argues that the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T21:30:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+        "summary": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen. “Our armed forces carried out five specialised military operations,” Houthi military spokesman Yahya Saree posted on social media. He said the targets hit were a gas plant in the eastern governorate of al-Ahsa, a National Guard battalion in Saudi capital Riyadh, a petrol station in the Eastern Province, a radar in the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T21:08:43+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+        "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+        "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack. The Department for Work and Pensions, which pays out benefits to millions of people including retirees and those requiring welfare support, said in a statement that it had experienced “an attempt to gain unauthorised access to our systems”. No further details about the source of the attack were...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T20:51:21+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+        "summary": "Gadi Eisenkot, leader of Israel’s centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a governing coalition with parties seeking to oust the veteran premier following an inconclusive October 27 election, ‌political analysts have said. Sunday’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T19:20:02+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "France exhumes former labour minister’s body, reopens 47-year-old cold case",
+        "url": "https://www.scmp.com/news/world/europe/article/3376211/france-exhumes-former-labour-ministers-body-reopens-47-year-old-cold-case",
+        "summary": "The body of a French minister was exhumed this week for autopsy, reopening a nearly 50-year-old political cold case and raising hopes for his family who contest he committed suicide in 1979 by drowning. Robert Boulin’s body was exhumed on Thursday and the autopsy was carried out a day later, the national unit for unresolved crimes (PCSNE) said in a statement. “This is an important step, but there are several others under way in the investigation concerning Robert Boulin,” Didier Seban, the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:55:09+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Teenager dies in water slide accident at swimming pool in Germany",
+        "url": "https://www.scmp.com/news/world/europe/article/3376210/teenager-dies-water-slide-accident-swimming-pool-germany",
+        "summary": "A 14-year-old boy has died following an accident at a swimming pool in the town of Albstadt in the southwestern German state of Baden-Wurttemberg, police reported on Sunday. Two visitors found the boy lifeless inside a white-water slide on Saturday, the report said. He had been visiting the swimming pool along with a youth group. Efforts by paramedics and doctors failed to resuscitate the teenager. A helicopter was called to the scene. Psychologists provided support to members of the youth group...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:38:18+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+        "summary": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington Post was “patently false.” “To be clear, we have no evidence either internally or from the Pentagon that Starlink ‌was used by Iranian forces. Because it never happened,” the rocket-maker said in a post on X. The Washington Post reported on Saturday that SpaceX CEO Elon Musk...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:18:19+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Neutral Switzerland narrowly backs easing arms export rules",
+        "url": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
+        "summary": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms industry. “Today, the people approved the amendment to the War Materiel Act with 54.3 per cent of votes in favour. Voter turnout reached 48 per cent. The Federal Council [government] is pleased with this result,” Swiss President Guy Parmelin told a press conference in Bern. Christophe...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T17:44:31+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
+        "summary": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the first ever use of the sentence against a Palestinian. “The Military Prosecutor’s Office informed the family of the late Netanel Shukrun that it intends to file an indictment against the terrorist Kadri Samara, who carried out the attack in which Netanel was murdered,” the military...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T17:06:39+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
+        "summary": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports said on Sunday. The violence took place at Zajira point in Shariatpur district in central Bangladesh between supporters of Prime Minister Tarique Rahman and former Prime Minister Sheikh Hasina, who was ousted in a student-led mass uprising before fleeing to India, ending her...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T15:06:03+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
+        "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+        "summary": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force and navy line-ups. Running from December 7 to 13, the 16th China International Aviation and Aerospace Exhibition will go beyond commercial aviation to highlight Beijing’s increasingly integrated military capabilities and global arms ambitions. Despite its name, this year’s event –...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T15:00:12+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
         "summary": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the boy by himself in a park on Hing Kwai Street on Friday evening, raising concerns over possible mistreatment. The 11-year-old sustained no superficial injuries and was taken to Tuen Mun Hospital, the force said. Following an initial investigation, police arrested the boy’s...",
@@ -1225,6 +1417,18 @@
         "stream": "higher"
       },
       {
+        "title": "Why an academician’s ego is a hidden threat within higher education",
+        "url": "https://www.thehindu.com/education/colleges/why-an-academicians-ego-is-a-hidden-threat-within-higher-education/article71737233.ece",
+        "summary": "Departments, careers, collaborations, and the quality of education ... all of this can be impacted by ego battles in institutions",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T11:12:21+00:00",
+        "region": "south_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
         "url": "https://www.scmp.com/news/china/politics/article/3376174/foreigners-shenzhen-outsiders-inside-chinas-hyper-modern-city",
         "summary": "After 15 years in China, entrepreneur Yoann Boudou is still very French. He drinks a double espresso in the mornings, without any fancy toppings. At his regular Tim Hortons in Shenzhen, the barista has created this option in the computer just for him. But he is also very Chinese. He speaks the language fluently, quotes from the government’s five-year plan, and his social media tagline is “Time is money, efficiency is life” – a slogan from the reform and opening up era that has come to define the...",
@@ -1237,9 +1441,21 @@
         "stream": "higher"
       },
       {
-        "title": "Hong Kong firefighters contain large warehouse blaze near oil depots",
+        "title": "LSI/IH Portsmouth closes in latest blow to ELT sector",
+        "url": "https://thepienews.com/lsi-ih-portsmouth-closes-in-latest-blow-to-elt-sector/",
+        "summary": "Language Specialists International/ IH Portsmouth has announced it will permanently close its doors in the latest of a swathe of closures affecting the global ELT sector. The post LSI/IH Portsmouth closes in latest blow to ELT sector appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-29T10:51:47+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Welding sparks blamed for Hong Kong warehouse fire near Tsing Yi oil depots",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi",
-        "summary": "Hong Kong firefighters have contained a large blaze at a tin-sheet warehouse near oil depots in Tsing Yi, after the fire sent thick black smoke billowing into the sky. Police received numerous reports at 5.36pm on Sunday that a blaze had broken out at a warehouse belonging to a logistics firm on Tsing Yi Road near Tsing Nam Street. The blaze was upgraded to a No 3 alarm fire at 5.53pm. Fires are classified on a scale of one to five, with five being the most serious. The Fire Services...",
+        "summary": "A large blaze that broke out at a tin-sheet warehouse near oil depots in Hong Kong’s Tsing Yi district was allegedly caused by welding sparks that ignited cardboard boxes and other nearby items, the South China Morning Post has learned. Firefighters largely put out the blaze after more than three hours on Sunday at the warehouse belonging to a logistics firm on Tsing Yi Road near Tsing Nam Street, as thick black smoke billowed into the sky. According to a source, the building belonged to Chun...",
         "source": "South China Morning Post — Education",
         "published": "2026-11-29T10:49:56+00:00",
         "region": "east_asia",
@@ -1513,174 +1729,6 @@
         "stream": "higher"
       },
       {
-        "title": "Genocide ruling leaves Suu Kyi and Myanmar’s NUG with a tougher pitch abroad",
-        "url": "https://www.scmp.com/week-asia/politics/article/3376069/genocide-ruling-leaves-suu-kyi-and-myanmars-nug-tougher-pitch-abroad",
-        "summary": "Aung San Suu Kyi defended Myanmar’s army at the UN’s top court in 2019. Seven years later, that same court has now ruled that the army committed genocide against the Rohingya. Analysts say the ruling will change little inside the Southeast Asian nation, where roughly 90 per cent of the population is Buddhist and hostility towards the mostly Muslim ethnic minority group is deep rooted. Yet it may spell the end of any political comeback hopes for Suu Kyi. The International Court of Justice, the UN...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:00:15+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
-        "url": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands",
-        "summary": "Claims that Chinese teachers are being hit by a surge in “irrational” complaints from parents have thrust the country’s deep-seated educational anxieties back into the spotlight. A recent report by state broadcaster CCTV highlighted the issue, including one parent who complained that the class teacher’s maternity leave would disrupt their child’s academic progress. “Must teachers have children? Can [the school] guarantee that the new teacher won’t get pregnant?” the parent wrote in a letter that...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:00:13+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "A pivotal election for Hong Kong’s future",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
-        "summary": "On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s political and economic future. Coming after the launch of Hong Kong’s first five-year plan and ahead of the 30th anniversary of its reunification with China, the elections offered a glimpse into the priorities, aspirations and political dynamics that will shape Hong Kong in the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T01:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
-        "url": "https://www.scmp.com/news/china/politics/article/3376160/will-kmts-setbacks-taiwans-local-elections-affect-its-chances-2028",
-        "summary": "Despite its high-profile win in Taipei, the KMT’s setbacks in Taiwan’s local elections – including an unexpected defeat in the central bellwether of Taichung – have sounded alarms throughout the opposition camp, raising fresh questions about its momentum heading into 2028’s leadership contest, according to analysts. The Kuomintang won just 11 of Taiwan’s 22 city and county races on Saturday – down from 15 – while the ruling Democratic Progressive Party’s (DPP) tally rose from five to 10, a net...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T01:08:00+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "How do Hong Kong surgeons avoid operating theatre blunders?",
-        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376129/how-do-hong-kong-surgeons-avoid-operating-theatre-blunders",
-        "summary": "Just before performing an operation, Hong Kong surgeon Dr Alan Sihoe Dart-loon always makes a last-minute check of the patient’s medical scans while waiting for the anaesthesia to take effect. “While I have already read the patient’s imaging scans countless times before surgery, I will still check again right before the start of the operation,” said Sihoe, who specialises in lung cancer surgery. “I imagine what I am going to see after the incision, or, with a certain abnormal blood vessel, I may...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T01:00:16+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Japan’s gene-edited ‘war dogs’ row exposes cracks in biotech defences",
-        "url": "https://www.scmp.com/week-asia/health-environment/article/3376077/japans-gene-edited-war-dogs-row-exposes-cracks-biotech-defences",
-        "summary": "A row over genetically modified military dogs in Japan has raised urgent questions about whether Tokyo’s biotech safeguards can keep pace and are fit for the AI age. Defence Minister Shinjiro Koizumi denied this month that his ministry was working with a US company to develop gene-edited military dogs, telling parliament on November 5 that he was not considering it “at all”. He was responding to an opposition politician who asked about a recently resurfaced social media photo that had sparked a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T00:00:06+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
-        "summary": "Iran used SpaceX’s Starlink satellite ⁠internet services ⁠in attacks on US forces ⁠after the United States and Israel launched strikes against Iran, The Washington Post said in a report on Saturday, citing sources. SpaceX CEO Elon Musk became enraged upon ‌learning of two unauthorised uses of Starlink that his team concluded were related to Iran’s efforts against US forces, the report said, citing two people familiar with internal company discussions. Musk was also informed that the US military...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T23:54:42+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "International court rejects Argentina’s bid to halt Falklands oil project",
-        "url": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project",
-        "summary": "Argentina vowed on Saturday to continue efforts to halt a British-Israeli oil project off the disputed Falkland Islands, after a UN-backed international court rejected its bid to temporarily block it. The case was the latest dispute between Britain and Argentina, which fought a bitter 10-week war in 1982 over the United Kingdom-administered islands in the South Atlantic. In September, Argentina launched an arbitration process against London over the Sea Lion project off the Falklands, which is...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T22:27:58+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions",
-        "summary": "Hong Kong’s bond market has reached a milestone that marks a significant shift. In the first 10 months of the year, offshore yuan-denominated bonds, commonly known as dim sum bonds, accounted for 42 per cent of Hong Kong’s listed bond issuance, against 30 per cent for US dollar-denominated bonds. Issuance reached 342 billion yuan (US$51 billion), making the yuan the largest currency segment in Hong Kong’s listed bond market for the first time. The significance goes beyond a change in one...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T21:30:07+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
-        "summary": "US federal regulators have seized and shut down United Fidelity Bank, saying the bank with branches in four states and the US Virgin Islands was at risk of being unable to meet depositors’ demands. The move marks the country’s largest bank failure in more than two years. The Federal Deposit Insurance Corp said First Citizens Bank would take over all of Evansville, Indiana-based United Fidelity’s deposits and assets. The closed bank’s 22 branches in Indiana, Illinois, Florida, Colorado and the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T17:46:38+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-        "summary": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation deal for the top job. The country held inconclusive elections in late October that left neither main bloc with a majority, but Eisenkot was the one tasked by Israeli President Isaac Herzog with forming a government after the head of state consulted all the parties. Since then,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T17:33:20+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise",
-        "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise",
-        "summary": "Wayne Chiang Wan-an of the Kuomintang secured a second term as Taipei mayor on Saturday, fending off an unexpectedly strong challenge from the ruling Democratic Progressive Party in Taiwan’s closely watched local elections. The main opposition KMT also retained its stronghold in New Taipei City but suffered setbacks elsewhere, including in the key central municipality of Taichung. Though final vote counts have yet to be announced, the KMT won 11 of the island’s 22 cities and counties, down from...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T16:01:31+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Suspended lights plunge from ceiling of Hong Kong estate’s clubhouse playroom",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3376155/suspended-lights-plunge-ceiling-hong-kong-estates-clubhouse-playroom",
-        "summary": "A suspended light installation in a clubhouse playroom in northern Hong Kong plunged to the ground on Saturday afternoon, raising safety concerns among parents and other residents, the South China Morning Post has learned. A resident of Uptown, a private residential estate in Yuen Long’s Hung Shui Kiu, told the SCMP that a section of ceiling panel featuring densely arranged, vertically hanging light rods suddenly fell to the ground in the playroom of the clubhouse, Casa Club, at about...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T15:59:39+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-        "summary": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days. Videos taken by one witness – which AFP was not able to verify independently – showed bloodied victims being taken away for treatment after the strike in a village in Moe Bye, an area on the borders of Shan and Karenni states with large numbers of internally displaced people. The leader of a rescue...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-28T15:25:22+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
         "title": "Dreams on Hold? Why South Africa’s Youth Need More Than Financial Planning to Build Their Futures",
         "url": "https://www.ednews.africa/p/dreams-on-hold-why-south-africas",
         "summary": "New Sanlam research reveals a generation rich in ambition but constrained by short-term financial pressures.",
@@ -1693,23 +1741,47 @@
         "stream": "higher"
       },
       {
-        "title": "Why an academician’s ego is a hidden threat within higher education",
-        "url": "https://www.thehindu.com/education/why-an-academicians-ego-is-a-hidden-threat-within-higher-education/article71737233.ece",
-        "summary": "Departments, careers, collaborations, and the quality of education ... all of this can be impacted by ego battles in institutions",
-        "source": "The Hindu — Education",
-        "published": "2026-11-28T07:02:40+00:00",
-        "region": "south_asia",
+        "title": "Falling student numbers will hit property markets all over the UK",
+        "url": "https://www.ft.com/content/12760b28-2a70-4671-985b-45e00746cc29",
+        "summary": "The student boom helped transform housing in university towns and cities — now the tide is turning",
+        "source": "Financial Times — Education",
+        "published": "2026-11-28T05:00:32+00:00",
+        "region": "global",
         "streams": [
           "higher"
         ],
         "stream": "higher"
       },
       {
-        "title": "Falling student numbers will hit property markets all over the UK",
-        "url": "https://www.ft.com/content/12760b28-2a70-4671-985b-45e00746cc29",
-        "summary": "The student boom helped transform housing in university towns and cities — now the tide is turning",
-        "source": "Financial Times — Education",
-        "published": "2026-11-28T05:00:32+00:00",
+        "title": "Canada plans 2027 pilot to speed up study-permit processing",
+        "url": "https://thepienews.com/canada-plans-2027-pilot-to-speed-up-study-permit-processing/",
+        "summary": "Canada is developing a pilot program with a select group of designated learning institutess (DLIs) to improve study permit processing and reduce avoidable refusals. The post Canada plans 2027 pilot to speed up study-permit processing appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T12:08:56+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "The view from Germany: a German degree should lead to a German career",
+        "url": "https://thepienews.com/a-german-degree-should-lead-to-a-german-career/",
+        "summary": "Germany has become the most popular study destination outside the English-speaking world, but the challenge now is ensuring international graduates can find work after completing their degrees. The post The view from Germany: a German degree should lead to a German career appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T09:45:34+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Universities urged to abandon ‘static’ models amid global uncertainty",
+        "url": "https://thepienews.com/goverment-urges-universities-to-move-away-from-static-models/",
+        "summary": "As universities continue to face new global challenges, delegates at Going Global 2026 called on institutions to move away from their traditional, “static” models and towards more “flexible” and “nimble” ones. The post Universities urged to abandon ‘static’ models amid global uncertainty appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T08:30:00+00:00",
         "region": "global",
         "streams": [
           "higher"
@@ -1741,6 +1813,18 @@
         "stream": "higher"
       },
       {
+        "title": "Nepal’s new rules could push responsible education agencies out of business",
+        "url": "https://thepienews.com/nepals-new-rules-could-push-responsible-education-agencies-out-of-business/",
+        "summary": "Nepal’s mandatory NPR 2.5 million deposit could force smaller education agencies to close, leaving more students reliant on unregistered advisers, while new ownership rules affect universities with a stake in local agencies, argues Bikalp Raj Pokhrel. The post Nepal’s new rules could push responsible education agencies out of business appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-26T16:40:04+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Africa’s Universities Face a Defining Choice: Create the Future or Be Outpaced by It",
         "url": "https://www.ednews.africa/p/africas-universities-face-a-defining",
         "summary": "At Africa Universities Week 2026, higher education leaders delivered a stark warning: the continent’s institutions must become architects of Africa’s future.",
@@ -1759,6 +1843,42 @@
         "source": "EdNews Africa",
         "published": "2026-11-26T12:23:13+00:00",
         "region": "east_africa",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Australia faces challenging 2027 as early international student figures emerge",
+        "url": "https://thepienews.com/australia-faces-challenging-2027-as-early-international-student-figures-emerge/",
+        "summary": "Australia’s international education sector is facing another challenging year in 2027, with early recruitment figures emerging amid ongoing concerns over student visa approvals. The post Australia faces challenging 2027 as early international student figures emerge appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-26T11:37:12+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Iran looks to online courses to recruit students in Kenya",
+        "url": "https://thepienews.com/iran-looks-to-online-courses-to-recruit-students-in-kenya/",
+        "summary": "Iran aims to attract 320,000 international students, including online learners, as Kenyan universities pursue ties with Iranian counterparts in agriculture and cancer care. The post Iran looks to online courses to recruit students in Kenya appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-26T11:31:49+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "UK study visa refusals hit highest rate in over a decade as withdrawals soar",
+        "url": "https://thepienews.com/uk-study-visa-refusals-hit-highest-rate-in-over-a-decade-as-withdrawals-soar/",
+        "summary": "The rolling refusal rate for UK study visas has reached 6.4%, while withdrawn applications in the peak recruitment quarter rose by more than 370% on last year. The post UK study visa refusals hit highest rate in over a decade as withdrawals soar appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-26T11:20:23+00:00",
+        "region": "global",
         "streams": [
           "higher"
         ],
@@ -1820,6 +1940,30 @@
         "source": "EdNews Africa",
         "published": "2026-11-25T18:28:02+00:00",
         "region": "east_africa",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China looks to deepen international university partnerships",
+        "url": "https://thepienews.com/china-looks-to-deepen-international-university-partnerships/",
+        "summary": "China is seeking to strengthen international education partnerships, with Thailand taking centre stage as the country of honour for the first time at this year's CACIE conference. The post China looks to deepen international university partnerships appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-25T16:21:06+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "UK TNE expands amid Uzbekistan’s higher education boom",
+        "url": "https://thepienews.com/uk-tne-expands-amid-uzbekistans-higher-education-boom/",
+        "summary": "The number of students in higher education in Uzbekistan has increased nearly six-fold since 2015, with rapid UK TNE expansion further contributing to the country's increasingly internationalised landscape. But the challenge facing TNE now is maintaining standards in a locally embedded system as provision grows and diversifies. The post UK TNE expands amid Uzbekistan’s higher education boom appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-25T15:49:06+00:00",
+        "region": "global",
         "streams": [
           "higher"
         ],
@@ -1928,126 +2072,6 @@
         "source": "Inside Higher Ed",
         "published": "2026-11-25T08:00:00+00:00",
         "region": "north_america",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Global Higher Education Enrollments ‘to Peak by 2036’",
-        "url": "https://www.insidehighered.com/news/global/2026/11/25/global-higher-education-enrollments-peak-2036",
-        "summary": "Global Higher Education Enrollments ‘to Peak by 2036’ Susan H. Greenberg Wed, 11/25/2026 - 03:00 AM Africa’s growing youth population is unlikely to offset the demographic dip that will empty classrooms, says new report. Byline(s) Jack Grove for Times Higher Education Global Higher Education Enrollments ‘to Peak by 2036’ Susan H. Greenberg Wed, 11/25/2026 - 03:00 AM Africa’s growing youth population is unlikely to offset the demographic dip that will empty classrooms, says new report. Byline(s) Jack Grove for Times Higher Education",
-        "source": "Inside Higher Ed",
-        "published": "2026-11-25T08:00:00+00:00",
-        "region": "north_america",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Part 1: Who Counts as a Citizen in the University Polity?",
-        "url": "https://www.insidehighered.com/opinion/columns/just-explain-it-me/2026/11/25/part-1-who-counts-citizen-university-polity",
-        "summary": "Part 1: Who Counts as a Citizen in the University Polity? kjohnsonbowles… Wed, 11/25/2026 - 03:00 AM By making complaints, a victim becomes a threat to the institution’s viability and the political systems that support it. It becomes a matter of who counts as a political citizen in support of the institution and who can be sacrificed to keep it intact. Byline(s) Kathy Johnson Bowles Part 1: Who Counts as a Citizen in the University Polity? kjohnsonbowles… Wed, 11/25/2026 - 03:00 AM By making complaints, a victim becomes a threat to the institution’s viability and the political systems that sup",
-        "source": "Inside Higher Ed",
-        "published": "2026-11-25T08:00:00+00:00",
-        "region": "north_america",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Back to the Grind in the Ford Tourneo Titanium X",
-        "url": "https://www.ednews.africa/p/back-to-the-grind-in-the-ford-tourneo",
-        "summary": "Ford's flagship Tourneo blends luxury, practicality and long-distance comfort into a package that feels more executive shuttle than family van.",
-        "source": "EdNews Africa",
-        "published": "2026-11-25T07:50:16+00:00",
-        "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Management Insights: Lessons From Business Schools",
-        "url": "https://www.ft.com/reports/management-insights?syn-25a6b1a6=1",
-        "summary": "A Financial Times series highlighting the best of business school research. In the second edition, we look at the different types of friction that organisations have to deal with",
-        "source": "Financial Times — Education",
-        "published": "2026-11-25T05:07:51+00:00",
-        "region": "global",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Spotify Brings Running Mode to South Africa as Fitness and Personalisation Trends Accelerate",
-        "url": "https://www.ednews.africa/p/spotify-brings-running-mode-to-south",
-        "summary": "Available across Premium plans, the new feature adapts music to runners’ goals, workout styles and tempo, transforming everyday exercise into a customised listening experience.",
-        "source": "EdNews Africa",
-        "published": "2026-11-24T19:23:25+00:00",
-        "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Ramaphosa Engagement Puts Universities at the Centre of South Africa’s Development Future",
-        "url": "https://www.ednews.africa/p/ramaphosa-engagement-puts-universities",
-        "summary": "Meeting between the Presidency, university vice-chancellors and science council leaders showcases how research, innovation and partnerships are helping address national priorities",
-        "source": "EdNews Africa",
-        "published": "2026-11-24T18:44:53+00:00",
-        "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Higher education needs to centre merit",
-        "url": "https://www.thehindu.com/opinion/op-ed/higher-education-needs-to-centre-merit/article71736073.ece",
-        "summary": "In many IITs and IIMs, directors lack solid teaching experience and baulk from conducting classes as they are chosen solely as administrators.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-24T09:03:01+00:00",
-        "region": "south_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "From Tazz to Prado: The Evolution of J'Something",
-        "url": "https://www.ednews.africa/p/from-tazz-to-prado-the-evolution",
-        "summary": "The musician, entrepreneur and television personality reflects on self-love, spirituality, purpose and the journey from a humble Toyota Tazz to a Toyota Prado.",
-        "source": "EdNews Africa",
-        "published": "2026-11-23T19:23:21+00:00",
-        "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Toyota Corolla Cross e-HEV: A Hybrid That Makes Everyday Sense",
-        "url": "https://www.ednews.africa/p/toyota-corolla-cross-e-hev-a-hybrid",
-        "summary": "In a world increasingly obsessed with full electrification, Toyota’s Corolla Cross e-HEV takes a more practical approach, delivering efficiency, comfort and everyday usability without the need to plug",
-        "source": "EdNews Africa",
-        "published": "2026-11-23T18:44:31+00:00",
-        "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "The classroom contract: rethinking attendance policies in Indian higher education",
-        "url": "https://www.thehindu.com/education/the-classroom-contract-rethinking-attendance-policies-in-indian-higher-education/article71733819.ece",
-        "summary": "In-person higher education requires meaningful participation, but rigid, uniform rules are neither practical nor equitable.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-23T18:39:53+00:00",
-        "region": "south_asia",
         "streams": [
           "higher"
         ],
@@ -2434,18 +2458,6 @@
       }
     ],
     "labor": [
-      {
-        "title": "Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.",
-        "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-        "summary": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
-        "source": "New York Times — Education",
-        "published": "2026-11-29T08:00:11+00:00",
-        "region": "north_america",
-        "streams": [
-          "labor"
-        ],
-        "stream": "labor"
-      },
       {
         "title": "Want more apprentices? Start by upskilling the trainers",
         "url": "https://www.ft.com/content/bbc6102c-832c-4a63-86e9-0748023c49e8?syn-25a6b1a6=1",
@@ -3766,8 +3778,44 @@
         "url": "https://kathmandupost.com/world/2026/11/28/afghanistan-school-blast-kills-7-students-injures-up-to-99",
         "summary": "In August, an explosion at ​an education ​centre in the Afghan capital city Kabul injured at least 42 children, according ​to the United Nations Assistance ​Mission in Afghanistan.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-11-29T14:50:13.413635+00:00",
+        "published": "2026-11-29T23:34:49.127766+00:00",
         "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Theodore Zeldin, Historian Who Dazzled the French, Dies at 93",
+        "url": "https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html",
+        "summary": "An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.",
+        "source": "New York Times — Education",
+        "published": "2026-11-29T19:36:51+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "News from the world of Education: November 29, 2026",
+        "url": "https://www.thehindu.com/education/news-from-the-world-of-education-november-29-2026/article71758628.ece",
+        "summary": "Information on colleges, admissions, scholarships, events, and more",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T18:55:37+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Lucy Powell promises to be ‘tiger mum for whole country’ with major curriculum overhaul",
+        "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-reform-b3093439.html",
+        "summary": "Education secretary denies claims Labour is ‘dumbing down’",
+        "source": "The Independent — Education",
+        "published": "2026-11-29T16:11:39+00:00",
+        "region": "europe",
         "streams": [
           "policy"
         ],
@@ -3790,7 +3838,7 @@
         "url": "https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html",
         "summary": "Here’s how you can give back this holiday season.",
         "source": "New York Times — Education",
-        "published": "2026-11-29T13:56:27+00:00",
+        "published": "2026-11-29T13:56:28+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -3810,12 +3858,24 @@
         "stream": "policy"
       },
       {
-        "title": "How We Chose the 10 Most Important Days of the Last 175 Years",
-        "url": "https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html",
-        "summary": "A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.",
-        "source": "New York Times — Education",
-        "published": "2026-11-29T10:00:56+00:00",
-        "region": "north_america",
+        "title": "What the NEET requirement for Allied Health programmes means for students",
+        "url": "https://www.thehindu.com/education/colleges/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece",
+        "summary": "Students looking for admission into Allied Health programmes track the specific curriculum notification for their intended course directly from the NCAHP portal",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T11:13:25+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Why India’s research ambitions need to begin in school",
+        "url": "https://www.thehindu.com/education/schools/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
+        "summary": "India’s demographic advantage will only translate into a genuine knowledge economy if the students it produces can investigate, imagine, and lead",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T11:12:54+00:00",
+        "region": "south_asia",
         "streams": [
           "policy"
         ],
@@ -3828,18 +3888,6 @@
         "source": "New York Times — Education",
         "published": "2026-11-29T06:06:17+00:00",
         "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "What the NEET requirement for Allied Health programmes means for students",
-        "url": "https://www.thehindu.com/education/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece",
-        "summary": "Students looking for admission into Allied Health programmes track the specific curriculum notification for their intended course directly from the NCAHP portal",
-        "source": "The Hindu — Education",
-        "published": "2026-11-29T03:30:16+00:00",
-        "region": "south_asia",
         "streams": [
           "policy"
         ],
@@ -3930,18 +3978,6 @@
         "stream": "policy"
       },
       {
-        "title": "Why India’s research ambitions need to begin in school",
-        "url": "https://www.thehindu.com/education/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
-        "summary": "India’s demographic advantage will only translate into a genuine knowledge economy if the students it produces can investigate, imagine, and lead",
-        "source": "The Hindu — Education",
-        "published": "2026-11-28T07:05:36+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
         "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
         "summary": "In a landmark decision, the Supreme Court backed the province’s use of a constitutional override while leaving the door open to future legal scrutiny.",
@@ -3972,6 +4008,18 @@
         "source": "The Hindu — Education",
         "published": "2026-11-27T11:21:15+00:00",
         "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Dog that visited 7-Eleven for 2 years reunited with owner",
+        "url": "https://www.bangkokpost.com/learning/easy/3362256/dog-that-visited-7eleven-for-2-years-reunited-with-owner",
+        "summary": "A dog named Latte has been reunited with its owner after appearing at a convenience store for almost two years.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-27T10:09:00+00:00",
+        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -4104,6 +4152,18 @@
         "source": "The Hindu — Education",
         "published": "2026-11-26T10:03:11+00:00",
         "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Drunk man seen folding people’s laundry in Bangkok",
+        "url": "https://www.bangkokpost.com/learning/easy/3361689/drunk-man-seen-folding-peoples-laundry-in-bangkok",
+        "summary": "A foreign man has been seen taking clothes from washing lines outside people’s homes and folding them in Bangkok’s Phasi Charoen district.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-26T09:00:00+00:00",
+        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -4459,6 +4519,18 @@
         "stream": "policy"
       },
       {
+        "title": "Northerners invite PM to ‘toxic meal’ at Parliament",
+        "url": "https://www.bangkokpost.com/learning/easy/3361101/northerners-invite-pm-to-toxic-meal-at-parliament",
+        "summary": "People affected by river contamination in northern Thailand staged a symbolic “toxic meal” at Parliament on Wednesday, inviting the prime minister and four ministers to eat fish dishes sourced from the Sai and Mekong rivers.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-25T10:27:00+00:00",
+        "region": "southeast_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "Why teachers must believe in the profession they represent",
         "url": "https://www.thehindu.com/education/why-teachers-must-believe-in-the-profession-they-represent/article71737855.ece",
         "summary": "Teaching is often treated as a fallback career. It is time educators reclaimed the pride, purpose, and possibilities of their profession",
@@ -4555,6 +4627,18 @@
         "stream": "policy"
       },
       {
+        "title": "Most Bangkok Krathong rafts this year made from natural materials",
+        "url": "https://www.bangkokpost.com/learning/easy/3360980/most-bangkok-krathong-rafts-this-year-made-from-natural-materials",
+        "summary": "City Hall workers reported that most Krathong rafts were made from natural materials this year after collecting 404,907 from the Loy Krathong festival Tuesday night.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-25T04:35:00+00:00",
+        "region": "southeast_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "'India's aspirations change every 50 kilometres': Kanak Gupta on taking schools beyond metros",
         "url": "https://education.economictimes.indiatimes.com/news/school-education/indias-aspirations-change-every-50-kilometres-kanak-gupta-on-taking-schools-beyond-metros/136094246",
         "summary": "With 91 schools in its network, including 74 operational campuses, and around 75,000 students, Seth M.R. Jaipuria Group of Schools is betting on India's smaller cities for its next phase of growth. Group Director Kanak Gupta discusses the opportunity in Tier 2 and Tier 3 markets, the economics of school education, NEP 2020, dummy schools and the growing role of AI in classrooms.",
@@ -4644,78 +4728,6 @@
         "summary": "Though the policy provides for a broad range of Indian languages, the actual choices that a school can offer may be considerably narrower. This creates a gap between the range of languages envisaged by the policy and what schools can realistically provide.",
         "source": "The Hindu — Education",
         "published": "2026-11-24T10:25:07+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "De-notification of MSMER-2023 removes overlapping procedures, but will it safeguard standards of medical education?",
-        "url": "https://www.thehindu.com/education/de-notification-of-msmer-2023-eliminates-overlapping-procedures-but-will-it-safeguard-the-standards-of-medical-education/article71639974.ece",
-        "summary": "Under MSMER-2023, there was a defined escalation path; now, action depends on MARB assessments being initiated, completed and acted upon within a reasonable timeframe",
-        "source": "The Hindu — Education",
-        "published": "2026-11-24T10:22:50+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "A year of counselling, wellness programme participation didn’t prevent death of IIT student. What was missing?",
-        "url": "https://www.thehindu.com/education/where-counselling-wellness-programmes-fall-short-in-iits/article71724424.ece",
-        "summary": "Responsibility for student well-being cannot rest solely with non-academic counsellors, wellness centres, or student-activity centres. Directors, Deans, Heads of Departments, faculty mentors, and the wider academic community must take collective ownership.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-24T09:45:17+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Virginia School District Shaken by Sex Abuse Claims Closes for a Week",
-        "url": "https://www.nytimes.com/2026/11/23/us/albemarle-virginia-school-district-sex-abuse-closure.html",
-        "summary": "The district failed to conduct required background checks on more than 500 employees. The problem came to light after two staff members were arrested in separate child sex abuse and pornography charges.",
-        "source": "New York Times — Education",
-        "published": "2026-11-24T00:42:18+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "The balance between emotion and logical thinking is tipping in students. Time to intervene",
-        "url": "https://www.thehindu.com/education/the-balance-between-emotion-and-logical-thinking-is-tipping-in-students-time-to-intervene/article71734076.ece",
-        "summary": "In a recent assessment involving more than 300 students from schools across Chennai, supported by observations gathered from assessments conducted throughout India, over 80% of students expressed a preference for making decisions primarily through emotions rather than logical analysis.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-23T18:41:20+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Friends were wary of me holidaying with my ex's former wife and kids - but our blended family works",
-        "url": "https://www.bbc.co.uk/news/articles/c617kj1j1x4jo?at_medium=RSS&at_campaign=rss",
-        "summary": "Expert tips on how to get along with the mums and dads of your child's half-siblings.",
-        "source": "BBC — Education",
-        "published": "2026-11-23T14:30:04+00:00",
-        "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Supreme Court bars Tamil Nadu government from coercive action against SASTRA University over land dispute",
-        "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-bars-tamil-nadu-government-from-coercive-action-against-sastra-university-over-land-dispute/article71733721.ece",
-        "summary": "A Bench headed by CJI Surya Kant made absolute its interim order staying any coercive measures over 31.37 acres of government land allegedly encroached upon by the Thanjavur university",
-        "source": "The Hindu — Education",
-        "published": "2026-11-23T09:40:59+00:00",
         "region": "south_asia",
         "streams": [
           "policy"
@@ -6005,6 +6017,18 @@
         "region": "global"
       },
       {
+        "title": "LSI/IH Portsmouth closes in latest blow to ELT sector",
+        "url": "https://thepienews.com/lsi-ih-portsmouth-closes-in-latest-blow-to-elt-sector/",
+        "summary": "Language Specialists International/ IH Portsmouth has announced it will permanently close its doors in the latest of a swathe of closures affecting the global ELT sector. The post LSI/IH Portsmouth closes in latest blow to ELT sector appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-29T10:51:47+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Building AI Skills Across the Workforce: An L&D Roadmap for Safe, Practical AI Adoption",
         "url": "https://elearningindustry.com/building-ai-skills-across-the-workforce-an-ld-roadmap-for-safe-practical-ai-adoption",
         "summary": "Learn how L&D teams can build workforce AI skills through role-based training, responsible AI practices, and practical adoption strategies. This post was first published on eLearning Industry .",
@@ -6317,6 +6341,18 @@
         "region": "global"
       },
       {
+        "title": "Canada plans 2027 pilot to speed up study-permit processing",
+        "url": "https://thepienews.com/canada-plans-2027-pilot-to-speed-up-study-permit-processing/",
+        "summary": "Canada is developing a pilot program with a select group of designated learning institutess (DLIs) to improve study permit processing and reduce avoidable refusals. The post Canada plans 2027 pilot to speed up study-permit processing appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T12:08:56+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "global"
+      },
+      {
         "title": "The Feedback Gap Holding Women Leaders Back",
         "url": "https://elearningindustry.com/the-feedback-gap-holding-women-leaders-back",
         "summary": "Glowing performance reviews do not always translate into promotions. This article explores how gender differences in feedback can obscure women's achievements and what L&D teams can do to make performance evaluations more evidence-based. This post was first published on eLearning Industry .",
@@ -6325,6 +6361,30 @@
         "stream": "edtech",
         "streams": [
           "edtech"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "The view from Germany: a German degree should lead to a German career",
+        "url": "https://thepienews.com/a-german-degree-should-lead-to-a-german-career/",
+        "summary": "Germany has become the most popular study destination outside the English-speaking world, but the challenge now is ensuring international graduates can find work after completing their degrees. The post The view from Germany: a German degree should lead to a German career appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T09:45:34+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Universities urged to abandon ‘static’ models amid global uncertainty",
+        "url": "https://thepienews.com/goverment-urges-universities-to-move-away-from-static-models/",
+        "summary": "As universities continue to face new global challenges, delegates at Going Global 2026 called on institutions to move away from their traditional, “static” models and towards more “flexible” and “nimble” ones. The post Universities urged to abandon ‘static’ models amid global uncertainty appeared first on The PIE News .",
+        "source": "The PIE News",
+        "published": "2026-11-27T08:30:00+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
         ],
         "region": "global"
       },
@@ -6411,54 +6471,6 @@
           "policy"
         ],
         "region": "global"
-      },
-      {
-        "title": "Students vote to retain university campus' historic name",
-        "url": "https://www.bbc.co.uk/news/articles/cmly7qjx82djo?at_medium=RSS&at_campaign=rss",
-        "summary": "Magee: The campus is named after Martha Magee, who bequeathed a sum of money in the mid-1800s to establish a theological college in Derry.",
-        "source": "BBC — Education",
-        "published": "2026-11-26T16:36:12+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Beyond Maseru: Commonwealth Alumni bring scholarship support to Qacha’s Nek, Lesotho",
-        "url": "https://cscuk.fcdo.gov.uk/beyond-maseru-commonwealth-alumni-bring-scholarship-support-to-qachas-nek-lesotho/",
-        "summary": "On 14 November, the Lesotho Commonwealth Alumni Association (LCAA) delivered their first scholarship information session outside of the country’s capital. Held in Qacha’s Nek, the session brought together graduates and professionals to learn more about the Commonwealth Scholarships available in Lesotho. Widening access through alumni-led guidance At the heart of the initiative was a commitment […] The post Beyond Maseru: Commonwealth Alumni bring scholarship support to Qacha’s Nek, Lesotho appeared first on Commonwealth Scholarship Commission in the UK .",
-        "source": "Commonwealth Scholarships",
-        "published": "2026-11-26T15:13:32+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "School plagued by leaks could be demolished just 10 years after opening",
-        "url": "https://www.bbc.co.uk/news/articles/cm8x0v71kzrwo?at_medium=RSS&at_campaign=rss",
-        "summary": "Demolishing the school and moving pupils elsewhere means \"a significant saving\" for the council.",
-        "source": "BBC — Education",
-        "published": "2026-11-26T14:22:17+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Want more apprentices? Start by upskilling the trainers",
-        "url": "https://www.ft.com/content/bbc6102c-832c-4a63-86e9-0748023c49e8?syn-25a6b1a6=1",
-        "summary": "Abundance of further education and skills providers in UK means huge diversity in heft and quality",
-        "source": "Financial Times — Education",
-        "published": "2026-11-26T14:08:45+00:00",
-        "stream": "labor",
-        "streams": [
-          "labor"
-        ],
-        "region": "global"
       }
     ],
     "south_asia": [
@@ -6467,7 +6479,19 @@
         "url": "https://kathmandupost.com/world/2026/11/28/afghanistan-school-blast-kills-7-students-injures-up-to-99",
         "summary": "In August, an explosion at ​an education ​centre in the Afghan capital city Kabul injured at least 42 children, according ​to the United Nations Assistance ​Mission in Afghanistan.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-11-29T14:50:13.413635+00:00",
+        "published": "2026-11-29T23:34:49.127766+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "News from the world of Education: November 29, 2026",
+        "url": "https://www.thehindu.com/education/news-from-the-world-of-education-november-29-2026/article71758628.ece",
+        "summary": "Information on colleges, admissions, scholarships, events, and more",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T18:55:37+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -6476,13 +6500,37 @@
       },
       {
         "title": "What the NEET requirement for Allied Health programmes means for students",
-        "url": "https://www.thehindu.com/education/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece",
+        "url": "https://www.thehindu.com/education/colleges/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece",
         "summary": "Students looking for admission into Allied Health programmes track the specific curriculum notification for their intended course directly from the NCAHP portal",
         "source": "The Hindu — Education",
-        "published": "2026-11-29T03:30:16+00:00",
+        "published": "2026-11-29T11:13:25+00:00",
         "stream": "policy",
         "streams": [
           "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "Why India’s research ambitions need to begin in school",
+        "url": "https://www.thehindu.com/education/schools/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
+        "summary": "India’s demographic advantage will only translate into a genuine knowledge economy if the students it produces can investigate, imagine, and lead",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T11:12:54+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "Why an academician’s ego is a hidden threat within higher education",
+        "url": "https://www.thehindu.com/education/colleges/why-an-academicians-ego-is-a-hidden-threat-within-higher-education/article71737233.ece",
+        "summary": "Departments, careers, collaborations, and the quality of education ... all of this can be impacted by ego battles in institutions",
+        "source": "The Hindu — Education",
+        "published": "2026-11-29T11:12:21+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
         ],
         "region": "south_asia"
       },
@@ -6543,30 +6591,6 @@
         "stream": "policy",
         "streams": [
           "policy"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "Why India’s research ambitions need to begin in school",
-        "url": "https://www.thehindu.com/education/why-indias-research-ambitions-need-to-begin-in-school/article71724142.ece",
-        "summary": "India’s demographic advantage will only translate into a genuine knowledge economy if the students it produces can investigate, imagine, and lead",
-        "source": "The Hindu — Education",
-        "published": "2026-11-28T07:05:36+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "Why an academician’s ego is a hidden threat within higher education",
-        "url": "https://www.thehindu.com/education/why-an-academicians-ego-is-a-hidden-threat-within-higher-education/article71737233.ece",
-        "summary": "Departments, careers, collaborations, and the quality of education ... all of this can be impacted by ego battles in institutions",
-        "source": "The Hindu — Education",
-        "published": "2026-11-28T07:02:40+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
         ],
         "region": "south_asia"
       },
@@ -6929,18 +6953,6 @@
           "policy"
         ],
         "region": "south_asia"
-      },
-      {
-        "title": "Students who opted for three languages can continue with them, says Supreme Court",
-        "url": "https://www.thehindu.com/education/students-who-opted-for-three-languages-can-continue-with-them-says-supreme-court/article71743644.ece",
-        "summary": "Class 7 students, along with Classes 8 and 9, had been granted a transitional relaxation from the CBSE Board exam in the third language when they reached Class 10",
-        "source": "The Hindu — Education",
-        "published": "2026-11-26T03:12:13+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
       }
     ],
     "east_africa": [
@@ -7224,7 +7236,128 @@
       }
     ],
     "mena": [],
-    "southeast_asia": [],
+    "southeast_asia": [
+      {
+        "title": "Dog that visited 7-Eleven for 2 years reunited with owner",
+        "url": "https://www.bangkokpost.com/learning/easy/3362256/dog-that-visited-7eleven-for-2-years-reunited-with-owner",
+        "summary": "A dog named Latte has been reunited with its owner after appearing at a convenience store for almost two years.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-27T10:09:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Drunk man seen folding people’s laundry in Bangkok",
+        "url": "https://www.bangkokpost.com/learning/easy/3361689/drunk-man-seen-folding-peoples-laundry-in-bangkok",
+        "summary": "A foreign man has been seen taking clothes from washing lines outside people’s homes and folding them in Bangkok’s Phasi Charoen district.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-26T09:00:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Northerners invite PM to ‘toxic meal’ at Parliament",
+        "url": "https://www.bangkokpost.com/learning/easy/3361101/northerners-invite-pm-to-toxic-meal-at-parliament",
+        "summary": "People affected by river contamination in northern Thailand staged a symbolic “toxic meal” at Parliament on Wednesday, inviting the prime minister and four ministers to eat fish dishes sourced from the Sai and Mekong rivers.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-25T10:27:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Most Bangkok Krathong rafts this year made from natural materials",
+        "url": "https://www.bangkokpost.com/learning/easy/3360980/most-bangkok-krathong-rafts-this-year-made-from-natural-materials",
+        "summary": "City Hall workers reported that most Krathong rafts were made from natural materials this year after collecting 404,907 from the Loy Krathong festival Tuesday night.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-25T04:35:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Myanmar man suspected of murder, dismemberment",
+        "url": "https://www.bangkokpost.com/learning/easy/3360439/myanmar-man-suspected-of-murder-dismemberment",
+        "summary": "Police have arrested a Myanmar man whose wife was found murdered and dismembered in a rubbish heap in Bangkok on Sunday night.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-24T08:28:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Thais urged to wear traditional dress on Dec 2",
+        "url": "https://www.bangkokpost.com/learning/easy/3360395/thais-urged-to-wear-traditional-dress-on-dec-2",
+        "summary": "The Ministry of Culture has encouraged people across Thailand to wear traditional Thai dress on Dec 2 to prepare for Unesco to make the clothing an Intangible Cultural Heritage of Humanity.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-24T06:06:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "UN stamp series to include Chud Thai",
+        "url": "https://www.bangkokpost.com/learning/easy/3359854/un-stamp-series-to-include-chud-thai",
+        "summary": "The United Nations Postal Administration (UNPA) postage stamp series \"National Costumes\" will feature Thailand’s traditional dress, known in Thai language as Chud Thai.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-23T11:20:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Dismembered body in fertiliser bag found in Lat Phrao",
+        "url": "https://www.bangkokpost.com/learning/easy/3359825/dismembered-body-in-fertiliser-bag-found-in-lat-phrao",
+        "summary": "Reports from residents of Lat Phrao 109 led police to a fertiliser sack containing the dismembered body of a woman on Sunday night.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-23T08:52:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Airline explains Thai students sleeping on airport floor in Japan",
+        "url": "https://www.bangkokpost.com/learning/easy/3359735/airline-explains-thai-students-sleeping-on-airport-floor-in-japan",
+        "summary": "Thai AirAsia X has given an explanation as to why more than 100 Thai students taking part in the World Robot Games 2026 in Japan had to sleep on the floor of Narita International Airport.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-23T03:08:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Chinese barber arrested operating secret salon",
+        "url": "https://www.bangkokpost.com/learning/easy/3358354/chinese-barber-arrested-operating-secret-salon",
+        "summary": "Immigration police have arrested a Chinese national for illegally working as a barber with a secret salon hidden inside a hotel in Bangkok's Ratchadaphisek area.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2026-11-20T09:54:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      }
+    ],
     "latin_america": [
       {
         "title": "Las olas de calor se cuadruplicaron en la Argentina",
@@ -7409,6 +7542,174 @@
     ],
     "east_asia": [
       {
+        "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+        "summary": "Hongkongers will have to wait three to six months to welcome home the city’s first astronaut Lai Ka-ying upon her return to Earth on Monday morning, the South China Morning Post has learned, with an expert noting that she will need rehabilitation after half a year in space. Lai landed on Earth at 5.22am after spending the past six months on China’s Tiangong space station. “As I set foot on this familiar land again, my heart is filled with excitement and gratitude,” Lai said after emerging from...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:57:57+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "White House downplays security risk of Nvidia CEO Jensen Huang’s affair",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair",
+        "summary": "US President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced US computing chips getting into the wrong hands but stopped short of confirming that China now has access to the technology. White House economic adviser Kevin Hassett defended the administration’s actions on two television programmes on Sunday, seeking to minimise the possible ramifications of Trump ally Jensen Huang being reinstated as...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:21:20+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+        "summary": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines. In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump, who met on the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T22:00:14+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "The EU is in decline. Asia shouldn’t be celebrating",
+        "url": "https://www.scmp.com/opinion/world-opinion/article/3375989/eu-decline-asia-shouldnt-be-celebrating",
+        "summary": "Europe is losing its ability to shape its own future. That is the conclusion of two essays published last week, one from within the Western foreign-policy establishment and one from among its sharpest critics. Neither predicts a sudden collapse, but both describe something slower and arguably more serious. Asia should take note, and it should not be pleased. Writing in Foreign Affairs, Mujtaba Rahman, managing director for Europe at the political risk consultancy Eurasia Group, argues that the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T21:30:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+        "summary": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen. “Our armed forces carried out five specialised military operations,” Houthi military spokesman Yahya Saree posted on social media. He said the targets hit were a gas plant in the eastern governorate of al-Ahsa, a National Guard battalion in Saudi capital Riyadh, a petrol station in the Eastern Province, a radar in the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T21:08:43+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+        "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+        "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack. The Department for Work and Pensions, which pays out benefits to millions of people including retirees and those requiring welfare support, said in a statement that it had experienced “an attempt to gain unauthorised access to our systems”. No further details about the source of the attack were...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T20:51:21+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+        "summary": "Gadi Eisenkot, leader of Israel’s centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a governing coalition with parties seeking to oust the veteran premier following an inconclusive October 27 election, ‌political analysts have said. Sunday’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T19:20:02+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "France exhumes former labour minister’s body, reopens 47-year-old cold case",
+        "url": "https://www.scmp.com/news/world/europe/article/3376211/france-exhumes-former-labour-ministers-body-reopens-47-year-old-cold-case",
+        "summary": "The body of a French minister was exhumed this week for autopsy, reopening a nearly 50-year-old political cold case and raising hopes for his family who contest he committed suicide in 1979 by drowning. Robert Boulin’s body was exhumed on Thursday and the autopsy was carried out a day later, the national unit for unresolved crimes (PCSNE) said in a statement. “This is an important step, but there are several others under way in the investigation concerning Robert Boulin,” Didier Seban, the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:55:09+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Teenager dies in water slide accident at swimming pool in Germany",
+        "url": "https://www.scmp.com/news/world/europe/article/3376210/teenager-dies-water-slide-accident-swimming-pool-germany",
+        "summary": "A 14-year-old boy has died following an accident at a swimming pool in the town of Albstadt in the southwestern German state of Baden-Wurttemberg, police reported on Sunday. Two visitors found the boy lifeless inside a white-water slide on Saturday, the report said. He had been visiting the swimming pool along with a youth group. Efforts by paramedics and doctors failed to resuscitate the teenager. A helicopter was called to the scene. Psychologists provided support to members of the youth group...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:38:18+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+        "summary": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington Post was “patently false.” “To be clear, we have no evidence either internally or from the Pentagon that Starlink ‌was used by Iranian forces. Because it never happened,” the rocket-maker said in a post on X. The Washington Post reported on Saturday that SpaceX CEO Elon Musk...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T18:18:19+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Neutral Switzerland narrowly backs easing arms export rules",
+        "url": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
+        "summary": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms industry. “Today, the people approved the amendment to the War Materiel Act with 54.3 per cent of votes in favour. Voter turnout reached 48 per cent. The Federal Council [government] is pleased with this result,” Swiss President Guy Parmelin told a press conference in Bern. Christophe...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T17:44:31+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
+        "summary": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the first ever use of the sentence against a Palestinian. “The Military Prosecutor’s Office informed the family of the late Netanel Shukrun that it intends to file an indictment against the terrorist Kadri Samara, who carried out the attack in which Netanel was murdered,” the military...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T17:06:39+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
+        "summary": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports said on Sunday. The violence took place at Zajira point in Shariatpur district in central Bangladesh between supporters of Prime Minister Tarique Rahman and former Prime Minister Sheikh Hasina, who was ousted in a student-led mass uprising before fleeing to India, ending her...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T15:06:03+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
+        "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+        "summary": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force and navy line-ups. Running from December 7 to 13, the 16th China International Aviation and Aerospace Exhibition will go beyond commercial aviation to highlight Beijing’s increasingly integrated military capabilities and global arms ambitions. Despite its name, this year’s event –...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-11-29T15:00:12+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
         "summary": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the boy by himself in a park on Hing Kwai Street on Friday evening, raising concerns over possible mistreatment. The 11-year-old sustained no superficial injuries and was taken to Tuen Mun Hospital, the force said. Following an initial investigation, police arrested the boy’s...",
@@ -7553,9 +7854,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Hong Kong firefighters contain large warehouse blaze near oil depots",
+        "title": "Welding sparks blamed for Hong Kong warehouse fire near Tsing Yi oil depots",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi",
-        "summary": "Hong Kong firefighters have contained a large blaze at a tin-sheet warehouse near oil depots in Tsing Yi, after the fire sent thick black smoke billowing into the sky. Police received numerous reports at 5.36pm on Sunday that a blaze had broken out at a warehouse belonging to a logistics firm on Tsing Yi Road near Tsing Nam Street. The blaze was upgraded to a No 3 alarm fire at 5.53pm. Fires are classified on a scale of one to five, with five being the most serious. The Fire Services...",
+        "summary": "A large blaze that broke out at a tin-sheet warehouse near oil depots in Hong Kong’s Tsing Yi district was allegedly caused by welding sparks that ignited cardboard boxes and other nearby items, the South China Morning Post has learned. Firefighters largely put out the blaze after more than three hours on Sunday at the warehouse belonging to a logistics firm on Tsing Yi Road near Tsing Nam Street, as thick black smoke billowed into the sky. According to a source, the building belonged to Chun...",
         "source": "South China Morning Post — Education",
         "published": "2026-11-29T10:49:56+00:00",
         "stream": "higher",
@@ -7719,177 +8020,33 @@
           "higher"
         ],
         "region": "east_asia"
-      },
-      {
-        "title": "AI could help detect incidents on Central Kowloon Bypass in seconds: Mable Chan",
-        "url": "https://www.scmp.com/news/hong-kong/transport/article/3376168/ai-could-help-detect-incidents-central-kowloon-bypass-seconds-mable-chan",
-        "summary": "Using artificial intelligence and big data in the Central Kowloon Bypass’s traffic management systems could cut detection and response times for certain incidents from up to a minute to within 10 seconds, Hong Kong’s transport chief has said. Secretary for Transport and Logistics Mable Chan said on Sunday that the bypass’s 3.4km (2.1-mile) Kowloon Bay section, scheduled to open next Sunday to complete the “final jigsaw puzzle” of Route 6, was expected to further reduce traffic volume on the Kwun...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T05:51:11+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Malaysia says mastermind in air force drug-smuggling case fled during arrest",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376169/malaysia-says-mastermind-air-force-drug-smuggling-case-fled-during-arrest",
-        "summary": "Malaysian police have identified the mastermind behind a drug smuggling syndicate believed to have used military assets, according to Home Minister Saifuddin Nasution Ismail. “We have identified the mastermind, but he managed to escape in an arrest attempt. Nevertheless, he remains on the police’s radar,” Saifuddin Nasution told reporters on Saturday, state news agency Bernama reported. Saifuddin Nasution added that the police have also determined the specific roles of various individuals within...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T05:47:18+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Laos faces calls to spur reforms after exit from least developed country list",
-        "url": "https://www.scmp.com/week-asia/economics/article/3376092/laos-faces-calls-spur-reforms-after-exit-least-developed-country-list",
-        "summary": "Laos may have attained its long-standing goal of graduating from the United Nations’ least developed country (LDC) category, but still faces major challenges in implementing much-needed reforms and achieving sustainable long-term economic growth, according to analysts. UN Trade and Development, which is tasked with helping developing countries integrate into the global economy, announced Laos’ elevation on Tuesday, five years after the General Assembly gave its approval for the change. Laos is...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T05:00:20+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hong Kong to inspect renovation sites after cigarette butts found at fire scene",
-        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
-        "summary": "Hong Kong’s labour chief has expressed concern over a fire at a Tuen Mun industrial building on Saturday after numerous cigarette butts were found at the scene, despite a smoking ban on construction sites that took effect in July following the deadly Wang Fuk Court inferno. Secretary for Labour and Welfare Chris Sun Yuk-han said on Sunday that the Labour Department would launch a special inspection operation on Monday targeting renovation sites with large-scale scaffolding across the city to...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T04:53:19+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Prudential, FWD hit by data breaches as Hong Kong vows to bolster cyber defences",
-        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents",
-        "summary": "Insurance firms Prudential and FWD have been hit by data breaches as alarm grows over a wave of cyberattacks in Hong Kong, prompting the government to step up critical infrastructure protection and use AI to review safeguards at major facilities. Prudential said on Sunday that it had identified an “information security incident involving unauthorised access” to its servicing portal on Thursday, resulting in the disclosure of some customer information. On its website, Prudential did not disclose...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T04:00:19+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ageing fast, not yet rich: can Southeast Asia afford to grow old?",
-        "url": "https://www.scmp.com/week-asia/economics/article/3376074/ageing-fast-not-yet-rich-can-southeast-asia-afford-grow-old",
-        "summary": "About one in nine Southeast Asians was aged 60 or over in 2020. By 2050 it will be about one in five, according to the latest projections. The change is arriving faster than it did in the West, the current deputy king of Malaysia says – and long before most of the region’s countries have reached high-income status. “Our regional demographic transition is moving at a pace far swifter than that historically experienced by the West,” Sultan Nazrin Shah of Perak told the Silver Economy Forum in...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T04:00:17+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘The moon is too bright’: is China’s 12345 hotline a victim of its own success?",
-        "url": "https://www.scmp.com/news/china/politics/article/3376005/moon-too-bright-chinas-12345-hotline-victim-its-own-success",
-        "summary": "When a shopper complained that a durian bought from a street stall in southeastern China was rotten and the vendor had disappeared, it was up to township officials to sort it out. The resident had spent 50 yuan (US$7.50) on the tropical fruit and wanted a refund, so naturally they called China’s government hotline – 12345. “Our staff went out several times [looking for the vendor] and kept making calls,” said Liu, a civil servant who oversees requests referred through the hotline in the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T04:00:15+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
-        "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
-        "summary": "Shifts in Taiwan’s political landscape will not alter the trajectory of cross-strait relations or stop the trend towards reunification, Beijing said in response to the island’s local elections. In the races on Saturday, the mainland-friendly Kuomintang (KMT) lost four city and county seats from its pre-election tally, winning just 11, while the independence-leaning Democratic Progressive Party gained five to have a total of 10. “Seeking peace, development, exchange and cooperation represents the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:48:20+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘That is love’: Chinese mother shares toddler’s final 11 days to urge genetic screening",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376161/love-chinese-mother-shares-toddlers-final-11-days-urge-genetic-screening",
-        "summary": "A mother in central China has moved millions of people online by documenting the final 11 days of her two-year-old son’s life. Chen Juan, 25, from Changsha, Hunan province, and her husband welcomed their son, affectionately nicknamed Doudou, two years ago. At just three months old, however, Doudou began showing signs of developmental delays and unusual lethargy. After seeking treatment across China, the family learned that he had a rare inherited metabolic disorder that prevented his body from...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:46:00+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
-        "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation",
-        "summary": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts. The project drew just three bids on November 11, when the tender submission closed, and the land sold for HK$2.69 billion (US$343.5 million) – or about HK$5,068 per square foot across its...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:00:17+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Genocide ruling leaves Suu Kyi and Myanmar’s NUG with a tougher pitch abroad",
-        "url": "https://www.scmp.com/week-asia/politics/article/3376069/genocide-ruling-leaves-suu-kyi-and-myanmars-nug-tougher-pitch-abroad",
-        "summary": "Aung San Suu Kyi defended Myanmar’s army at the UN’s top court in 2019. Seven years later, that same court has now ruled that the army committed genocide against the Rohingya. Analysts say the ruling will change little inside the Southeast Asian nation, where roughly 90 per cent of the population is Buddhist and hostility towards the mostly Muslim ethnic minority group is deep rooted. Yet it may spell the end of any political comeback hopes for Suu Kyi. The International Court of Justice, the UN...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:00:15+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
-        "url": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands",
-        "summary": "Claims that Chinese teachers are being hit by a surge in “irrational” complaints from parents have thrust the country’s deep-seated educational anxieties back into the spotlight. A recent report by state broadcaster CCTV highlighted the issue, including one parent who complained that the class teacher’s maternity leave would disrupt their child’s academic progress. “Must teachers have children? Can [the school] guarantee that the new teacher won’t get pregnant?” the parent wrote in a letter that...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T02:00:13+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "A pivotal election for Hong Kong’s future",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future",
-        "summary": "On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s political and economic future. Coming after the launch of Hong Kong’s first five-year plan and ahead of the 30th anniversary of its reunification with China, the elections offered a glimpse into the priorities, aspirations and political dynamics that will shape Hong Kong in the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T01:30:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
-        "url": "https://www.scmp.com/news/china/politics/article/3376160/will-kmts-setbacks-taiwans-local-elections-affect-its-chances-2028",
-        "summary": "Despite its high-profile win in Taipei, the KMT’s setbacks in Taiwan’s local elections – including an unexpected defeat in the central bellwether of Taichung – have sounded alarms throughout the opposition camp, raising fresh questions about its momentum heading into 2028’s leadership contest, according to analysts. The Kuomintang won just 11 of Taiwan’s 22 city and county races on Saturday – down from 15 – while the ruling Democratic Progressive Party’s (DPP) tally rose from five to 10, a net...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-11-29T01:08:00+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
       }
     ],
     "europe": [
+      {
+        "title": "Fake news, finance and AI: Everything government is changing in major curriculum overhaul",
+        "url": "https://www.independent.co.uk/news/uk/home-news/curriculum-reform-education-schools-lucy-powell-b3093532.html",
+        "summary": "The measure will be compulsory for primary schools, with secondary institutions given greater flexibility",
+        "source": "The Independent — Education",
+        "published": "2026-11-29T19:51:26+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "europe"
+      },
+      {
+        "title": "Lucy Powell promises to be ‘tiger mum for whole country’ with major curriculum overhaul",
+        "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-reform-b3093439.html",
+        "summary": "Education secretary denies claims Labour is ‘dumbing down’",
+        "source": "The Independent — Education",
+        "published": "2026-11-29T16:11:39+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "europe"
+      },
       {
         "title": "ArtBiz offers free learning resources to support creative entrepreneurship",
         "url": "https://efvet.org/artbiz-offers-free-learning-resources-to-support-creative-entrepreneurship/",
@@ -8349,39 +8506,39 @@
           "tvet"
         ],
         "region": "europe"
-      },
-      {
-        "title": "Speakers: Skills Integration in Investment Operations",
-        "url": "https://www.etf.europa.eu/en/torino-global-skills-summit-2026/speakers-skills-integration",
-        "summary": "Speakers: Skills Integration in Investment Operations Language English susiehowells@h… Thu, 05/11/2026 - 13:54 Short title Speakers: Skills Integration in Investment Operations Year 2025 Node owner susiehowells@hotmail.com Alert node owner Off Alert node owner period (in days) 0 Dimensions Dimension title Skills as a driver of investment impact Dimension intro text This High-Level Roundtable brings together senior representatives of Multilateral Development Banks, the European Commission and partner institutions to review progress since the 2025 Torino Roundtable and discuss the next phase of ",
-        "source": "ETF — European Training Foundation",
-        "published": "2026-11-05T12:54:00+00:00",
-        "stream": "tvet",
-        "streams": [
-          "tvet"
-        ],
-        "region": "europe"
-      },
-      {
-        "title": "Why classroom conditions are back on the agenda",
-        "url": "https://www.etf.europa.eu/en/node/13846",
-        "summary": "Why classroom conditions are back on the agenda Image Read the story How PISA 2025 data can show what students really experience at school, from attendance to digital distraction, in 20 ETF partner countries.",
-        "source": "ETF — European Training Foundation",
-        "published": "2026-10-30T13:51:53+00:00",
-        "stream": "tvet",
-        "streams": [
-          "tvet"
-        ],
-        "region": "europe"
       }
     ],
     "north_america": [
+      {
+        "title": "Theodore Zeldin, Historian Who Dazzled the French, Dies at 93",
+        "url": "https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html",
+        "summary": "An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.",
+        "source": "New York Times — Education",
+        "published": "2026-11-29T19:36:51+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Why School Districts Are Using Corporate Buzzwords to Rebrand School Closures",
+        "url": "https://www.the74million.org/article/why-school-districts-are-using-corporate-buzzwords-to-rebrand-school-closures/",
+        "summary": "A sleek Minneapolis school district webpage markets a “districtwide effort to reimagine a district where every student thrives.” A Tucson, Arizona school district presentation promises that the community is “Reimagining Our Schools Together.” In Fort Worth, Texas, parents can read about how students will be afforded “Better Spaces. Greater Opportunities.” They are moving “Forward Together.” […]",
+        "source": "The 74 Million",
+        "published": "2026-11-29T17:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "north_america"
+      },
       {
         "title": "Our Education System Is Broken. You Can Help Fix It.",
         "url": "https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html",
         "summary": "Here’s how you can give back this holiday season.",
         "source": "New York Times — Education",
-        "published": "2026-11-29T13:56:27+00:00",
+        "published": "2026-11-29T13:56:28+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -8401,30 +8558,6 @@
         "region": "north_america"
       },
       {
-        "title": "How We Chose the 10 Most Important Days of the Last 175 Years",
-        "url": "https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html",
-        "summary": "A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.",
-        "source": "New York Times — Education",
-        "published": "2026-11-29T10:00:56+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.",
-        "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-        "summary": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
-        "source": "New York Times — Education",
-        "published": "2026-11-29T08:00:11+00:00",
-        "stream": "labor",
-        "streams": [
-          "labor"
-        ],
-        "region": "north_america"
-      },
-      {
         "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
         "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
         "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
@@ -8433,6 +8566,18 @@
         "stream": "policy",
         "streams": [
           "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "The Show Goes On for an Indiana High School Band in Macy’s Parade",
+        "url": "https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html",
+        "summary": "The Concord Marching Minutemen took a bus to New York City from Elkhart, Ind. They weren’t leaving until they got to play the Macy’s parade.",
+        "source": "New York Times — Education",
+        "published": "2026-11-28T18:47:24+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
         ],
         "region": "north_america"
       },
@@ -8841,18 +8986,6 @@
         "stream": "school",
         "streams": [
           "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Lisa L. Thompson Is Bringing More Women Into the Pulpit — and the Classroom",
-        "url": "https://www.nytimes.com/2026/11/24/nyregion/aliya-latif.html",
-        "summary": "Lisa L. Thompson is Union Theological Seminary’s first Black president. She hopes to make the university as accessible as possible.",
-        "source": "New York Times — Education",
-        "published": "2026-11-24T16:00:56+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "north_america"
       }
