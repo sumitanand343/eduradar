@@ -386,6 +386,18 @@
     ],
     "school": [
       {
+        "title": "Some Called Her a Short-Timer. Ypsilanti’s Superintendent Proved Them Wrong",
+        "url": "https://www.the74million.org/article/some-called-her-a-short-timer-ypsilantis-superintendent-proved-them-wrong/",
+        "summary": "Soon after Alena Zachery-Ross took on the superintendent’s role in Ypsilanti Community Schools, she learned that some were quietly referring to her tenure as NFL, and it had nothing to do with football. The NFL stood for “not for long,” and the implication was that she would be a short-timer. Zachery-Ross understood the sentiment, even […]",
+        "source": "The 74 Million",
+        "published": "2026-12-06T17:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "French teens demand right to vote at 16 over lack of school funding",
         "url": "https://www.scmp.com/news/world/europe/article/3377034/french-teens-demand-right-vote-16-over-lack-school-funding",
         "summary": "After months of demanding better learning conditions at protests, some of France’s high-school students want the law changed so 16- and 17-year-olds can vote in presidential polls next year. At a demonstration in Paris, 17-year-old Brune said she was frustrated she could not cast a ballot in the two-round election to replace President Emmanuel Macron. “It also affects my future,” she said, as voting intention surveys suggest the far-right will lead in the first round. “The people making...",
@@ -801,18 +813,6 @@
         "source": "Financial Times — Education",
         "published": "2026-11-30T17:59:11+00:00",
         "region": "global",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Kobi Yamada on Helping Young Children Grasp Big Ideas",
-        "url": "https://www.the74million.org/zero2eight/kobi-yamada-on-helping-young-children-grasp-big-ideas/",
-        "summary": "To grasp an abstract concept, young children need something concrete they can anchor it to — something they can connect to emotionally. In Kobi Yamada’s first book, “What Do You Do With an Idea?,” published in 2014, an idea is represented as an egg with legs and a crown. The words and pictures give young […]",
-        "source": "The 74 Million",
-        "published": "2026-11-30T17:30:00+00:00",
-        "region": "north_america",
         "streams": [
           "school"
         ],
@@ -1297,8 +1297,164 @@
         "url": "https://kathmandupost.com/national/2026/12/06/swiss-foundation-commits-rs170-million-to-education-project-in-helambu",
         "summary": "The seven-year programme will provide higher education scholarships, strengthen school-level learning and expand employment opportunities for young people in Sindhupalchok.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-12-06T14:57:41.012965+00:00",
+        "published": "2026-12-06T23:47:33.578927+00:00",
         "region": "south_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Can Hong Kong’s student housing boom keep growing as supply starts to build?",
+        "url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+        "summary": "Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 per cent in London over the past year and 1.4 per cent in Sydney. Growth was 1.1 per cent in the US, while Dublin recorded no real rental growth because of its 2 per cent annual rent cap, according to...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T23:00:17+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike",
+        "url": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
+        "summary": "The US military said on Sunday it had killed two people it called “narco-terrorists” in a strike on a boat in the Caribbean. The strike is the latest in a series of attacks on boats that the US military says are involved in drug-running, which rights groups and legal experts have said may amount to extrajudicial killings. US Southern Command (SOUTHCOM) said the “go-fast vessel” was “operating along established narco-trafficking routes” and that “confirmed intelligence” linked it to drug...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T22:53:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "US says downed F-16 fighter jet ‘incorrectly targeted’ by own side",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
+        "summary": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether it had been shot down. The American fighter jet went down on Friday and the pilot was rescued. “CENTCOM’s preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,” US Central Command said on Sunday, referencing its...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T22:08:05+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+        "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+        "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots. Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022. “Who is [the] boss in the room? Putin or Trump?” Zelensky said...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T21:30:07+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "What will a future China look like?",
+        "url": "https://www.scmp.com/opinion/china-opinion/article/3376604/what-will-future-china-look",
+        "summary": "Back in September, historian Xu Guoqi told me Beijing would go big in November for the 160th anniversary of Sun Yat-sen’s birth. He was right. On November 12, President Xi Jinping led a grand ceremony at the Great Hall of the People to honour Sun. Xi hailed him as “a great national hero, a great patriot, and a great pioneer of China’s democratic revolution”. Chinese Communists, he said, are “the most steadfast supporters, the most loyal collaborators and the most faithful successors” to Sun’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T21:30:06+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Israel’s Gadi Eisenkot, the ex-military chief set to replace Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+        "summary": "Reserved, media-shy ⁠and a relative political newcomer, Israel’s former military chief Gadi Eisenkot presents a clear contrast to Benjamin Netanyahu, the veteran leader he is poised to unseat. His image as a straight-talking security hawk from humble roots resonated among voters at the polls in October. The 66-year-old served in the Israeli military for four decades, rising through the ranks to become chief of staff from 2015 to 2019. Eisenkot’s public standing is also bound up with the personal...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T20:33:37+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+        "summary": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he ⁠has formed a government, with ‌a confidence vote expected ‌within days. The parliamentary ⁠vote ⁠of confidence ‌in his new government will ‌determine whether ‌Eisenkot ‌and his coalition ⁠of centrist, right and ⁠left-wing parties will unseat Netanyahu ‌and ‌his far-right partners. That could set the stage for a turn in Israeli policy towards the Palestinians...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T20:01:43+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Manchester City officials misled inquiry into club finances, commission says",
+        "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
+        "summary": "Manchester City board member Simon Pearce and chief ⁠executive Ferran Soriano misled an independent commission ⁠investigating the club’s finances, according to a 958-page ruling published ⁠by the Premier League on Sunday. The Premier League released the independent commission’s full decision and 37 appendices weeks after announcing that City had been found guilty of 114 breaches of its financial rules over a nine-season period, accusing the club of using “sham contracts” to artificially inflate...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T19:10:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+        "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+        "summary": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences and expedites the transition to lighter prison regimes for those who sought to prevent left-wing President Luiz Inacio Lula da Silva’s inauguration after his victory over Bolsonaro in the October 2022...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T18:14:26+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Le Pen meets Meloni in Rome as Europe’s conservatives and far-right weigh their next moves",
+        "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+        "summary": "Italian Prime Minister Giorgia Meloni and front-running French presidential candidate Marine Le Pen met on Sunday in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances. Le Pen posted a short video of the meeting on social media, saying she was “deeply honoured” to be received by Meloni. Later on Sunday, Le Pen addressed several thousand people at a conservative gathering in Rome where Meloni had spoken the day before. With...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:43:05+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
+        "summary": "Hong Kong has slammed a joint statement on human rights in China issued by the United States and 12 other countries accusing the city of “harsh sentences” on activists, saying it contained “untrue and biased” accusations against the government’s efforts to safeguard national security and protect human rights. A government spokesman said on Sunday evening that city authorities safeguarded national sovereignty, security and development interests while also firmly adhering to the rule of law and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:09:14+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028",
+        "summary": "US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek re-election in 2028, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majority leader. “This morning, I am announcing I will not be running for re-election in 2028,” Schumer posted on social media. Schumer, the top Senate Democrat since 2016, released ‌the news days after his party colleagues chose him for another term as their Senate leader. In another...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:08:19+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
+        "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+        "summary": "Ukrainian President Volodymyr Zelensky said on Sunday he was in the United Kingdom for a visit aimed at “strengthening” cooperation with London. Zelensky’s Facebook account posted a video of him disembarking a plane and embracing UK defence minister Wes Streeting, as well as greeting other officials. “We are working on strengthening our cooperation and preparing very important decisions,” the post said. The surprise visit comes as Kyiv and its European allies seek to apply further pressure on...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T16:38:27+00:00",
+        "region": "east_asia",
         "streams": [
           "higher"
         ],
@@ -1521,9 +1677,9 @@
         "stream": "higher"
       },
       {
-        "title": "Manulife Hong Kong breach exposes data of over 75,000 amid wave of AI attacks",
+        "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
         "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-        "summary": "Personal details of more than 75,000 clients and agents at Manulife’s Hong Kong arm have been put at risk following a data breach, and about 300 private institutions have sought government help for emergency checks on their systems amid a wave of AI-driven cyberattacks. As companies moved to bolster their defences, Standard Chartered Bank Hong Kong temporarily suspended its online banking services on Sunday to “implement additional security measures”. On Sunday evening, the Department of Health...",
+        "summary": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online systems amid a wave of AI-driven cyberattacks. Personal details of more than 75,000 clients and agents at Manulife were put at risk following a breach, while the Department of Health said on Sunday that Baptist Hospital reported unauthorised access last month to...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-06T06:00:35+00:00",
         "region": "east_asia",
@@ -1749,168 +1905,12 @@
         "stream": "higher"
       },
       {
-        "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
-        "summary": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Council Member Susan Zhuang, who organised the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him and called for a hate crime investigation,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T22:53:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
-        "summary": "At the National Museum of Anthropology in Manila, a woven mat made from buri, a natural fibre extracted from the leaves of a palm native to the Philippines, carries a message from another era. Woven into its fibres are the words “America–Philippines Victory 1945”. An accompanying label describes it as one of several mats commemorating “the liberation of the Philippines by the Americans” at the end of World War II. A short distance away, the Manila American Cemetery and Memorial holds the remains...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T22:00:16+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
         "title": "Manamela Orders Urgent Fixes to Delayed Disability Programme, Unveils R1bn Skills and Agriculture Drive",
         "url": "https://www.ednews.africa/p/manamela-orders-urgent-fixes-to-delayed",
         "summary": "Minister says disability training programmes have reached only a fraction of intended beneficiaries, while new agricultural college funding will support more than 2,000 students and strengthen sector",
         "source": "EdNews Africa",
         "published": "2026-12-05T21:30:18+00:00",
         "region": "east_africa",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Why UK and China are better off cooperating on financial services",
-        "url": "https://www.scmp.com/opinion/world-opinion/article/3376712/why-uk-and-china-are-better-cooperating-financial-services",
-        "summary": "Speaking as a South African serving as lord mayor of the City of London, the origin of Standard Chartered resonates with me. It brought together a bank founded in 1853 to serve Asia and another founded to serve South Africa. Today, it is a global bank headquartered in London and a leading bank in the region, with more than 170 years of continuous operations in China. Few businesses better illustrate how interconnected the British and Chinese economies are. Chinese financial institutions, in...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T21:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
-        "summary": "Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack on soldiers preparing for deployment. His execution – the first conducted by the military since 1961 and the only one by a firing squad since 1945 – was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack. The commandant of the United States Disciplinary...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T19:53:05+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
-        "summary": "Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered spinal injury patient to killer of UnitedHealthcare CEO Brian Thompson. Ahead of his federal sentencing later this month, Mangione apologised to Thompson’s family and his own in a letter to the judge who will decide his punishment. And Mangione, whom some people have lionised as a standard-bearer for frustrations with the US healthcare system,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T19:40:59+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-        "summary": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said on Saturday. All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T17:42:49+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong police arrest 2 over flat rental scam targeting mainland Chinese students",
-        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376990/hong-kong-police-arrest-2-over-flat-rental-scam-targeting-mainland-chinese-students",
-        "summary": "Hong Kong police have arrested two women and dismantled an alleged syndicate that targeted mainland Chinese students through a series of rental scams involving losses of HK$150,000 (US$19,230). Police on Saturday said the syndicate, comprising a licensed agent and at least four suspects, targeted mainland students who needed short-term rental properties by posting below-market listings on popular local property websites and social media. The suspects then pitched subdivided flats in Tsim Sha...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T15:33:48+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Gaza floods increase health risks for tent families",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
-        "summary": "Heavy rain in Gaza this week has flooded crowded tent camps where some 1.4 million displaced Palestinians are living, submerging shelters and roads and soaking blankets and clothing. As families bailed water from their tents and struggled to stay warm, aid groups ramped up warnings about war-damaged infrastructure across the territory that could leave Palestinians more exposed to health hazards this winter than in any of the previous three since the war began. The most vulnerable, these groups...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T14:56:59+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong to expand initiatives to attract international students, talent to city",
-        "url": "https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city",
-        "summary": "Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research, the education minister has said. Secretary for Education Christine Choi Yuk-lin said on Saturday that Hong Kong offered a rare concentration of academic strength, backed by national support and the city’s connectivity with the world. “We remain the only city in the world with...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T14:37:22+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Gambians vote for president, incumbent Barrow seeks 3rd term",
-        "url": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term",
-        "summary": "Gambians began voting on Saturday, dropping marbles into metal drums to choose a president. Incumbent Adama Barrow is favoured to win a third term despite stalled democratic reforms and a lack of jobs that has pushed young Gambians to risk dangerous sea crossings to Europe. Barrow came to power in 2017 after defeating long-time leader Yahya Jammeh, whose 22-year rule was marked by widespread human rights abuses. Barrow was re-elected in 2021. Running for the National People’s Party, or NPP,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T14:11:36+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
-        "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
-        "summary": "China is exploring a growing range of military applications for trimarans – vessels with three hulls – as advances in autonomous navigation and uncrewed systems reshape how warships are designed, crewed and armed. These technological developments are making trimarans and other multihull vessels more attractive to navies. In China’s case, geography and a willingness to experiment could lead it to favour relatively inexpensive, versatile platforms capable of performing different missions and...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T14:00:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-        "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
-        "summary": "China’s Tianwen-2 probe has collected its first samples from asteroid 2016 HO3, a quasi-satellite of Earth, according to the national space agency. The feat marks a milestone in Beijing’s push to join the United States and Japan in bringing back pristine space rocks thought to hold clues to the early formation of the solar system. The probe briefly touched down on the asteroid’s surface on Saturday, the China National Space Administration (CNSA) told state news agency Xinhua. It said the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T13:21:48+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3376979/chefs-new-york-subway-murder-sparks-widespread-grief-and-anger-chinese-social-media",
-        "summary": "The death of a 42-year-old Chinese-born chef following a subway attack in New York has sparked widespread grief and outrage online, heightening concerns about issues such as the vulnerability of ethnic Chinese people overseas, juvenile crime and the safety of late-night workers. On Friday, the family of Liang Jiecai, also known as Jacky, announced that he had died, nine days after a group of youths attacked him on a Brooklyn subway platform as he travelled home from an 11-hour restaurant...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T13:00:10+00:00",
-        "region": "east_asia",
         "streams": [
           "higher"
         ],
@@ -2254,6 +2254,18 @@
       }
     ],
     "tvet": [
+      {
+        "title": "Project Manager in Odessa",
+        "url": "https://reliefweb.int/job/4241447/project-manager-odessa",
+        "summary": "Country: Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI. It supports the recovery of the agro-production sector in Odesa Oblast through better water management, value-chain development, vocational training and employment for young people, women and veterans. AVSI leads the vocational training and employability component and supports local agricultural businesses. Aim of the position",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T16:36:15+00:00",
+        "region": "global",
+        "streams": [
+          "tvet"
+        ],
+        "stream": "tvet"
+      },
       {
         "title": "P-GENIUS: Making Vocational Education More Inclusive Through Artificial Intelligence",
         "url": "https://efvet.org/p-genius-making-vet-inclusive-ai/",
@@ -2645,6 +2657,18 @@
       }
     ],
     "labor": [
+      {
+        "title": "From First Job to Future Mentor: Deaf Barista Inspires Through Mugg & Bean’s Youth Employment Journey",
+        "url": "https://www.ednews.africa/p/from-first-job-to-future-mentor-deaf",
+        "summary": "Nearly 300 young South Africans have gained paid work experience through Mugg & Bean’s YES partnership, with one Deaf barista now dreaming of training the next generation.",
+        "source": "EdNews Africa",
+        "published": "2026-12-06T19:44:26+00:00",
+        "region": "east_africa",
+        "streams": [
+          "labor"
+        ],
+        "stream": "labor"
+      },
       {
         "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
         "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
@@ -3912,6 +3936,30 @@
     ],
     "policy": [
       {
+        "title": "Harvard Business School Is Teaching … Spirituality?",
+        "url": "https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html",
+        "summary": "As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.",
+        "source": "New York Times — Education",
+        "published": "2026-12-06T19:31:19+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "UPPSC exam row: Waiting list for a better future",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-waiting-list-for-a-better-future/article71783621.ece",
+        "summary": "With Uttar Pradesh’s government-job recruitment exercise facing legal challenges, young job aspirants are uncertain of what the future holds",
+        "source": "The Hindu — Education",
+        "published": "2026-12-06T17:49:24+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "K-IV pipeline-laying work on Karachi's University Road remains incomplete even after a year",
         "url": "https://www.dawn.com/news/2049306/k-iv-pipeline-laying-work-on-karachis-university-road-remains-incomplete-even-after-a-year",
         "summary": "• Lines between Nipa Chowrangi and Hassan Square were to be laid in two months when excavation began in Nov 2025 • Situation on ground suggests project’s latest deadline of Dec 31 is set to be missed • KWSSIP official cites relocation of utility lines as main reason for delays in work KARACHI: Even after more than a year, work on laying giant pipes as part of the K-IV augmentation project on the 2.7-kilometre University Road stretch is yet to be completed, causing prolonged hardship to residents, motorists and thousands of students studying at nearby universities, who have already been worst h",
@@ -4277,18 +4325,6 @@
         "summary": "An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.",
         "source": "New York Times — Education",
         "published": "2026-12-03T21:36:49+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Viral Sweatshirt Spoof",
-        "url": "https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html",
-        "summary": "We look at one student’s sweatshirt design.",
-        "source": "New York Times — Education",
-        "published": "2026-12-03T17:06:43+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -4853,18 +4889,6 @@
         "summary": "Students warn of rising academic stress, heavier workloads, and growing reliance on AI to meet deadlines, while faculty report significantly less time for feedback and research.",
         "source": "The Hindu — Education",
         "published": "2026-11-30T05:35:53+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Faculty recruitment: Why universities should go beyond journal metrics for assessing published research",
-        "url": "https://www.thehindu.com/education/faculty-recruitment-why-universities-should-go-beyond-journal-metrics-for-assessing-published-research/article71733740.ece",
-        "summary": "India’s evaluation mechanism should be open to critical evaluation based on both academic achievement and institutional performance.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-30T05:31:49+00:00",
         "region": "south_asia",
         "streams": [
           "policy"
@@ -5836,6 +5860,18 @@
     ],
     "funding": [
       {
+        "title": "ILO External Collaboration Contract Terms of Reference",
+        "url": "https://reliefweb.int/job/4241527/ilo-external-collaboration-contract-terms-reference",
+        "summary": "Country: Iraq Organization: International Labour Organization Closing date: 14 Dec 2026 ILO External Collaboration Contract Terms of Reference Background and purpose The PROSPECTS Partnership for Improving Prospects for Host Communities and Forcibly Displaced Persons was launched in 2019 by the Government of the Netherlands, bringing together the International Labour Organization (ILO), IFC, UNHCR, UNICEF and the World Bank. Operating in eight countries, including Iraq, the partnership aims to improve access to education, skills development, employment, livelihoods and protection for forcibly ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-06T20:38:53+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "Falling office and shop vacancies signal improving Hong Kong economy, Paul Chan says",
         "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377022/falling-office-and-shop-vacancies-signal-improving-hong-kong-economy-paul-chan-says",
         "summary": "Falling vacancy rates for prime offices and street shops in major retail districts over recent months point to an improving business environment and economy in Hong Kong, the finance chief has said. Financial Secretary Paul Chan Mo-po also said he would lead a 20-member delegation on a five-day visit to Xian, Chongqing and Chengdu in mainland China from Monday, as the government stepped up efforts to attract higher-value-added operations and help companies expand in the city. In his weekly...",
@@ -5848,11 +5884,191 @@
         "stream": "funding"
       },
       {
+        "title": "Heavy Duty Driver",
+        "url": "https://reliefweb.int/job/4241489/heavy-duty-driver",
+        "summary": "Country: Uganda Organization: CTG (Committed To Good) Closing date: 8 Dec 2026 Overview of position CTG is looking for a Heavy Duty Driver to support its client operations in Uganda. The Heavy Vehicle Driver will be responsible for driving heavy-duty trucks, including car carriers, flatbed or lowbed trailer trucks, heavy goods vehicles, and Material Handling Equipment; loading and unloading such vehicles; and delivering heavy equipment or goods to various locations within the Area of Operations (AOR). The post is based in Entebbe, Uganda. The candidates must be national of Uganda. The incumben",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T12:35:32+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Coordinateur(trice) ECRC (Exclusivement réservé aux nationaux)",
+        "url": "https://reliefweb.int/job/4241488/coordinateurtrice-ecrc-exclusivement-reserve-aux-nationaux",
+        "summary": "Country: Cameroon Organization: Danish Refugee Council Closing date: 18 Dec 2026 Titre du poste : Coordinateur(trice) ECREC Managé par : Cheffe des Programmes Relevant de : N/A Lieu d'affectation : Garoua-Boulaï, avec déplacements réguliers vers Yaoundé Zone d'opération : Régions Adamaoua, Est, Extrême Nord, et Nord-Ouest Période d'emploi : 1 an renouvelable Type de contrat (expatrié/national/stagiaire) : Contrat national Salaire et avantages sociaux : Non-Management, band G Introduction Le Conseil Danois pour les Réfugiés (DRC) porte assistance aux réfugiés et aux personnes déplacées à traver",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T11:10:04+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "PROGRAM COORDINATOR - UKRAINE",
+        "url": "https://reliefweb.int/job/4241484/program-coordinator-ukraine",
+        "summary": "Country: Ukraine Organization: Action contre la Faim France Closing date: 3 Jan 2027 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les s",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T03:16:01+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Roving Family Support Supervisor",
+        "url": "https://reliefweb.int/job/4241480/roving-family-support-supervisor",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T22:07:06+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Roving Family Support Specialist",
+        "url": "https://reliefweb.int/job/4241476/roving-family-support-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T21:03:00+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Roving Family Support Specialist",
+        "url": "https://reliefweb.int/job/4241473/roving-family-support-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T20:45:18+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "LEGAL ADVISOR",
+        "url": "https://reliefweb.int/job/4241466/legal-advisor",
+        "summary": "Country: Côte d'Ivoire Organization: Médecins Sans Frontières Closing date: 24 Dec 2026 Médecins Sans Frontières, founded in 1971, is an international medical humanitarian organization that provides emergency medical assistance to people affected by conflict, epidemics, disasters or exclusion from health care. Our teams are made up of tens of thousands of medical professionals, logistics, administrative and various other professions, all guided by our medical ethics and our principles of impartiality, independence and neutrality. MSF WaCA, created in 2019, is the first MSF headquarters in Afri",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T18:11:07+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Program Assistant (WASH and Infrastructure)",
+        "url": "https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure",
+        "summary": "Country: Kenya Organization: CTG (Committed To Good) Closing date: 10 Dec 2026 Overview of position Under the overall supervision of the WASH, Shelter and Infrastructure Programme Coordinator, and the direct supervision of the National Programme Officer (Shelter and Settlement), and in coordination with relevant departments, support units and sub-office teams, the Program Assistant Engineer (Shelter and Settlement) will assist in the planning, implementation and monitoring of the client's Shelter and Settlement initiatives in Kakuma and Dadaab, Kenya. Specifically, s/he will provide technical ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T17:20:50+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "Final Call : Application for the Opportunity Desk Impact Challenge (ODIC) 2026 is Closing Soon!",
         "url": "https://opportunitydesk.org/2026/12/04/final-call-applications-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon/",
         "summary": "Have you applied for the Opportunity Desk Impact Challenge (ODIC) 2026? If not, now is the time! Apply here Across the world, young people are challenging the status quo, developing innovative solutions and transforming their communities, often with limited resources and recognition. At Opportunity Desk, we believe these efforts deserve to be celebrated, amplified and [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-04T16:22:18+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Finance Systems and Projects Executive (Maternity Cover)",
+        "url": "https://reliefweb.int/job/4241437/finance-systems-and-projects-executive-maternity-cover",
+        "summary": "Country: United Kingdom of Great Britain and Northern Ireland Organization: Sightsavers Closing date: 13 Dec 2026 Organisation: Sightsavers Location: United Kingdom (Remote working within the UK, with occasional attendance at Haywards Heath office) Contract: 12-month Fixed Term Contract (Maternity Cover) Salary: £32,000 - £36,000 per annum (dependent on experience) Closing Date: 13 December 2026 About Sightsavers Sightsavers is an international organisation working in more than 30 countries to eliminate avoidable blindness and promote the rights of people with disabilities. We work with govern",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:55:42+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Project Assistant (G3) - 2 Positions",
+        "url": "https://reliefweb.int/job/4241434/project-assistant-g3-2-positions",
+        "summary": "Country: Belgium Organization: International Organization for Migration Closing date: 15 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. IOM is committed t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:31:26+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Clinical Therapist",
+        "url": "https://reliefweb.int/job/4239613/clinical-therapist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:17:32+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Infrastructure Lead",
+        "url": "https://reliefweb.int/job/4241430/infrastructure-lead",
+        "summary": "Organization: UN High Commissioner for Refugees Closing date: 15 Dec 2026 Title: Infrastructure Lead Duty station: Homebased Section/Unit: Technical Support Section, DEPS, HQ Geneva ICA Level: IICA-3 Corresponding level: P4 Duration: from 18/01/2027 to 31/12/2027 1. General Background In line with the UNHCR strategic forward-looking protection and solutions priorities, sustainable responses and the Global Compact on Refugees, sustainable water supply responses support protection, dignity, access to basic rights and self-reliance by accelerating the inclusion of refugee-hosting areas within loc",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:11:15+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Senior Data & Quality Assurance Specialist",
+        "url": "https://reliefweb.int/job/4239610/senior-data-quality-assurance-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:08:41+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Mental Health Rehabilitation Specialist (MHRS)",
+        "url": "https://reliefweb.int/job/4239598/mental-health-rehabilitation-specialist-mhrs",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:06:41+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "24066 Mental Health and Psychosocial Support (MHPSS) Officer (P)",
+        "url": "https://reliefweb.int/job/4241425/24066-mental-health-and-psychosocial-support-mhpss-officer-p",
+        "summary": "Country: Gambia Organization: International Organization for Migration Closing date: 17 Dec 2026 In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reintegrat",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:58:58+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5872,11 +6088,47 @@
         "stream": "funding"
       },
       {
+        "title": "24067 Reintegration Officer (P)",
+        "url": "https://reliefweb.int/job/4241421/24067-reintegration-officer-p",
+        "summary": "Country: Gambia Organization: International Organization for Migration Closing date: 17 Dec 2026 In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s (EU) Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reint",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:51:28+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "23599 Programme Support Officer (Migration Health) (P)",
+        "url": "https://reliefweb.int/job/4241420/23599-programme-support-officer-migration-health-p",
+        "summary": "Country: Congo Organization: International Organization for Migration Closing date: 13 Dec 2026 Since 2016, the International Organization for Migration (IOM) has supported migration health initiatives in the Democratic Republic of the Congo (DRC). Within its Health, Border and Mobility Management (HBMM) framework, IOM delivers and promotes comprehensive, immediate and longer-term preventive and curative health programmes that are beneficial, accessible and equitable for migrants, mobile populations, displaced communities and other vulnerable and hard-to-reach populations. IOM works within the",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:45:45+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "International Food Policy Research Institute (IFPRI) Research Fellow 2027",
         "url": "https://opportunitydesk.org/2026/12/04/ifpri-research-fellow-2027/",
         "summary": "Deadline: December 15, 2026 Applications are open for the International Food Policy Research Institute (IFPRI) Research Fellow 2027. The International Food Policy Research Institute (IFPRI) seeks a qualified candidate to serve as Associate Research Fellow or Research Fellow I in its Poverty, Gender, and Inclusion Unit. The position is based in Washington, DC or Dhaka, [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-04T14:31:47+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Grants Manager Ethiopia Addis Ababa",
+        "url": "https://reliefweb.int/job/4241407/grants-manager-ethiopia-addis-ababa",
+        "summary": "Country: Ethiopia Organization: Norwegian Refugee Council Closing date: 27 Dec 2026 Background: The Norwegian Refugee Council (NRC) has worked in Ethiopia since 2011, providing life-saving assistance and protection to refugees, internally displaced people, returnees and host communities, including in some of the country’s hardest-to-reach locations. NRC Ethiopia’s programmes cover Shelter; Water, Sanitation and Hygiene (WASH); Information, Counselling and Legal Assistance (ICLA); Protection from Violence (PfV), and Education. NRC also provides cash assistance and strengthens local market syste",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:00:10+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -6132,6 +6384,18 @@
   "regions": {
     "global": [
       {
+        "title": "ILO External Collaboration Contract Terms of Reference",
+        "url": "https://reliefweb.int/job/4241527/ilo-external-collaboration-contract-terms-reference",
+        "summary": "Country: Iraq Organization: International Labour Organization Closing date: 14 Dec 2026 ILO External Collaboration Contract Terms of Reference Background and purpose The PROSPECTS Partnership for Improving Prospects for Host Communities and Forcibly Displaced Persons was launched in 2019 by the Government of the Netherlands, bringing together the International Labour Organization (ILO), IFC, UNHCR, UNICEF and the World Bank. Operating in eight countries, including Iraq, the partnership aims to improve access to education, skills development, employment, livelihoods and protection for forcibly ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-06T20:38:53+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Learning Sales Gamification Strategies for FMCG and CPG Brands",
         "url": "https://elearningindustry.com/learning-sales-gamification-strategies-for-fmcg-and-cpg-brands",
         "summary": "Sales gamification helps FMCG and CPG brands motivate sales teams, improve retail execution, increase product visibility, strengthen distribution, and boost productivity. This post was first published on eLearning Industry .",
@@ -6192,6 +6456,30 @@
         "region": "global"
       },
       {
+        "title": "Heavy Duty Driver",
+        "url": "https://reliefweb.int/job/4241489/heavy-duty-driver",
+        "summary": "Country: Uganda Organization: CTG (Committed To Good) Closing date: 8 Dec 2026 Overview of position CTG is looking for a Heavy Duty Driver to support its client operations in Uganda. The Heavy Vehicle Driver will be responsible for driving heavy-duty trucks, including car carriers, flatbed or lowbed trailer trucks, heavy goods vehicles, and Material Handling Equipment; loading and unloading such vehicles; and delivering heavy equipment or goods to various locations within the Area of Operations (AOR). The post is based in Entebbe, Uganda. The candidates must be national of Uganda. The incumben",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T12:35:32+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Coordinateur(trice) ECRC (Exclusivement réservé aux nationaux)",
+        "url": "https://reliefweb.int/job/4241488/coordinateurtrice-ecrc-exclusivement-reserve-aux-nationaux",
+        "summary": "Country: Cameroon Organization: Danish Refugee Council Closing date: 18 Dec 2026 Titre du poste : Coordinateur(trice) ECREC Managé par : Cheffe des Programmes Relevant de : N/A Lieu d'affectation : Garoua-Boulaï, avec déplacements réguliers vers Yaoundé Zone d'opération : Régions Adamaoua, Est, Extrême Nord, et Nord-Ouest Période d'emploi : 1 an renouvelable Type de contrat (expatrié/national/stagiaire) : Contrat national Salaire et avantages sociaux : Non-Management, band G Introduction Le Conseil Danois pour les Réfugiés (DRC) porte assistance aux réfugiés et aux personnes déplacées à traver",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T11:10:04+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Video Or Step-By-Step Guide? What Research Says About Teaching Software Tasks",
         "url": "https://elearningindustry.com/video-or-step-by-step-guide-what-research-says-about-teaching-software-tasks",
         "summary": "Should software training be a video or a step-by-step guide? Research on software tutorials, attention, and performance support points to both: short videos to show a task, scannable steps to do it, and a design that survives the next interface change. This post was first published on eLearning Industry .",
@@ -6236,6 +6524,18 @@
         "stream": "school",
         "streams": [
           "school"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "PROGRAM COORDINATOR - UKRAINE",
+        "url": "https://reliefweb.int/job/4241484/program-coordinator-ukraine",
+        "summary": "Country: Ukraine Organization: Action contre la Faim France Closing date: 3 Jan 2027 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité depuis 45 ans. Sa mission est de sauver des vies en éliminant la faim par la prévention, la détection et le traitement de la sous-nutrition, en particulier pendant et après les s",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-05T03:16:01+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
         ],
         "region": "global"
       },
@@ -6300,6 +6600,42 @@
         "region": "global"
       },
       {
+        "title": "Roving Family Support Supervisor",
+        "url": "https://reliefweb.int/job/4241480/roving-family-support-supervisor",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T22:07:06+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Roving Family Support Specialist",
+        "url": "https://reliefweb.int/job/4241476/roving-family-support-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T21:03:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Roving Family Support Specialist",
+        "url": "https://reliefweb.int/job/4241473/roving-family-support-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) helps people whose lives and livelihoods are shattered by conflict and disaster to survive, recover, and gain control of their future. Founded in 1933, the IRC wo",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T20:45:18+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Christmas Team-Building Activities For Work: 15 Ideas That Build Real Team Skills",
         "url": "https://elearningindustry.com/christmas-team-building-activities",
         "summary": "Discover 15 Christmas team-building activities for work that strengthen communication, collaboration, trust, reflection, and team connection. This post was first published on eLearning Industry .",
@@ -6312,6 +6648,18 @@
         "region": "global"
       },
       {
+        "title": "LEGAL ADVISOR",
+        "url": "https://reliefweb.int/job/4241466/legal-advisor",
+        "summary": "Country: Côte d'Ivoire Organization: Médecins Sans Frontières Closing date: 24 Dec 2026 Médecins Sans Frontières, founded in 1971, is an international medical humanitarian organization that provides emergency medical assistance to people affected by conflict, epidemics, disasters or exclusion from health care. Our teams are made up of tens of thousands of medical professionals, logistics, administrative and various other professions, all guided by our medical ethics and our principles of impartiality, independence and neutrality. MSF WaCA, created in 2019, is the first MSF headquarters in Afri",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T18:11:07+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Government backs proposed law extending compulsory sex education to 18",
         "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
         "summary": "The bill would legally require all further education providers in England to teach RSE to under-18s.",
@@ -6320,6 +6668,30 @@
         "stream": "policy",
         "streams": [
           "policy"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Program Assistant (WASH and Infrastructure)",
+        "url": "https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure",
+        "summary": "Country: Kenya Organization: CTG (Committed To Good) Closing date: 10 Dec 2026 Overview of position Under the overall supervision of the WASH, Shelter and Infrastructure Programme Coordinator, and the direct supervision of the National Programme Officer (Shelter and Settlement), and in coordination with relevant departments, support units and sub-office teams, the Program Assistant Engineer (Shelter and Settlement) will assist in the planning, implementation and monitoring of the client's Shelter and Settlement initiatives in Kakuma and Dadaab, Kenya. Specifically, s/he will provide technical ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T17:20:50+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Project Manager in Odessa",
+        "url": "https://reliefweb.int/job/4241447/project-manager-odessa",
+        "summary": "Country: Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI. It supports the recovery of the agro-production sector in Odesa Oblast through better water management, value-chain development, vocational training and employment for young people, women and veterans. AVSI leads the vocational training and employability component and supports local agricultural businesses. Aim of the position",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T16:36:15+00:00",
+        "stream": "tvet",
+        "streams": [
+          "tvet"
         ],
         "region": "global"
       },
@@ -6348,6 +6720,18 @@
         "region": "global"
       },
       {
+        "title": "Finance Systems and Projects Executive (Maternity Cover)",
+        "url": "https://reliefweb.int/job/4241437/finance-systems-and-projects-executive-maternity-cover",
+        "summary": "Country: United Kingdom of Great Britain and Northern Ireland Organization: Sightsavers Closing date: 13 Dec 2026 Organisation: Sightsavers Location: United Kingdom (Remote working within the UK, with occasional attendance at Haywards Heath office) Contract: 12-month Fixed Term Contract (Maternity Cover) Salary: £32,000 - £36,000 per annum (dependent on experience) Closing Date: 13 December 2026 About Sightsavers Sightsavers is an international organisation working in more than 30 countries to eliminate avoidable blindness and promote the rights of people with disabilities. We work with govern",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:55:42+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Indian education agents push back on Australia’s proposed student visa deposits",
         "url": "https://thepienews.com/indian-education-agents-push-back-on-australias-proposed-student-visa-deposits/",
         "summary": "AAERI estimates that a family financing a three-year degree could have to transfer AUD $97,500 before the student applies for a visa, and wants Australia to accept verified savings, scholarships and education loans as proof of funds. The post Indian education agents push back on Australia’s proposed student visa deposits appeared first on The PIE News .",
@@ -6356,6 +6740,30 @@
         "stream": "higher",
         "streams": [
           "higher"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Project Assistant (G3) - 2 Positions",
+        "url": "https://reliefweb.int/job/4241434/project-assistant-g3-2-positions",
+        "summary": "Country: Belgium Organization: International Organization for Migration Closing date: 15 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. IOM is committed t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:31:26+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Clinical Therapist",
+        "url": "https://reliefweb.int/job/4239613/clinical-therapist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:17:32+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
         ],
         "region": "global"
       },
@@ -6372,11 +6780,71 @@
         "region": "global"
       },
       {
+        "title": "Infrastructure Lead",
+        "url": "https://reliefweb.int/job/4241430/infrastructure-lead",
+        "summary": "Organization: UN High Commissioner for Refugees Closing date: 15 Dec 2026 Title: Infrastructure Lead Duty station: Homebased Section/Unit: Technical Support Section, DEPS, HQ Geneva ICA Level: IICA-3 Corresponding level: P4 Duration: from 18/01/2027 to 31/12/2027 1. General Background In line with the UNHCR strategic forward-looking protection and solutions priorities, sustainable responses and the Global Compact on Refugees, sustainable water supply responses support protection, dignity, access to basic rights and self-reliance by accelerating the inclusion of refugee-hosting areas within loc",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:11:15+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Senior Data & Quality Assurance Specialist",
+        "url": "https://reliefweb.int/job/4239610/senior-data-quality-assurance-specialist",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:08:41+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Mental Health Rehabilitation Specialist (MHRS)",
+        "url": "https://reliefweb.int/job/4239598/mental-health-rehabilitation-specialist-mhrs",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T15:06:41+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "24066 Mental Health and Psychosocial Support (MHPSS) Officer (P)",
+        "url": "https://reliefweb.int/job/4241425/24066-mental-health-and-psychosocial-support-mhpss-officer-p",
+        "summary": "Country: Gambia Organization: International Organization for Migration Closing date: 17 Dec 2026 In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reintegrat",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:58:58+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Istanbul Photo Awards 2027 ($6,000 prize)",
         "url": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
         "summary": "Deadline: January 28, 2027 Applications for the Istanbul Photo Awards 2027 are now open. The Istanbul Photo Awards is an international news photography contest organized by Anadolu Ajansı, global news agency for more than 100th years . The contest aims to contribute to the sphere of news photography. The awards reward endeavors of courageous and [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-04T14:58:54+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "24067 Reintegration Officer (P)",
+        "url": "https://reliefweb.int/job/4241421/24067-reintegration-officer-p",
+        "summary": "Country: Gambia Organization: International Organization for Migration Closing date: 17 Dec 2026 In The Gambia, IOM implements a wide range of programmes aimed at strengthening migration governance, supporting migrant protection and sustainable reintegration, and enhancing community resilience. As part of these efforts, IOM is implementing the project titled “Strengthening the Reintegration of Returnees in The Gambia (STRONG) at the Community Level”, funded under the European Union’s (EU) Flexible Mechanism for Migration and Forced Displacement. The Project aims to strengthen sustainable reint",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-04T14:51:28+00:00",
         "stream": "funding",
         "streams": [
           "funding"
@@ -6394,222 +6862,6 @@
           "higher"
         ],
         "region": "global"
-      },
-      {
-        "title": "International Food Policy Research Institute (IFPRI) Research Fellow 2027",
-        "url": "https://opportunitydesk.org/2026/12/04/ifpri-research-fellow-2027/",
-        "summary": "Deadline: December 15, 2026 Applications are open for the International Food Policy Research Institute (IFPRI) Research Fellow 2027. The International Food Policy Research Institute (IFPRI) seeks a qualified candidate to serve as Associate Research Fellow or Research Fellow I in its Poverty, Gender, and Inclusion Unit. The position is based in Washington, DC or Dhaka, [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-04T14:31:47+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364373",
-        "summary": "by Assasahegn Tedla, Tigabu Munye Aytenew, Sintayehu Asnakew, Getasew Legas, Getnet Mihretie Beyene, Kirubel Shiferaw, Amsalu Belete, Gashaw Mehiret Wubet, Agmas Wasie Abate, Birhanu Mengist Munie Introduction Caring for children and adolescents with mental and neurodevelopmental disorders places substantial emotional and psychological distress on caregivers, increasing their risk of depression. In Africa, numerous primary studies have examined the burden of depression among this caregiver population; however, the reported prevalence and associated factors vary widely across settings. Conseque",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Associations between depression and the triglyceride‒glucose index combined with grip strength in an older Korean population: A large-scale cross-sectional study",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364364",
-        "summary": "by Bum Ju Lee, Jeong Hee Chi Background The relationship between depression and the triglyceride‒glucose (TyG) index remains controversial. We aimed to examine the association between TyG index values and depression in a large Korean population and suggest potential surrogate markers comprising a combination of the values of the TyG index and grip strength (GS), as well as a combination of the values of the TyG index, anthropometric parameters and GS, as potential risk factors for depression. Methods This large-scale cross-sectional study used data from the 2014–2019 Korea National Health and ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Individual and contextual level determinants of stunting among children aged 5–9 years in Amhara region, Ethiopia: A multi-level modified poisson regression analysis",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364360",
-        "summary": "by Omer Seid, Yeshalem Mulugeta Demilew, Dereje Birhanu, Tsinuel Girma Background Despite their vulnerability to stunted growth, children aged 5–9 years in Ethiopia have received relatively limited scientific attention and programmatic focus in nutrition compared with other life-course stages. Thus, this study examined the prevalence of stunting and its determinants at the individual and contextual levels in North Gojjam and South Gondar zones of Amhara Region, Ethiopia. Methods The study employed a cross-sectional design. A multistage sampling technique was used to recruit 809 children aged 5",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Geographic co-location of benign biliary disease and biliary tract cancer attenuates after regional adjustment: A global ecological analysis with external validation",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364286",
-        "summary": "by YiPing Chen, ChunZhong Lin Benign biliary disease and biliary tract cancer share risk factors, but their national incidence maps may align through broad regional differences. We assessed between-region and within-region co-location using Global Burden of Disease (GBD) 2023 age-standardized incidence estimates for 204 countries and territories. Correlations were evaluated after adjustment for the Socio-demographic Index (SDI) and region and against alternative null models. Exploratory analyses examined seven GBD super-regions. GLOBOCAN gallbladder cancer estimates (ICD-10 C23) provided exter",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Joint Bernstein certification preserves curvature monotonicity in repeated quintic Bézier editing",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364279",
-        "summary": "by Xi‘an Han Repeated curvature-constrained editing requires simultaneous control movements to remain admissible under a fixed displacement budget. We construct joint neighborhoods for planar quintic Bézier curves with fixed endpoint positions and first derivatives. Interval Bernstein bounds certify regularity and nonzero, strictly monotone curvature throughout a four-coordinate control box; subsequent edits are accepted by membership. The analysis characterizes whole-box displacement through four extremal polynomials, gives an explicit sufficient neighborhood radius, and proves that refresh p",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Barriers and stakeholder dynamics in aligning engineering programs with international accreditation: Evidence from Ecuador",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364278",
-        "summary": "by Vladimir Sanchez Padilla International accreditation has become an alternative for engineering programs seeking to strengthen their credentials by aligning with global standards. These processes are often associated with improvements in quality assurance practices, curriculum development, and academic mobility. While existing literature describes barriers to implementing accreditation, most studies focus on institutions in high-income economies and often on ABET, and less is known about how these barriers relate to stakeholder dynamics where adoption is voluntary. This study examines these ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Fabrication and evaluation of a sulfacetamide-loaded niosomal gel for the treatment of ocular bacterial infections",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364273",
-        "summary": "by Neda Sistani Karampour, Pouya Dolati, Anayatollah Salimi, Maryam Abedini Baghbadorani, Maryam Keykhaee, Somayeh Handali, Eskandar Moghimipour",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Ex vivo dual hypothermic oxygenated perfusion modulates preservation-associated cellular stress and senescence-related marker expression in a swine model simulating donation following brain death",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364270",
-        "summary": "by Kazushige Migita, Akihiko Soyama, Syuhei Yoshimoto, Ayaka Satoh, Yuta Kawaguchi, Takanobu Hara, Hajime Matsushima, Ayaka Kinoshita, Takashi Hamada, Hajime Imamura, Tomohiko Adachi, Kengo Kanetaka, Susumu Eguchi Background Static cold storage (SCS) is the standard method for liver preservation but may induce senescence-related changes, potentially impairing graft function and regeneration. Dual hypothermic oxygenated perfusion (D-HOPE) has emerged as a promising alternative, but its effects on preservation-associated senescence-related marker expression within the graft remain unclear. Objec",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364265",
-        "summary": "by Adebiyi Sobitan, Md Shah Jalal, Qiaobin Yao, Melissa Constantin, Jinrui Xu, Ginger Hunter, Atanu Duttaroy, Shaolei Teng The Curly suppressor (CySu), also known as dMPO, is an ortholog of human myeloperoxidase (hMPO) in Drosophila and has been functionally linked to wing expansion after eclosion. Analogous to human MPO, Cysu is a conserved heme peroxidase found in all arthropods and may be involved in diverse cellular and physiological processes. In the wings, Cysu interacts with Dual oxidase (Duox), a NADPH oxidase that generates reactive oxygen species (ROS), thereby contributing to develo",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Vimentin neutralizing antibody ameliorate inflammatory bowel disease by inhibiting fibrosis and inflammatory cell death",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364255",
-        "summary": "by Sol Kim, Hye Yeon Kang, Jin-Sil Park, JeongWon Choi, Ha Yeon Jeong, Seon Yeong Lee, Han Hee Lee, Bo-In Lee, Mi-La Cho",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Epidemiology and mortality rate of myxedema coma in Thailand: Analysis using a national in-patient database",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364252",
-        "summary": "by Jin Sothornwit, Suranut Charoensri, Dueanchonnee Sribenjalak, Chatlert Pongchaiyakul Background Myxedema coma is a rare but life-threatening endocrine emergency, with limited epidemiologic data from Southeast Asia. This study evaluated its incidence, in-hospital mortality, and healthcare resource utilization in Thailand. Methods This retrospective population-based study used the National Health Security Office database (2016–2025). Adults hospitalized with a principal diagnosis of hypothyroidism were included; myxedema coma was identified by ICD-10 code E03.5. Incidence was calculated using",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Population genomics of Nigerian goat breeds and neighbouring populations in the West Africa–Cameroon transboundary livestock corridor",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364250",
-        "summary": "by Oludayo Michael Akinsola, Olusegun Olaniyi Adeniyi, Oladeji Bamidele, Oluyinka Opoola, David Oludare Omoniwa, Abdulmojeed Yakubu, Chitra Ramasamy, Malarmathi Muthusamy, Aranganoor Kannan Thiruvenkadan, Abdulraheem Arome Musa",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Effects of whole body vibration therapy on cognitive function, balance, and quality of life in older adults with mild cognitive impairment: A protocol for a randomized, placebo-controlled, assessor-blinded trial",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364247",
-        "summary": "by Fahad Alanazi Background Mild cognitive impairment represents a transitional neurocognitive state between normal aging and dementia, affecting approximately 38.6% of older adults in Saudi Arabia. Whole body vibration therapy has demonstrated efficacy in improving balance, mobility, and musculoskeletal strength among elderly populations, with emerging evidence suggesting potential cognitive benefits. However, rigorous randomized controlled trials examining cognitive outcomes in individuals with mild cognitive impairment remain limited. Methods/design This is a parallel-group, randomized, pla",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Region-dependent regulation of Tau phosphorylation by Glycerophosphodiester Phosphodiesterase 2 in a mouse model of tauopathy",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364237",
-        "summary": "by Consuelo Jimenez-Ornelas, Shanthini Sockanathan Hyperphosphorylation of Tau promotes its aggregation and neurofibrillary tangle (NFT) formation, contributing to neuronal dysfunction and neurodegeneration in diseases such as Alzheimer’s Disease (AD) and AD-related dementias (ADRDs). However, the mechanisms underlying dysregulated Tau phosphorylation under pathological contexts remain unclear. Glycerophosphodiester phosphodiesterase 2 (GDE2) is a six-transmembrane enzyme that acts at the cell surface to cleave the glycosylphosphatidylinositol (GPI)-anchor that tethers a subclass of proteins t",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "JTE-013 alleviates emotional and cognitive disorders in septic mice by modulating microglial activation via the S1PR2-IL-1β-Src pathway",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364233",
-        "summary": "by Lile Zhou, Man Xiao, Songyun Zou, Feixiang Fan, Fang Qiu Background Microglial activation-mediated neuroinflammation is a core driver of sepsis-associated encephalopathy (SAE) and is closely associated with persistent emotional and cognitive dysfunction. Sphingosine-1-phosphate receptor 2 (S1PR2) has been implicated in neuroinflammation and sepsis. However, its specific role and underlying mechanisms in SAE remain undefined. This study examined whether targeting S1PR2 with the inhibitor JTE-013 alleviates SAE-related deficits. Methods A mouse SAE model was established via cecal ligation and",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Genome-resolved metagenomics characterizes novel bacterial diversity, metabolic potential, and host-, site-, and symptom-associated candidate biomarkers in citrus and coffee rhizospheres in Vietnam",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364224",
-        "summary": "by Huy Quang Pham, Trang Huyen Thi Hoang, Trang Huyen Vu, Ngoc Bich Pham, Duc Hoang Le, Son Nghia Hoang, Ha Hoang Chu, Phat Tien Do, Duong Huy Nguyen Rhizosphere microbiomes regulate nutrient cycling and plant health in tropical perennial crops, yet their genome-resolved diversity in Southeast Asian orchards remains largely unexplored. Here, we performed shotgun metagenomic sequencing of 12 rhizosphere soil samples from citrus orchards ( Citrus sinensis , Phu Tho province; n = 6: two symptomatic, four asymptomatic) and coffee plantations ( Coffea arabica , Son La province; n = 6: two symptomat",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Arsenic-induced oxidative and metabolic alterations in Cucumber ( Cucumis sativus L.) seedlings",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364217",
-        "summary": "by Samira Khaliq, Muhammad Iqbal, Muhammad Adeel Ghafar, Nudrat Aisha Akram, Kafeel Ahmad, Yehia Hazzazi, Mari Sumayli, Suad Alruzayza, Syed Aiman Hasan, Sajjad Sajjad, Ahmed El-Shabasy Arsenic contamination negatively impacts the physiological and biochemical processes of plants through oxidative stress. In the current study, the physiological and biochemical response of cucumber ( Cucumis sativus L.) plants towards arsenic contamination of their roots was investigated. Cucumber plants were subjected to either of the following treatment levels of arsenic: 0, 0.5, and 1.0 mM for 20 days with t",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-04T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
       }
     ],
     "south_asia": [
@@ -6618,10 +6870,22 @@
         "url": "https://kathmandupost.com/national/2026/12/06/swiss-foundation-commits-rs170-million-to-education-project-in-helambu",
         "summary": "The seven-year programme will provide higher education scholarships, strengthen school-level learning and expand employment opportunities for young people in Sindhupalchok.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-12-06T14:57:41.012965+00:00",
+        "published": "2026-12-06T23:47:33.578927+00:00",
         "stream": "higher",
         "streams": [
           "higher"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "UPPSC exam row: Waiting list for a better future",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-waiting-list-for-a-better-future/article71783621.ece",
+        "summary": "With Uttar Pradesh’s government-job recruitment exercise facing legal challenges, young job aspirants are uncertain of what the future holds",
+        "source": "The Hindu — Education",
+        "published": "2026-12-06T17:49:24+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
         ],
         "region": "south_asia"
       },
@@ -7080,21 +7344,21 @@
           "policy"
         ],
         "region": "south_asia"
-      },
-      {
-        "title": "Faculty recruitment: Why universities should go beyond journal metrics for assessing published research",
-        "url": "https://www.thehindu.com/education/faculty-recruitment-why-universities-should-go-beyond-journal-metrics-for-assessing-published-research/article71733740.ece",
-        "summary": "India’s evaluation mechanism should be open to critical evaluation based on both academic achievement and institutional performance.",
-        "source": "The Hindu — Education",
-        "published": "2026-11-30T05:31:49+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
       }
     ],
     "east_africa": [
+      {
+        "title": "From First Job to Future Mentor: Deaf Barista Inspires Through Mugg & Bean’s Youth Employment Journey",
+        "url": "https://www.ednews.africa/p/from-first-job-to-future-mentor-deaf",
+        "summary": "Nearly 300 young South Africans have gained paid work experience through Mugg & Bean’s YES partnership, with one Deaf barista now dreaming of training the next generation.",
+        "source": "EdNews Africa",
+        "published": "2026-12-06T19:44:26+00:00",
+        "stream": "labor",
+        "streams": [
+          "labor"
+        ],
+        "region": "east_africa"
+      },
       {
         "title": "NMU Launches Virtual Academy to Drive Digital Skills and Online Learning Expansion",
         "url": "https://www.ednews.africa/p/nmu-launches-virtual-academy-to-drive",
@@ -7317,18 +7581,6 @@
         "summary": "Mr Price Foundation invests R1.3 million in youth-led ventures to turn South Africa’s plastic waste into scalable circular economy businesses",
         "source": "EdNews Africa",
         "published": "2026-12-02T15:03:28+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_africa"
-      },
-      {
-        "title": "Edward Kieswetter honoured with University of Reading Centenary Ethical Leadership and National Service Award",
-        "url": "https://www.ednews.africa/p/edward-kieswetter-honoured-with-university",
-        "summary": "Former South African Revenue Service (SARS) Commissioner Edward Kieswetter, has been honoured with an award from the University of Reading, alongside Tendai ‘The Beast’ Mtawarira and others.",
-        "source": "EdNews Africa",
-        "published": "2026-12-02T14:56:43+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -7903,6 +8155,162 @@
     ],
     "east_asia": [
       {
+        "title": "Can Hong Kong’s student housing boom keep growing as supply starts to build?",
+        "url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+        "summary": "Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 per cent in London over the past year and 1.4 per cent in Sydney. Growth was 1.1 per cent in the US, while Dublin recorded no real rental growth because of its 2 per cent annual rent cap, according to...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T23:00:17+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike",
+        "url": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
+        "summary": "The US military said on Sunday it had killed two people it called “narco-terrorists” in a strike on a boat in the Caribbean. The strike is the latest in a series of attacks on boats that the US military says are involved in drug-running, which rights groups and legal experts have said may amount to extrajudicial killings. US Southern Command (SOUTHCOM) said the “go-fast vessel” was “operating along established narco-trafficking routes” and that “confirmed intelligence” linked it to drug...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T22:53:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "US says downed F-16 fighter jet ‘incorrectly targeted’ by own side",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
+        "summary": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether it had been shot down. The American fighter jet went down on Friday and the pilot was rescued. “CENTCOM’s preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,” US Central Command said on Sunday, referencing its...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T22:08:05+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+        "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
+        "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots. Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022. “Who is [the] boss in the room? Putin or Trump?” Zelensky said...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T21:30:07+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "What will a future China look like?",
+        "url": "https://www.scmp.com/opinion/china-opinion/article/3376604/what-will-future-china-look",
+        "summary": "Back in September, historian Xu Guoqi told me Beijing would go big in November for the 160th anniversary of Sun Yat-sen’s birth. He was right. On November 12, President Xi Jinping led a grand ceremony at the Great Hall of the People to honour Sun. Xi hailed him as “a great national hero, a great patriot, and a great pioneer of China’s democratic revolution”. Chinese Communists, he said, are “the most steadfast supporters, the most loyal collaborators and the most faithful successors” to Sun’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T21:30:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Israel’s Gadi Eisenkot, the ex-military chief set to replace Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+        "summary": "Reserved, media-shy ⁠and a relative political newcomer, Israel’s former military chief Gadi Eisenkot presents a clear contrast to Benjamin Netanyahu, the veteran leader he is poised to unseat. His image as a straight-talking security hawk from humble roots resonated among voters at the polls in October. The 66-year-old served in the Israeli military for four decades, rising through the ranks to become chief of staff from 2015 to 2019. Eisenkot’s public standing is also bound up with the personal...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T20:33:37+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+        "summary": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he ⁠has formed a government, with ‌a confidence vote expected ‌within days. The parliamentary ⁠vote ⁠of confidence ‌in his new government will ‌determine whether ‌Eisenkot ‌and his coalition ⁠of centrist, right and ⁠left-wing parties will unseat Netanyahu ‌and ‌his far-right partners. That could set the stage for a turn in Israeli policy towards the Palestinians...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T20:01:43+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Manchester City officials misled inquiry into club finances, commission says",
+        "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
+        "summary": "Manchester City board member Simon Pearce and chief ⁠executive Ferran Soriano misled an independent commission ⁠investigating the club’s finances, according to a 958-page ruling published ⁠by the Premier League on Sunday. The Premier League released the independent commission’s full decision and 37 appendices weeks after announcing that City had been found guilty of 114 breaches of its financial rules over a nine-season period, accusing the club of using “sham contracts” to artificially inflate...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T19:10:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+        "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+        "summary": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences and expedites the transition to lighter prison regimes for those who sought to prevent left-wing President Luiz Inacio Lula da Silva’s inauguration after his victory over Bolsonaro in the October 2022...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T18:14:26+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Le Pen meets Meloni in Rome as Europe’s conservatives and far-right weigh their next moves",
+        "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+        "summary": "Italian Prime Minister Giorgia Meloni and front-running French presidential candidate Marine Le Pen met on Sunday in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances. Le Pen posted a short video of the meeting on social media, saying she was “deeply honoured” to be received by Meloni. Later on Sunday, Le Pen addressed several thousand people at a conservative gathering in Rome where Meloni had spoken the day before. With...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:43:05+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
+        "summary": "Hong Kong has slammed a joint statement on human rights in China issued by the United States and 12 other countries accusing the city of “harsh sentences” on activists, saying it contained “untrue and biased” accusations against the government’s efforts to safeguard national security and protect human rights. A government spokesman said on Sunday evening that city authorities safeguarded national sovereignty, security and development interests while also firmly adhering to the rule of law and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:09:14+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028",
+        "summary": "US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek re-election in 2028, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majority leader. “This morning, I am announcing I will not be running for re-election in 2028,” Schumer posted on social media. Schumer, the top Senate Democrat since 2016, released ‌the news days after his party colleagues chose him for another term as their Senate leader. In another...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T17:08:19+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
+        "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+        "summary": "Ukrainian President Volodymyr Zelensky said on Sunday he was in the United Kingdom for a visit aimed at “strengthening” cooperation with London. Zelensky’s Facebook account posted a video of him disembarking a plane and embracing UK defence minister Wes Streeting, as well as greeting other officials. “We are working on strengthening our cooperation and preparing very important decisions,” the post said. The surprise visit comes as Kyiv and its European allies seek to apply further pressure on...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-06T16:38:27+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
         "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
         "summary": "Beijing’s recently upgraded Dongfeng-17 (DF-17) hypersonic missile could easily reduce the missile defence networks of the United States and Japan across the first island chain “to ashes”, according to a recent analysis. However, its prohibitive cost will limit large-scale deployments and Beijing must pair it with low-cost munitions to sustain high-intensity area denial operations, according to the article published in the Chinese journal Ordnance Industry Science Technology last...",
@@ -8143,9 +8551,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Manulife Hong Kong breach exposes data of over 75,000 amid wave of AI attacks",
+        "title": "Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city",
         "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-        "summary": "Personal details of more than 75,000 clients and agents at Manulife’s Hong Kong arm have been put at risk following a data breach, and about 300 private institutions have sought government help for emergency checks on their systems amid a wave of AI-driven cyberattacks. As companies moved to bolster their defences, Standard Chartered Bank Hong Kong temporarily suspended its online banking services on Sunday to “implement additional security measures”. On Sunday evening, the Department of Health...",
+        "summary": "Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks of their online systems amid a wave of AI-driven cyberattacks. Personal details of more than 75,000 clients and agents at Manulife were put at risk following a breach, while the Department of Health said on Sunday that Baptist Hospital reported unauthorised access last month to...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-06T06:00:35+00:00",
         "stream": "higher",
@@ -8220,162 +8628,6 @@
         "summary": "Every morning, when coffee shop owner Zhang Qingchun wakes up, the first thing he does is check his house – an ancient structure in a historical district of Chaozhou in Guangdong province, southern China. The district dates back more than 500 years and the houses on Zhang’s street all feature the iconic stained-glass windows, intricate Chaozhou woodcarvings and colourful Peranakan tiles associated with its heritage. But age has taken its toll, with paint beginning to peel and bricks visibly...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-06T04:00:12+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Local growth or foreign yields? Indonesia’s Danantara chases both",
-        "url": "https://www.scmp.com/week-asia/economics/article/3376829/local-growth-or-foreign-yields-indonesias-danantara-chases-both",
-        "summary": "Indonesian sovereign wealth fund Danantara’s debut financial disclosures have offered an early indication of the challenges it faces in balancing national development with commercial yields – with the added stress of a leadership shake-up, analysts say. Established in February last year, Danantara was tasked with overseeing Indonesia’s state-owned enterprises (SOEs) and collecting their dividends for investment at home and abroad. Danantara’s inaugural financial report showed that the fund,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T04:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘Patient’ Putin banking on another winter offensive to break Ukraine: CIA chief",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
-        "summary": "CIA Director John Ratcliffe said on Saturday that Russia is unlikely to end its war against Ukraine this winter and US President Donald Trump is exercising “strategic patience” against Iran through economic pressure. In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba’s leaders, noted that US intelligence knows exactly what Iran is doing with its nuclear programme and revealed that he does not trust the word of...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T03:33:32+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hongkongers hail faster rides as last section of Central Kowloon Bypass opens",
-        "url": "https://www.scmp.com/news/hong-kong/transport/article/3376999/hongkongers-hail-faster-rides-last-section-central-kowloon-bypass-opens",
-        "summary": "The final section of Hong Kong’s Central Kowloon Bypass opened on Sunday, with residents praising faster and more convenient journeys between Tseung Kwan O and Kowloon amid smooth traffic on its first day of operation. The commissioning of the Kowloon Bay section of the bypass also drew dozens of bus enthusiasts who queued for hours to catch the first services using the new route, which opened at 7am. The opening marked the completion of the 12.5km (7.8-mile) Route 6 linking Yau Ma Tei and...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T03:02:22+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment",
-        "summary": "South Korea’s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the world’s “dirtiest races”. Lawmaker Han Jun-ho, a former television anchor, was nominated by President Lee Jae Myung to lead the ministry responsible for public safety and policies supporting foreign residents. Local media reported on Friday that Han made the remarks about Singapore during a 2011 interview with a blog run by broadcaster MBC. “Singapore is home to people of...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T02:35:03+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village",
-        "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
-        "summary": "A 40-year-old man who has spent the past seven years volunteering as a teacher in a mountainous village in southwestern China has become a social media sensation. The story of the teacher, who goes by the pseudonym Daqiu, touched millions of people after state media outlet Xinhua shared a video in late November of him performing a folk song he wrote with his young students in their simple classroom. The video, featuring the song Ge Zhu Cao – which means “cutting pig fodder” – has received more...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T02:16:42+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
-        "url": "https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership",
-        "summary": "The chairwoman of Taiwan’s main opposition Kuomintang (KMT) faces an urgent task to address structural weaknesses following the party’s defeat in last month’s local elections, even as she resists mounting calls to step down. While Cheng Li-wun appears to have weathered the immediate challenge to her leadership, party insiders and analysts said coming legislative by-elections and simmering divisions over her cross-strait policy could pose fresh threats to her political survival. At the KMT’s...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T02:00:11+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "True test of Kai Tak Sports Park is whether it serves regular Hongkongers",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376734/true-test-kai-tak-sports-park-whether-it-serves-regular-hongkongers",
-        "summary": "Few cities can say they built a world-class stage and filled it within a season. Hong Kong can. Kai Tak Sports Park drew more than seven million visitors in its first year; in its first 18 months, it hosted more than 190 sporting, cultural and entertainment events, and the main stadium alone welcomed more than 2.8 million spectators. This week, it stood among the finalists for facade and exterior at TheStadiumBusiness Design and Development Awards in Manchester, England, among nominees in cities...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T01:30:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
-        "summary": "US Defence Secretary Pete Hegseth urged Congress on Saturday to fulfil ⁠President Donald Trump’s US$1.5 trillion military ⁠budget request as lawmakers weigh ⁠a deal to avert a government shutdown next week that could include language restricting the Iran war. In a speech at the Reagan National Defence Forum in Simi Valley, California, Hegseth said the Trump administration needs “a bare minimum” of US$1.5 trillion to ‌boost US munitions stockpiles, drones, shipbuilding and artificial intelligence...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T01:20:32+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3376989/full-circle-woman-born-hong-kong-ferry-reunites-man-who-delivered-her",
-        "summary": "On the afternoon of July 5, 1993, a baby girl drew her first breath in the most unlikely of places – aboard a ferry crossing Hong Kong waters from Discovery Bay to Central. It was meant to be a race against time. The ferry had waited five minutes for Helena Wadia’s pregnant mother, who was rushed from her home in Discovery Bay on Lantau Island, with her husband and an ambulance officer at her side, to a hospital across the water. The captain pushed the ferry as fast as he safely could, trying to...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T01:00:14+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "India’s drone makers race to build a home-grown attack fleet",
-        "url": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
-        "summary": "India’s security forces have been closely watching the lighter, faster and cheaper drones changing modern warfare, from the Strait of Hormuz to Ukraine’s front lines against Russia. Tensions with neighbouring Pakistan, which is expanding its own drone arsenal, have only sharpened that focus. The Indian Army plans to buy 540 indigenous jet-powered kamikaze drones under a 20 billion-rupee (US$220 million) programme, with 11 home-grown manufacturers taking part in trials for what will be the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-06T00:00:12+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
-        "summary": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Council Member Susan Zhuang, who organised the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him and called for a hate crime investigation,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T22:53:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
-        "summary": "At the National Museum of Anthropology in Manila, a woven mat made from buri, a natural fibre extracted from the leaves of a palm native to the Philippines, carries a message from another era. Woven into its fibres are the words “America–Philippines Victory 1945”. An accompanying label describes it as one of several mats commemorating “the liberation of the Philippines by the Americans” at the end of World War II. A short distance away, the Manila American Cemetery and Memorial holds the remains...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T22:00:16+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Why UK and China are better off cooperating on financial services",
-        "url": "https://www.scmp.com/opinion/world-opinion/article/3376712/why-uk-and-china-are-better-cooperating-financial-services",
-        "summary": "Speaking as a South African serving as lord mayor of the City of London, the origin of Standard Chartered resonates with me. It brought together a bank founded in 1853 to serve Asia and another founded to serve South Africa. Today, it is a global bank headquartered in London and a leading bank in the region, with more than 170 years of continuous operations in China. Few businesses better illustrate how interconnected the British and Chinese economies are. Chinese financial institutions, in...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-05T21:30:08+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -8869,6 +9121,30 @@
     ],
     "north_america": [
       {
+        "title": "Harvard Business School Is Teaching … Spirituality?",
+        "url": "https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html",
+        "summary": "As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.",
+        "source": "New York Times — Education",
+        "published": "2026-12-06T19:31:19+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Some Called Her a Short-Timer. Ypsilanti’s Superintendent Proved Them Wrong",
+        "url": "https://www.the74million.org/article/some-called-her-a-short-timer-ypsilantis-superintendent-proved-them-wrong/",
+        "summary": "Soon after Alena Zachery-Ross took on the superintendent’s role in Ypsilanti Community Schools, she learned that some were quietly referring to her tenure as NFL, and it had nothing to do with football. The NFL stood for “not for long,” and the implication was that she would be a short-timer. Zachery-Ross understood the sentiment, even […]",
+        "source": "The 74 Million",
+        "published": "2026-12-06T17:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "north_america"
+      },
+      {
         "title": "Nearly 86,000 CA Infants & Toddlers Estimated To Be Experiencing Homelessness",
         "url": "https://www.the74million.org/zero2eight/nearly-86000-ca-infants-toddlers-estimated-to-be-experiencing-homelessness/",
         "summary": "An estimated 86,000 infants and toddlers in California experienced homelessness in 2023-24, roughly 5% of young children in the state, according to a report out this year. That includes roughly 20,000 children under age 1, with the remainder being ages 1, 2 and 3. The actual number could be higher, say advocates, who argue that […]",
@@ -9217,18 +9493,6 @@
         "region": "north_america"
       },
       {
-        "title": "Viral Sweatshirt Spoof",
-        "url": "https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html",
-        "summary": "We look at one student’s sweatshirt design.",
-        "source": "New York Times — Education",
-        "published": "2026-12-03T17:06:43+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
         "title": "Musical Soul Mates",
         "url": "https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html",
         "summary": "We look at Spotify Wrapped.",
@@ -9293,11 +9557,11 @@
         "title": "School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows",
         "url": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html",
         "summary": "An updated study suggests the bans improve a school’s environment, attendance, teacher retention and student focus.",
-        "source": "New York Times — Education",
+        "source": "New York Times — Technology",
         "published": "2026-12-03T10:04:38+00:00",
-        "stream": "policy",
+        "stream": "edtech",
         "streams": [
-          "policy"
+          "edtech"
         ],
         "region": "north_america"
       },
@@ -9334,18 +9598,6 @@
         "stream": "policy",
         "streams": [
           "policy"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Opinion: Before Dec. 11, Congress Should Protect Students’ Rights and Fund Their Needs",
-        "url": "https://www.the74million.org/article/before-dec-11-congress-should-protect-students-rights-and-fund-their-needs/",
-        "summary": "For more than a decade, I’ve brought teachers to Capitol Hill to sit across the table from the country’s most powerful lawmakers. From Louisiana’s Republican Sen. Bill Cassidy to Connecticut’s Democratic Rep. Jahana Hayes, I’ve worked with leaders in both parties and disagreed with plenty of them, sometimes loudly. Whatever the disagreement, there was one […]",
-        "source": "The 74 Million",
-        "published": "2026-12-02T19:30:00+00:00",
-        "stream": "school",
-        "streams": [
-          "school"
         ],
         "region": "north_america"
       }
