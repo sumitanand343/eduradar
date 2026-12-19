@@ -435,6 +435,18 @@
     ],
     "school": [
       {
+        "title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
+        "url": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/",
+        "summary": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving. While Pennsylvania has been a measles epicenter this year, the couple was visiting an area with few reported cases. It was only after the trip, as […]",
+        "source": "The 74 Million",
+        "published": "2026-12-19T17:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "At Pasadena Unified, TK Students ‘Wiggle It Out’ in New Music Program",
         "url": "https://www.the74million.org/zero2eight/at-pasadena-unified-tk-students-wiggle-it-out-in-new-music-program/",
         "summary": "On a recent morning at Daniel Webster Elementary in Pasadena, Vanessa Palomino walked into her prekindergarten classroom carrying a shaker in one hand and a beloved pig puppet named Nacho in the other. Among her 3- and 4-year-olds, Nacho is a favorite — and her go-to safety enforcer. That was their cue. Little hands and […]",
@@ -816,18 +828,6 @@
         "summary": "WASHINGTON (AP) — The Supreme Court on Monday left in place state laws requiring public schools to display the Ten Commandments in Texas and Louisiana, turning down appeals arguing that the laws violate the separation of church and state. Families in both states had challenged the classroom displays under the First Amendment. The states countered that the […]",
         "source": "The 74 Million",
         "published": "2026-12-15T16:18:26+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Community Raises Concerns as LAUSD Prepares for School Closures, Consolidations",
-        "url": "https://www.the74million.org/article/community-raises-concerns-as-lausd-prepares-for-school-closures-consolidations/",
-        "summary": "Rumblings of potential school closures and consolidations are spreading across the Los Angeles Unified School District — with some leaders seeking community input and parents voicing concerns about what a closure would mean for their children. One thing is becoming increasingly clear: school closures and consolidations are inevitable, according to LAUSD board member Tanya Ortiz […]",
-        "source": "The 74 Million",
-        "published": "2026-12-15T15:30:00+00:00",
         "region": "north_america",
         "streams": [
           "school"
@@ -1282,6 +1282,18 @@
       }
     ],
     "higher": [
+      {
+        "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+        "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+        "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-19T20:19:05+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
       {
         "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
         "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
@@ -1901,18 +1913,6 @@
         "source": "Financial Times — Education",
         "published": "2026-12-18T22:25:29+00:00",
         "region": "global",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-        "summary": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and that’s a very good thing. It’s a very positive thing, and I guess a meeting is going ⁠to be scheduled sometime next year,” Trump told reporters ‌as he began a meeting with South Korean President Lee Jae Myung. Trump also ‌said he would want South Korea to ⁠be ⁠able to speak with North Korea, adding:...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-18T22:22:20+00:00",
-        "region": "east_asia",
         "streams": [
           "higher"
         ],
@@ -2869,18 +2869,6 @@
         "streams": [
           "teacher",
           "school"
-        ],
-        "stream": "teacher"
-      },
-      {
-        "title": "The challenge of teacher shortages",
-        "url": "https://oecdedutoday.com/the-challenge-of-teacher-shortages/",
-        "summary": "By OECD Director for Education and Skills Andreas Schleicher Education is both a reflection of society and a force that … More",
-        "source": "OECD — Education & Skills Today",
-        "published": "2026-09-29T09:00:24+00:00",
-        "region": "global",
-        "streams": [
-          "teacher"
         ],
         "stream": "teacher"
       },
@@ -3872,6 +3860,30 @@
     ],
     "policy": [
       {
+        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
+        "url": "https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html",
+        "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
+        "source": "New York Times — Education",
+        "published": "2026-12-19T18:43:07+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "A grievance panel, but no answer key review? CLAT 2027 aspirants seek clarity",
+        "url": "https://education.economictimes.indiatimes.com/news/industry/a-grievance-panel-but-no-answer-key-review-clat-2027-aspirants-seek-clarity/136882120",
+        "summary": "The Consortium of NLUs has constituted a grievance redressal committee following the CLAT 2027 result controversy. However, students continue to flag rank inflation, alleged answer key errors and poor question framing, while AI-generated paper allegations and demands for a re-examination have intensified questions over the examination's fairness and transparency.",
+        "source": "Economic Times — Education (India)",
+        "published": "2026-12-19T17:34:48+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "Cambridge chancellor denies misconduct towards students after university investigation",
         "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
         "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
@@ -3889,18 +3901,6 @@
         "summary": "Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.",
         "source": "New York Times — Education",
         "published": "2026-12-19T12:00:07+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
-        "url": "https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html",
-        "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
-        "source": "New York Times — Education",
-        "published": "2026-12-19T08:00:06+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -4081,18 +4081,6 @@
         "summary": "A successful customer education program requires more than simply creating a collection of instructional videos. This post was first published on eLearning Industry .",
         "source": "eLearning Industry",
         "published": "2026-12-17T16:00:45+00:00",
-        "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "The school belonging paradox: lessons from Poland’s PISA results",
-        "url": "https://oecdedutoday.com/the-school-belonging-paradox-lessons-from-polands-pisa-results/",
-        "summary": "By Piotr Mikiewicz, Associate Professor and Head of the Research Team for Sociology of Education and Education Policy, DSW Ideis … More",
-        "source": "OECD — Education & Skills Today",
-        "published": "2026-12-17T14:24:34+00:00",
         "region": "global",
         "streams": [
           "policy"
@@ -4370,18 +4358,6 @@
         "source": "The Hindu — Education",
         "published": "2026-12-15T14:58:56+00:00",
         "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Beyond the test: How PISA-C builds the Caribbean’s capacity to measure learning",
-        "url": "https://oecdedutoday.com/beyond-the-test-how-pisa-c-builds-the-caribbeans-capacity-to-measure-learning/",
-        "summary": "By Lucia Dellagnelo, OECD Deputy Director for Education and Skills and Mercedes Mateo, Division Chief of Education at the Inter-American … More",
-        "source": "OECD — Education & Skills Today",
-        "published": "2026-12-15T12:23:25+00:00",
-        "region": "global",
         "streams": [
           "policy"
         ],
@@ -4830,6 +4806,18 @@
           "policy"
         ],
         "stream": "policy"
+      },
+      {
+        "title": "Why Humanities and Social Sciences Need an Indic Turn",
+        "url": "https://education.economictimes.indiatimes.com/news/higher-education/why-humanities-and-social-sciences-need-an-indic-turn/136588938",
+        "summary": "Bharat built great centers of learning long before the modern university system. Takshashila, Vikramashila and Nalanda drew students from across Asia. In these centers of learning philosophy, linguistics, mathematics, medicine, statecraft and art informed one another through debate. This convergence of disciplines, with open dialogue and care for students, may be called the Nalanda way.",
+        "source": "Economic Times — Education (India)",
+        "published": "2026-12-10T00:30:00+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
       }
     ],
     "research": [
@@ -4853,6 +4841,18 @@
         "source": "South China Morning Post — Education",
         "published": "2026-12-19T02:00:13+00:00",
         "region": "east_asia",
+        "streams": [
+          "research"
+        ],
+        "stream": "research"
+      },
+      {
+        "title": "Barriers to data use in instructional leadership: a qualitative study of Turkish school principals",
+        "url": "https://www.nature.com/articles/s41599-026-09786-1",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-19T00:00:00+00:00",
+        "region": "global",
         "streams": [
           "research"
         ],
@@ -5612,18 +5612,6 @@
         "streams": [
           "research",
           "teacher"
-        ],
-        "stream": "research"
-      },
-      {
-        "title": "Cultural tightness increases involution behavior through narrow success criteria and perceived competitive climate",
-        "url": "https://www.nature.com/articles/s44271-026-00563-z",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-13T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research"
         ],
         "stream": "research"
       },
@@ -6421,6 +6409,18 @@
         "region": "global"
       },
       {
+        "title": "Barriers to data use in instructional leadership: a qualitative study of Turkish school principals",
+        "url": "https://www.nature.com/articles/s41599-026-09786-1",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-19T00:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Unpacking the stress-resilience dynamic in college students: the double-edged role of coping strategies",
         "url": "https://www.nature.com/articles/s41598-026-84560-6",
         "summary": "",
@@ -6827,21 +6827,21 @@
           "research"
         ],
         "region": "global"
-      },
-      {
-        "title": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364643",
-        "summary": "by Liz Carold Vidal-Valverde, Daniel Pecos-Martín, Jaime Almazán-Polo, Ángel González-de-la-Flor, Lorena Canosa-Carro, Vanesa Abuín-Porras, Alberto Muñoz-Fernández, Sara Mogedano-Cruz, Carlos Romero Morales Background Plantar fasciitis (PF) represents a prevalent pathology, resulting in intense pain and significant disability, with 15% of the population undergoing prolonged treatment and surgical interventions. This research aims to evaluate the efficacy of ultrasound-guided percutaneous electrolysis (PE) versus percutaneous electrical nerve stimulation (PENS), both combined with[an eccentric ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-18T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
       }
     ],
     "south_asia": [
+      {
+        "title": "A grievance panel, but no answer key review? CLAT 2027 aspirants seek clarity",
+        "url": "https://education.economictimes.indiatimes.com/news/industry/a-grievance-panel-but-no-answer-key-review-clat-2027-aspirants-seek-clarity/136882120",
+        "summary": "The Consortium of NLUs has constituted a grievance redressal committee following the CLAT 2027 result controversy. However, students continue to flag rank inflation, alleged answer key errors and poor question framing, while AI-generated paper allegations and demands for a re-examination have intensified questions over the examination's fairness and transparency.",
+        "source": "Economic Times — Education (India)",
+        "published": "2026-12-19T17:34:48+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
       {
         "title": "Keep options open",
         "url": "https://www.thehindu.com/education/keep-options-open/article71818248.ece",
@@ -7310,18 +7310,6 @@
         "stream": "edtech",
         "streams": [
           "edtech"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "Layoffs and retrenchment: why 15 days’ wages is not enough for employee reskilling",
-        "url": "https://www.thehindu.com/education/careers/layoffs-and-retrenchment-why-15-days-wages-is-not-enough-for-employee-reskilling/article71701103.ece",
-        "summary": "Reskilling has become the default answer to a layoff. Amid prevalent instability, few ask the lawyer’s question: is reskilling the individual’s responsibility or a collective one?",
-        "source": "The Hindu — Education",
-        "published": "2026-12-10T09:47:19+00:00",
-        "stream": "labor",
-        "streams": [
-          "labor"
         ],
         "region": "south_asia"
       }
@@ -8111,6 +8099,18 @@
     ],
     "east_asia": [
       {
+        "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+        "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+        "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-19T20:19:05+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
         "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
         "summary": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan told a press conference, adding that Romania had “scientific evidence from the examination of drone debris”. The European Union and France condemned the attacks. European Council President António Costa said on X that these “Russian drone...",
@@ -8577,18 +8577,6 @@
           "research"
         ],
         "region": "east_asia"
-      },
-      {
-        "title": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
-        "url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
-        "summary": "Just three days after Indonesia’s new Vice-President Andi Amran Sulaiman took office, he faced a baptism of fire in the restive Papua region this week, where recent unrest left at least 62 people dead and more than 11,000 displaced. One of the worst-hit towns was Wamena, where 39 died. During Amran’s visit to the area on Monday, he promised 300 billion rupiah (US$16.3 million) in recovery funds, primarily to rebuild the hundreds of homes destroyed in the riots, as well as new coffee plantations....",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T02:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
       }
     ],
     "europe": [
@@ -9045,6 +9033,30 @@
     ],
     "north_america": [
       {
+        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
+        "url": "https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html",
+        "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
+        "source": "New York Times — Education",
+        "published": "2026-12-19T18:43:07+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
+        "url": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/",
+        "summary": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving. While Pennsylvania has been a measles epicenter this year, the couple was visiting an area with few reported cases. It was only after the trip, as […]",
+        "source": "The 74 Million",
+        "published": "2026-12-19T17:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "north_america"
+      },
+      {
         "title": "The Ripple Effect of a Girl’s Education",
         "url": "https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html",
         "summary": "Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.",
@@ -9065,18 +9077,6 @@
         "stream": "school",
         "streams": [
           "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
-        "url": "https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html",
-        "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
-        "source": "New York Times — Education",
-        "published": "2026-12-19T08:00:06+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "north_america"
       },
@@ -9408,11 +9408,11 @@
         "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
         "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
         "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-        "source": "New York Times — Education",
+        "source": "New York Times — Technology",
         "published": "2026-12-17T16:08:49+00:00",
-        "stream": "policy",
+        "stream": "edtech",
         "streams": [
-          "policy"
+          "edtech"
         ],
         "region": "north_america"
       },
@@ -9509,18 +9509,6 @@
         "stream": "edtech",
         "streams": [
           "edtech"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "How accreditors are rethinking quality for short-term credentials",
-        "url": "https://www.luminafoundation.org/news-and-views/how-accreditors-are-rethinking-quality-for-short-term-credentials/",
-        "summary": "Short-term workforce credentials are having a moment. Congress’ passage of Workforce Pell in 2025 for the first time makes federal student aid available for postsecondary programs lasting eight to 15 weeks if they meet minimum quality standards… The post How accreditors are rethinking quality for short-term credentials appeared first on Lumina Foundation .",
-        "source": "Lumina Foundation — News",
-        "published": "2026-12-16T21:48:27+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
         ],
         "region": "north_america"
       }
