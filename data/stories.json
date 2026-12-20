@@ -2,6 +2,18 @@
   "streams": {
     "foundational": [
       {
+        "title": "ICT competencies in rural settings: current status and improvement strategies for preschool teachers on the southern slopes of Tian Shan Mountains, China",
+        "url": "https://www.nature.com/articles/s41598-026-85001-0",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "region": "global",
+        "streams": [
+          "foundational"
+        ],
+        "stream": "foundational"
+      },
+      {
         "title": "AI literacy and learning engagement among early childhood education undergraduates: a multiple mediation study grounded in social cognitive theory",
         "url": "https://www.nature.com/articles/s41598-026-73472-0",
         "summary": "",
@@ -23,6 +35,19 @@
         "region": "north_america",
         "streams": [
           "foundational"
+        ],
+        "stream": "foundational"
+      },
+      {
+        "title": "ESSA Newsletter: November–December 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
+        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-12-17T16:53:09+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
+          "school"
         ],
         "stream": "foundational"
       },
@@ -100,6 +125,20 @@
         "stream": "foundational"
       },
       {
+        "title": "ESSA Newsletter: October 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
+        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-30T10:12:16+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
+          "edtech",
+          "school"
+        ],
+        "stream": "foundational"
+      },
+      {
         "title": "Community Instructor Mobiliser (CIM) – Hamara Gaon, Assam",
         "url": "https://www.pratham.org/2026/11/27/community-instructor-mobiliser-cim-hamara-gaon-assam/?utm_source=rss&utm_medium=rss&utm_campaign=community-instructor-mobiliser-cim-hamara-gaon-assam",
         "summary": "About Pratham Pratham Education Foundation (Pratham) is one of the largest education NGOs in India with a record of innovative, rigorously evaluated programs that have inspired similar programs across three continents. With a history spanning 30 years, Pratham’s work today extends from programs for early and elementary years to girls and women, and youth skilling.…",
@@ -142,6 +181,43 @@
         "source": "Pratham — Blog",
         "published": "2026-11-21T08:36:00+00:00",
         "region": "south_asia",
+        "streams": [
+          "foundational"
+        ],
+        "stream": "foundational"
+      },
+      {
+        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
+        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
+        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:16:53+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
+          "school"
+        ],
+        "stream": "foundational"
+      },
+      {
+        "title": "Beyond Counting: What Does It Take to Strengthen Foundational Numeracy in Africa?",
+        "url": "https://www.essa-africa.org/beyond-counting-what-does-it-take-to-strengthen-foundational-numeracy-in-africa/",
+        "summary": "Literacy often takes centre stage in discussions about Africa’s learning crisis. However, numeracy is equally critical to children’s educational success and their ability to navigate everyday life. Across Africa, many children progress through school without acquiring the basic mathematical skills needed to understand numbers, solve problems and apply mathematics to real-life situations (UNICEF, 2022). Foundational […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:11:10+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational"
+        ],
+        "stream": "foundational"
+      },
+      {
+        "title": "Language of Instruction and Foundational Learning in Africa: Reflections from the ESSA and REAL Centre Webinar",
+        "url": "https://www.essa-africa.org/language-of-instruction-and-foundational-learning-in-africa-reflections-from-the-essa-and-real-centre-webinar/",
+        "summary": "Across Africa, improving foundational literacy and numeracy remains one of the most urgent education priorities. While access to education has increased significantly over the years, millions of children still struggle to read and understand simple texts by the end of the early grades. One issue that continues to emerge in conversations around foundational learning is […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:02:53+00:00",
+        "region": "east_africa",
         "streams": [
           "foundational"
         ],
@@ -353,9 +429,59 @@
           "foundational"
         ],
         "stream": "foundational"
+      },
+      {
+        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
+        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
+        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-10-15T14:37:09+00:00",
+        "region": "east_africa",
+        "streams": [
+          "funding",
+          "foundational",
+          "higher"
+        ],
+        "stream": "foundational"
       }
     ],
     "school": [
+      {
+        "title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
+        "url": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
+        "summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess. New York does not currently have any law requiring recess of any duration. New York City only has Department of Education guidance […]",
+        "source": "The 74 Million",
+        "published": "2026-12-20T11:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "Social awareness skills reflected in language textbooks: analysis of Arabic language textbooks in Arab elementary schools",
+        "url": "https://www.nature.com/articles/s41599-026-10149-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "region": "global",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "From disengagement to excellence: a motivational instructional approach to enhance student engagement and academic performance in the middle school math classroom",
+        "url": "https://www.nature.com/articles/s41599-026-10440-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "region": "global",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
       {
         "title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
         "url": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles/",
@@ -534,6 +660,19 @@
         "published": "2026-12-17T19:30:29+00:00",
         "region": "north_america",
         "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "ESSA Newsletter: November–December 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
+        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-12-17T16:53:09+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
           "school"
         ],
         "stream": "school"
@@ -732,18 +871,6 @@
         "stream": "school"
       },
       {
-        "title": "Supreme Court Allows Laws in 2 States Requiring Ten Commandments in Public Schools",
-        "url": "https://www.the74million.org/article/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools/",
-        "summary": "WASHINGTON (AP) — The Supreme Court on Monday left in place state laws requiring public schools to display the Ten Commandments in Texas and Louisiana, turning down appeals arguing that the laws violate the separation of church and state. Families in both states had challenged the classroom displays under the First Amendment. The states countered that the […]",
-        "source": "The 74 Million",
-        "published": "2026-12-15T16:18:26+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
         "title": "How to engage K-12 families over the summer",
         "url": "https://www.eschoolnews.com/educational-leadership/2026/12/15/how-to-engage-k-12-families-over-the-summer/",
         "summary": "It’s easy to connect with the families who show up in September already invested: responding to messages, attending events, kids showing up on time. In most cases, building that investment started months or years earlier.",
@@ -890,6 +1017,20 @@
         "stream": "school"
       },
       {
+        "title": "ESSA Newsletter: October 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
+        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-30T10:12:16+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
+          "edtech",
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "3 ways to bring career exploration into everyday STEAM lessons",
         "url": "https://www.eschoolnews.com/steam/2026/11/30/3-ways-to-bring-career-exploration-into-everyday-steam-lessons/",
         "summary": "Ask a classroom of middle school students to picture someone working in space exploration, and chances are they’ll think of an astronaut. Possibly a rocket scientist. Or maybe someone at NASA’s Mission Control.",
@@ -910,6 +1051,19 @@
         "region": "europe",
         "streams": [
           "tvet",
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
+        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
+        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
+        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:16:53+00:00",
+        "region": "east_africa",
+        "streams": [
+          "foundational",
           "school"
         ],
         "stream": "school"
@@ -1089,6 +1243,18 @@
         "stream": "school"
       },
       {
+        "title": "Appel à candidatures : subventions de recherche-action de l’ACSL (2e promotion)",
+        "url": "https://www.essa-africa.org/appel-a-candidatures-subventions-de-recherche-action-de-lacsl-2e-promotion/",
+        "summary": "Financement pouvant aller jusqu’à 15 000 USD pour des projets de recherche-action descriptive et jusqu’à 35 000 USD pour des projets de recherche-action comparative sur le leadership scolaire en Afrique. Comment la recherche peut-elle contribuer à renforcer le leadership scolaire et à améliorer les résultats scolaires à travers l’Afrique ? L’African Centre for School Leadership (ACSL), […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-09-25T09:36:15+00:00",
+        "region": "east_africa",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "Abre Launches “Vera,” Analytics Agent Built to Retire Static K-12 Dashboards",
         "url": "https://www.eschoolnews.com/newsline/2026/09/23/abre-launches-vera-analytics-agent-built-to-retire-static-k-12-dashboards/",
         "summary": "Integrated directly into Abre’s Data Intelligence Platform, Vera delivers real-time, role-aware answers to plain-language questions without compromising student privacy or ... Read more",
@@ -1141,6 +1307,78 @@
     ],
     "higher": [
       {
+        "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+        "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being sentenced to death in absentia for crimes against humanity over a deadly crackdown during the 2024 uprising that ousted her. More than 50 people were also injured in the clashes that broke out on...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T15:07:48+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hot brake grounds Cathay Pacific flight to New Delhi at Hong Kong airport",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3378773/hot-brake-grounds-cathay-pacific-flight-new-delhi-hong-kong-airport",
+        "summary": "A Cathay Pacific flight bound for New Delhi was unable to take off from Hong Kong airport on Sunday evening because of a brake problem, with firefighters dispatched to the scene. Police said they received a report at 6.29pm that flight CX695 – operated by a Boeing 777-300ER – could not take off because of a hot brake. A hot brake occurs when a wheel brake has absorbed too much friction heat, triggering warnings in the aircraft’s monitoring system. The Fire Services Department said it received a...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T14:55:38+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+        "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+        "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin. The exact date of the collision is not known, but it was first revealed by the US Space Force in September. The new study estimated that the collision had happened some time in August, around five months after the satellite...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T14:00:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+        "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previously been in good health, developed a fever and cough last Thursday. A day later, she was taken to Princess Margaret Hospital with vomiting and fatigue. Her condition deteriorated in the hospital, and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T13:23:52+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hezbollah rallies in opposition to Lebanese disarmament plans",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+        "summary": "Hezbollah supporters began gathering in central Beirut on Sunday morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group. The Iran-backed movement’s chief Naim Qassem plans to make a televised address to supporters gathered near the prime minister’s headquarters – a provocative move, since his speeches are usually broadcast during events held in the group’s stronghold in Beirut’s southern...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T12:44:28+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "America should first answer for its own human rights abuses",
+        "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses",
+        "summary": "The US Congressional-Executive Commission on China has published a report on “The Human Cost of China’s Repression”, and one wonders if the commissioners have stopped to consider what their own government’s conduct has cost people, at home and abroad. China’s hands are not clean. But a body that judges other countries’ records invites scrutiny of its own. Washington’s record, measured largely by its own figures, is grim. Start with the claim that immigration enforcement targets the “worst of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T12:30:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Migrants found on remote Thai island prompt human trafficking probe",
         "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
         "summary": "Thai authorities have found more than 120 migrants from Bangladesh and Myanmar, including ethnic Rohingya, on an uninhabited island off Thailand’s coast, police said on Sunday, prompting a human trafficking probe. Forty-two migrants, comprising 18 members of the persecuted Rohingya minority group and 24 Bangladeshis, were found on Saturday, said Narong Onthong, commander of the local border police unit. Eighty others – 57 from Bangladesh and 23 Myanmar nationals – were found on the same small...",
@@ -1179,7 +1417,7 @@
       {
         "title": "Hong Kong plans stricter safety rules for workers after 24 industrial deaths",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378756/hong-kong-plans-stricter-safety-rules-workers-after-24-industrial-deaths",
-        "summary": "Hong Kong will tighten licence renewal rules for workers in high-risk roles, after recording 24 fatal industrial incidents so far this year, the labour commissioner has said. Commissioner for Labour Sam Hui Chark-shum said on Sunday that overall occupational safety had improved compared with last year, though he did not disclose the total number of industrial accidents this year. He conceded, however, that the 24 fatalities sat at the upper end of the 2021-2025 annual range of 22 to 25. “There...",
+        "summary": "Hong Kong will tighten licence renewal rules for workers in high-risk roles, after recording 24 fatal industrial incidents so far this year, the labour commissioner has said. Commissioner for Labour Sam Hui Chark-shum said on Sunday that overall occupational safety had improved compared with 2025, although he did not disclose the total number of industrial accidents this year. He conceded, however, that the 24 fatalities sat at the upper end of the 2021-25 annual range of 22 to 25. “There are a...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T10:18:54+00:00",
         "region": "east_asia",
@@ -1207,18 +1445,6 @@
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T09:59:52+00:00",
         "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Belgian students protest police brutality and tuition fees",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-        "summary": "Belgian students protest police brutality and tuition fees",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-20T09:20:18+00:00",
-        "region": "global",
         "streams": [
           "higher"
         ],
@@ -1297,9 +1523,9 @@
         "stream": "higher"
       },
       {
-        "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million",
+        "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-        "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, as the number of people affected by data leaks has reached 7.5 million over the past two months. The Hong Kong Productivity Council, which supports small and medium-sized enterprises (SMEs) with digital transformation, also urged companies on Sunday to strengthen their cybersecurity, arguing that compliance would be a key competitive advantage in...",
+        "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, with 7.5 million personal data records affected by leaks over the past two months. The Hong Kong Productivity Council, which supports small and medium-sized enterprises (SMEs) with digital transformation, also urged companies on Sunday to strengthen their cybersecurity, arguing that compliance would be a key competitive advantage in the future. “If...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T06:00:39+00:00",
         "region": "east_asia",
@@ -1429,9 +1655,9 @@
         "stream": "higher"
       },
       {
-        "title": "‘Very cold’: Hong Kong issues frost warning as temperatures drop",
+        "title": "Hong Kong feels chill as temperature drops below 0 degrees on Tai Mo Shan",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
-        "summary": "Hong Kong’s weather forecaster has warned of frost in the New Territories and on high ground, as an intense winter monsoon is expected to push temperatures in urban areas down to around 9 degrees Celsius (48.2 Fahrenheit) on Sunday night and Monday morning. In a frost warning issued on Sunday, the Hong Kong Observatory told farmers and others concerned that ground frost was likely overnight over inland rural areas and on high ground. It said parts of the New Territories would be “very...",
+        "summary": "Hong Kong recorded its first sub-zero temperature in nearly three years on Sunday night, with the mercury on the city’s highest peak, Tai Mo Shan, falling to minus 0.6 degrees Celsius (30.9 Fahrenheit), as the city’s weather forecaster warned of frost in the New Territories and on high ground. The Transport Department announced on Sunday night that all lanes of Tai Mo Shan Road in both directions near Route Twisk would be closed because of the cold weather. The Hong Kong Observatory said...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T02:31:26+00:00",
         "region": "east_asia",
@@ -1686,78 +1912,6 @@
         "summary": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro’s downfall. A Manhattan federal court jury returned the guilty verdict on Friday against US Special Forces soldier Gannon Ken Van Dyke. Wire fraud involves using electronic communications to perpetrate a fraud scheme. Polymarket is one of the largest prediction markets. The court...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-19T13:31:03+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
-        "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
-        "summary": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy’s Lampedusa island, raising the death toll to 17 migrants, all women and children. Nine women and eight children died, while 32 people were rescued. Authorities had initially recovered ‌the bodies of 15 African migrants, including seven children and eight women, off Italy’s southernmost island, which lies between Tunisia, Malta and Sicily. Forty-nine migrants left Libya...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T12:02:47+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
-        "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-        "summary": "The United States leads the frontier AI race. China dominates global humanoid shipments. Until recently, those felt like largely separate contests – allowing both powers to claim an edge. That distinction is beginning to blur. On December 11, OpenAI’s latest GPT-6.3 Astra scored 96 out of 100 in a robotics evaluation by independent AI benchmarking firm Artificial Analysis – a 17-point improvement over GPT-6.2, released just 24 days earlier. The benchmark assesses models’ ability to perform eight...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T12:00:05+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Could China’s GJ-12 stealth drone variants form an ‘eyes and fist’ team?",
-        "url": "https://www.scmp.com/news/china/military/article/3378719/could-chinas-gj-12-stealth-drone-variants-form-eyes-and-fist-team",
-        "summary": "A CCTV military programme has revealed new information about the mysterious dual-variant GJ-12 stealth drone showcased at the Zhuhai air show, describing the two distinct airframes as an “eyes and fist” system. In an unusual move, China displayed two clearly different stealth drone designs side by side at the country’s most prominent air show earlier this month. Both sat behind a single placard bearing the newly revealed designation “GJ-12 unmanned aerial vehicle”. Saturday’s CCTV broadcast...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T11:21:14+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "‘Non-profit’ Asean-linked trade centre in Hong Kong plans HK$1 million annual fee",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378716/non-profit-asean-linked-trade-centre-hong-kong-plans-hk1-million-annual-fee",
-        "summary": "A new Asean-linked economic and trade centre in Hong Kong plans to charge as much as HK$1 million (US$128,205) in annual membership fees for companies hoping to expand into the Southeast Asian bloc, but a director has told the South China Morning Post that it is “non-profit in nature”. The SCMP reported on Saturday that a co-founder of the Asean Hong Kong Economic and Trade Centre, Liu Chi, also known as Charles C. Liu, was previously found liable for securities fraud in a multimillion-dollar...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T11:20:39+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Malaysian banks limit digital payments amid cybercrime",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
-        "summary": "Banks and financial institutions in Malaysia have imposed a temporary RM10,000 (US$2,400) limit per transaction on selected digital payment services amid rising cyberthreats against the financial sector. The measure, which took effect on Saturday, applies to all retail and corporate customers across all banks and financial institutions, local news outlet The Star reported. The measure was a precautionary step to safeguard customers, it reported, according to a joint statement by Payments Network...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T10:54:30+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Man found dead in waters off Hong Kong’s Hung Hom",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3378717/man-found-dead-waters-hong-kongs-hung-hom",
-        "summary": "A man of unknown age has been found dead after being spotted floating in the waters off Hong Kong’s Hung Hom, with police believing he drowned. The force said they received a report at about 2pm on Saturday. Marine police officers arrived and pulled the unconscious man from the waters off Wan Hoi Street. Paramedics pronounced him dead at the scene at 2.25pm. A video clip circulating online appears to show three officers lifting the man onto a high-speed boat. He was wearing a brown short-sleeved...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T10:50:10+00:00",
         "region": "east_asia",
         "streams": [
           "higher"
@@ -2098,6 +2252,18 @@
         "region": "europe",
         "streams": [
           "labor",
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "NRF and Standard Bank Partner to Advance Research Excellence and Address Socio-Economic Challenges",
+        "url": "https://www.ednews.africa/p/nrf-and-standard-bank-partner-to",
+        "summary": "The four priority themes are Finance for Growth, Development and Sustainability; Managing Universities in Climate Change in Africa; Artificial Intelligence Practice for Africa; and STEM Excellence.",
+        "source": "EdNews Africa",
+        "published": "2026-12-17T08:53:38+00:00",
+        "region": "east_africa",
+        "streams": [
           "higher"
         ],
         "stream": "higher"
@@ -2624,19 +2790,6 @@
           "tvet",
           "teacher",
           "edtech"
-        ],
-        "stream": "teacher"
-      },
-      {
-        "title": "Generative AI-supported instruction and higher-order thinking dispositions in teacher education: a mixed-methods quasi-experimental study",
-        "url": "https://www.nature.com/articles/s41599-026-10000-5",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-13T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research",
-          "teacher"
         ],
         "stream": "teacher"
       },
@@ -3722,7 +3875,7 @@
         "url": "https://kathmandupost.com/national/2026/12/20/under-new-rule-teachers-can-seek-transfer-after-serving-at-one-school-for-a-year",
         "summary": "Eleventh amendment to Education Regulations, 2002 allows permanent community school teachers to transfer after one year, removes consent requirement for school management committees and local governments, and extends maternity leave to 98 days.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-12-20T11:26:27.973009+00:00",
+        "published": "2026-12-20T16:35:33.049586+00:00",
         "region": "south_asia",
         "streams": [
           "policy"
@@ -3734,7 +3887,7 @@
         "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
         "summary": "President Trump has shaken the American research engine to its core.",
         "source": "New York Times — Education",
-        "published": "2026-12-20T10:38:02+00:00",
+        "published": "2026-12-20T13:41:48+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -3747,30 +3900,6 @@
         "summary": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
         "source": "New York Times — Education",
         "published": "2026-12-20T10:01:54+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "British universities can no longer take international students for granted",
-        "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-        "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-20T07:47:06+00:00",
-        "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-        "summary": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-        "source": "New York Times — Education",
-        "published": "2026-12-20T06:51:42+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -3891,6 +4020,18 @@
         "summary": "President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.",
         "source": "New York Times — Education",
         "published": "2026-12-18T23:17:03+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
+        "url": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html",
+        "summary": "It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.",
+        "source": "New York Times — Education",
+        "published": "2026-12-18T20:37:27+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -4676,9 +4817,33 @@
           "policy"
         ],
         "stream": "policy"
+      },
+      {
+        "title": "News from the world of Education: December 12, 2026",
+        "url": "https://www.thehindu.com/education/news-from-the-world-of-education-december-12-2026/article71800234.ece",
+        "summary": "Information on colleges, events, and more",
+        "source": "The Hindu — Education",
+        "published": "2026-12-10T15:15:01+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
       }
     ],
     "research": [
+      {
+        "title": "Conceptions of information-based learning among primary students in Western China: an epistemic network analysis of student drawings",
+        "url": "https://www.nature.com/articles/s41599-026-10505-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "region": "global",
+        "streams": [
+          "research"
+        ],
+        "stream": "research"
+      },
       {
         "title": "Development and validation of an instrument for assessing departmental leadership in China: evidence from H province",
         "url": "https://www.nature.com/articles/s41599-026-10491-2",
@@ -5425,55 +5590,6 @@
         "stream": "research"
       },
       {
-        "title": "Examining willingness to learn mortise and tenon craftsmanship in a serious game using experience economy and PAD theories",
-        "url": "https://www.nature.com/articles/s41598-026-84241-4",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-14T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research"
-        ],
-        "stream": "research"
-      },
-      {
-        "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
-        "url": "https://www.nature.com/articles/d41586-026-03458-5",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-14T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research"
-        ],
-        "stream": "research"
-      },
-      {
-        "title": "Associations of ChatGPT-assisted writing instruction with english writing performance, motivation, and anxiety among Chinese vocational college students: a nonequivalent control group study",
-        "url": "https://www.nature.com/articles/s41598-026-82313-z",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-13T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research"
-        ],
-        "stream": "research"
-      },
-      {
-        "title": "Generative AI-supported instruction and higher-order thinking dispositions in teacher education: a mixed-methods quasi-experimental study",
-        "url": "https://www.nature.com/articles/s41599-026-10000-5",
-        "summary": "",
-        "source": "Nature — Education",
-        "published": "2026-12-13T00:00:00+00:00",
-        "region": "global",
-        "streams": [
-          "research",
-          "teacher"
-        ],
-        "stream": "research"
-      },
-      {
         "title": "The district where every kindergartner gets free books",
         "url": "https://hechingerreport.org/helping-parents-read-to-children/",
         "summary": "Reading to children, even when they are infants, helps build language skills, teaches empathy and emotional awareness, and contributes to a stronger bond between children and their caregivers. Yet fewer parents today appear to be reading to their kids: Between 2019 and 2024 the percentage of preschoolers who were read to at least three times […] The post The district where every kindergartner gets free books appeared first on The Hechinger Report .",
@@ -5640,15 +5756,51 @@
           "research"
         ],
         "stream": "research"
+      },
+      {
+        "title": "Following the product: What a whole-of-market diagnostic reveals about access to reproductive, maternal, child health and nutrition products",
+        "url": "https://r4d.org/blog/what-a-whole-of-market-diagnostic-reveals-about-access-to-reproductive-maternal-child-health-and-nutrition-products/",
+        "summary": "The post Following the product: What a whole-of-market diagnostic reveals about access to reproductive, maternal, child health and nutrition products appeared first on Results for Development .",
+        "source": "Results for Development (R4D)",
+        "published": "2026-11-20T16:34:17+00:00",
+        "region": "global",
+        "streams": [
+          "research"
+        ],
+        "stream": "research"
+      },
+      {
+        "title": "CIPPEC en el T20 United States Summit 2026 en Nueva York",
+        "url": "https://cippec.org/cippec-t20-united-states-summit-2026/",
+        "summary": "El 18 y 19 de noviembre se realizó en Nueva York el T20 United States Summit 2026, un encuentro internacional que convocó a think tanks, universidades, referentes gubernamentales y organizaciones de la sociedad civil para intercambiar perspectivas y propuestas frente a los principales desafíos de la agenda global. CIPPEC participó del encuentro a través de […] La entrada CIPPEC en el T20 United States Summit 2026 en Nueva York se publicó primero en CIPPEC .",
+        "source": "CIPPEC — Education (Argentina)",
+        "published": "2026-11-18T16:47:14+00:00",
+        "region": "latin_america",
+        "streams": [
+          "research"
+        ],
+        "stream": "research"
+      },
+      {
+        "title": "Academic progress requirements put financial aid at risk for 1.8 million students, new national study finds",
+        "url": "https://www.luminafoundation.org/news-and-views/academic-progress-requirements-put-financial-aid-at-risk-for-1-8-million-students-new-national-study-finds/",
+        "summary": "Academic progress requirements put financial aid at risk for 1.8 million students, new national study finds The post Academic progress requirements put financial aid at risk for 1.8 million students, new national study finds appeared first on Lumina Foundation .",
+        "source": "Lumina Foundation — News",
+        "published": "2026-11-18T11:05:25+00:00",
+        "region": "north_america",
+        "streams": [
+          "research"
+        ],
+        "stream": "research"
       }
     ],
     "funding": [
       {
-        "title": "PROTECTION OFFICER (THEMATIC AREAS), P3",
-        "url": "https://reliefweb.int/job/4243252/protection-officer-thematic-areas-p3",
-        "summary": "Country: Syrian Arab Republic Organization: UN Relief and Works Agency for Palestine Refugees in the Near East Closing date: 13 Jan 2027 Posting Title : PROTECTION OFFICER (THEMATIC AREAS), P3 Job Code Title : Protection Officer (Thematic areas) Department/ Office : UNRWA - Programme Protection & Neutrality - Syria Location : FO Syria Posting Period : 17 December 2026-13 January 2027 Job Opening number : 26-HRI-UNRWA - Programme Protection &-290075-R-FO Syria (R) Staffing Exercise : N/A United Nations Core Values: Integrity, Professionalism, Respect for Diversit Org. Setting and Reporting: UNR",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-20T05:47:07+00:00",
+        "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
+        "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+        "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T16:01:02+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5656,11 +5808,11 @@
         "stream": "funding"
       },
       {
-        "title": "Regional Economic Empowerment Advisor",
-        "url": "https://reliefweb.int/job/4243634/regional-economic-empowerment-advisor",
-        "summary": "Countries: Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Mexico, Paraguay, Peru Organization: Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Date: 18 Dec 2026 Location: ROA, Brazil Company: Plan International The Organisation Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-19T04:40:38+00:00",
+        "title": "Planning a New Year: Five Ways to Live More Intentionally",
+        "url": "https://opportunitydesk.org/2026/12/20/planning-a-new-year-five-ways-to-live-more-intentionally/",
+        "summary": "There is something beautiful about the beginning of a new year. It offers us a renewed sense of possibility, an opportunity to reimagine our lives, revisit our aspirations and make room for the things we have always wanted to experience. However, much of what we experience in a new year is shaped by the decisions [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T14:32:07+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5668,215 +5820,11 @@
         "stream": "funding"
       },
       {
-        "title": "Global Talent Mobility Manager",
-        "url": "https://reliefweb.int/job/4243626/global-talent-mobility-manager",
-        "summary": "Country: United States of America Organization: Habitat for Humanity Closing date: 15 Jan 2027 Opportunity Type: Regular Summary: Global Mobility Manager: Help us mobilize talent across borders and build a world where everyone has a decent place to live. What if geography were no longer a barrier to connecting exceptional talent with meaningful work? At Habitat for Humanity International (HFHI), our mission extends across borders, cultures, and communities—and so does our workforce. We are seeking a strategic, collaborative, and solutions-oriented Global Mobility Manager to help shape the futu",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T23:19:02+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Associate Director, International Philanthropy",
-        "url": "https://reliefweb.int/job/4243625/associate-director-international-philanthropy",
-        "summary": "Country: Sweden Organization: International Rescue Committee Closing date: 5 Jan 2027 Application deadline: January 5, 2027. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. IRC Sweden Our team in Germany works to increase funding, raise IRC’s profile and deliver policy and practice change to help restore health, safety, education, economic wellbeing and power to people impacted by conflict and disaster In Europe, the IRC ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T21:57:43+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Grants and Development Manager",
-        "url": "https://reliefweb.int/job/4243624/grants-and-development-manager",
-        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Job Overview: The IRC in Maryland works to leverage public and private funding opportunities through prospecting, proposal development, grants, and subaward contract management. The Grants and Developmen",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T21:26:54+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Lead, Innovation Adoption",
-        "url": "https://reliefweb.int/job/4243601/lead-innovation-adoption",
-        "summary": "Country: United States of America Organization: Habitat for Humanity Closing date: 8 Jan 2027 Opportunity Type: Regular Summary: JOB SUMMARY Serves as a subject matter expert in innovation adoption and systems change programming, leading complex cross-functional initiatives that strengthen Habitat's ability to move promising ideas from experimentation to scale. Provides strategic input on critical initiatives through facilitation, coaching, analysis, and the application of implementation insights, helping teams make informed decisions about what innovations to adopt, adapt, scale, or discontin",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T17:19:03+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "COLOMBIA - CONVOCATORIA PARA EL APOYO FINANCIERO A DOS PROYECTOS DE INVESTIGACIÓN EN ASUNTOS AMBIENTALES CON ENFOQUE DE GÉNERO EN LA AMAZONÍA",
-        "url": "https://reliefweb.int/job/4243593/colombia-convocatoria-para-el-apoyo-financiero-dos-proyectos-de-investigacion-en-asuntos-ambientales-con-enfoque-de-genero-en-la-amazonia",
-        "summary": "Country: Colombia Organization: COOPI - Cooperazione Internazionale Closing date: 24 Jan 2027 Comunicación oficial Desde el Programa Amazonia+, financiado por la Unión Europea e implementado por la Agencia Italiana de Cooperación para el Desarrollo AICS, FIAP Cooperación Española, y Expertise France EF, se ha seleccionado un consorcio de socios implementadores de apoyo para AICS, liderado por COOPI – Cooperazione Internazionale, junto a la Universidad Nacional Abierta y a distancia -UNAD - (Colombia) y la Universidad San Francisco de Quito - USFQ - (Ecuador). En este contexto se lanza la prese",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T16:25:58+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Chargé.e des Partenariats Entreprises F/H",
-        "url": "https://reliefweb.int/job/4243567/chargee-des-partenariats-entreprises-fh",
-        "summary": "Country: France Organization: Médecins Sans Frontières Closing date: 9 Jan 2027 Contexte MSF déploie un plan ambitieux de développement de ses ressources financières privées. Dans ce contexte, vous jouez un rôle stratégique au sein du pôle Partenariats Entreprises. Vous gérez et développez en autonomie un portefeuille d’entreprises et de fondations d’entreprises. Vous négociez et déployez des collaborations pluriannuelles d’envergure, pour maximiser la contribution des partenariats au financement de la mission sociale de MSF. Activités principales Aux côtés des 2 autres chargé.es de Partenaria",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T15:10:49+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Protection from Violence (Community self protection) Adviser Sudan",
-        "url": "https://reliefweb.int/job/4243558/protection-violence-community-self-protection-adviser-sudan",
-        "summary": "Country: Sudan Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. What we are looking for The Norwegian Refugee Council (NRC) is seeking a highly qualified, resilient, and dynamic professional to take up the role of Protection from Violence (Community Self-Protection) Adviser for Sudan. The CSP Advisor carries the following roles and responsibilities: 1**. Provide o",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T15:03:25+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Director of Training - HQ",
-        "url": "https://reliefweb.int/job/4243551/director-training-hq",
-        "summary": "Country: Netherlands Organization: International NGO Safety Organisation Closing date: 17 Jan 2027 About INSO Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with a range of free services , including real-time incident tracking, analytical reports, safety-related data and mapping, crisis management support, staff orientations and training. INSO works in 26 of the world’s most insecure countri",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:58:15+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Shelter & Settlements and Infrastructure Advisor",
-        "url": "https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor",
-        "summary": "Organization: Danish Refugee Council Closing date: 1 Jan 2027 Are you looking for an exciting professional opportunity with one of the world’s largest NGOs? Do you have extensive experience in Shelter and Settlements programming, particularly in emergencies and fragile settings and contexts of displacement? Are you skilled at integrating Shelter and Settlements interventions with other sectors and implementing large scale Infrastructure programs, and ensuring holistic solutions for affected populations? Who are we? DRC has recently established a new Core Sector Unit globally, combining Shelter",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:23:45+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Janitor",
-        "url": "https://reliefweb.int/job/4243541/janitor",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 Job Grade: SH1A Department: Operations and Resources Location / Work station: Kawangware Working Hours: Monday – Friday | 7.00 AM – 4.00PM Reporting Relationships Reports to: Janitor Supervisor Direct reports: N/A About SHOFCO SHOFCO is a leading community-based organization mobilizing the largest network of social groups in Kenya to provide holistic, needs-driven services and redefine the potential of citizen-led change. We partner across a range of sectors to provide programs ranging from health and education ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:17:24+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Consultancy Services to Raise Company Staff Awareness on the Inclusion of Persons with Disabilities in the Workplace",
-        "url": "https://reliefweb.int/job/4243331/consultancy-services-raise-company-staff-awareness-inclusion-persons-disabilities-workplace",
-        "summary": "Country: Kenya Organization: European Committee for Agricultural Training Closing date: 18 Jan 2027 The full Request for Proposals (RFP) document is available at the following link: https://bit.ly/4lT76qy About the Organisation CEFA (The European Committee for Training and Agriculture) is an Italian Non-Governmental Organization established in 1972 and active in 10 countries in Africa, Latin America and Eastern Europe. CEFA’s medium- and long-term interventions in the agricultural, environmental and human rights sectors are focused on the sustainable development of communities, achieved by inv",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:15:31+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Site Supervisor",
-        "url": "https://reliefweb.int/job/4243539/site-supervisor",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 About Sankoré International School Sankoré is building a new model of international education, one grounded in excellence, rooted in context, and designed to develop the next generation of African leaders. We are a startup institution that opened in September 2026, and moving to main campus in January 2027. Our ambition is to build not just a strong school, but a high-functioning institution from day one where systems, culture, and operations match the quality of teaching and learning. Sankoré was founded by SHO",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:08:15+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Senior Communications Manager",
-        "url": "https://reliefweb.int/job/4243537/senior-communications-manager",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 Job Rank: Senior Manager Job Grade: SH8 Location: Nairobi, Kenya, working in person, with regular travel to SHOFCO sites and counties Work Hours: Monday - Friday, 8am - 5pm Reporting Relationships Reports to: Director of Communications Direct reports: Program and Media Liaison Officer, Programs Communications Officer, and Photographer Department: Communications Purpose of the role SHOFCO reaches four million people a year across 36 counties, and its communications team turns that work into stories, coverage, and",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:03:33+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Advocacy and Communications Manager",
-        "url": "https://reliefweb.int/job/4243538/advocacy-and-communications-manager",
-        "summary": "Country: Sudan Organization: Danish Refugee Council Closing date: 8 Jan 2027 Background Danish Refugee Council is a leading protection agency pursuing our mandate to protect and promote durable solutions to displacement-affected populations based on humanitarian principles. In the East Africa and the Great Lakes, DRC applies a regional approach with operational presence in Burundi, Democratic Republic of Congo, Djibouti, Ethiopia, Kenya, Somalia, South Sudan, Sudan, Tanzania and Uganda. DRC Sudan has experienced a significant strategic and operational shock following the onset of the crisis an",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T13:51:42+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Gerente Regional convenio AECID Escuelas Seguras en El Salvador",
-        "url": "https://reliefweb.int/job/4243526/gerente-regional-convenio-aecid-escuelas-seguras-en-el-salvador",
-        "summary": "Countries: El Salvador, Guatemala, Honduras, Spain Organization: Plan International Closing date: 28 Jan 2027 Plan International España busca una persona para coordinar la ejecución técnica y de calidad de un Convenio humanitario regional financiado por la AECID, de 48 meses de duración, en Guatemala, Honduras y El Salvador . El Convenio trabaja con escuelas y comunidades, con un enfoque de género transformador, en cuatro ámbitos:• Educación en emergencias • Protección de la infancia en emergencias • Prevención de la violencia de género en el entorno escolar • Reducción del riesgo de desastres",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T13:18:41+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Senior Grants Manager (Belgium)",
-        "url": "https://reliefweb.int/job/4243522/senior-grants-manager-belgium",
-        "summary": "Country: Belgium Organization: Center for Civilians in Conflict Closing date: 11 Jan 2027 About CIVIC Center for Civilians in Conflict (CIVIC) Center is an international nonprofit and nongovernmental organization with offices around the world working to improve protection for civilians in conflict zones. Our mission is to support communities affected by conflict in their quest for protection and strengthen the resolve and capacity of armed actors and relevant institutions to prevent and respond to civilian harm. We are advocates who believe that no civilian caught in conflict should be ignored",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T12:58:50+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Senior Grants Manager (Nairobi)",
-        "url": "https://reliefweb.int/job/4243521/senior-grants-manager-nairobi",
-        "summary": "Country: Kenya Organization: Center for Civilians in Conflict Closing date: 11 Jan 2027 About CIVIC Center for Civilians in Conflict (CIVIC) Center is an international nonprofit and nongovernmental organization with offices around the world working to improve protection for civilians in conflict zones. Our mission is to support communities affected by conflict in their quest for protection and strengthen the resolve and capacity of armed actors and relevant institutions to prevent and respond to civilian harm. We are advocates who believe that no civilian caught in conflict should be ignored, ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T12:53:30+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Country Director (Ukraine)",
-        "url": "https://reliefweb.int/job/4243520/country-director-ukraine",
-        "summary": "Country: Ukraine Organization: Center for Civilians in Conflict Closing date: 11 Jan 2027 About CIVIC Center for Civilians in Conflict (CIVIC) is an international nonprofit with offices around the world working to improve protection for civilians caught in conflict zones. CIVIC envisions a world in which no civilian is harmed in conflict. Our mission is to support communities affected by conflict in their quest for protection and strengthen the resolve and capacity of armed actors to prevent and respond to civilian harm. We are advocates who believe that no civilian caught in conflict should b",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T12:50:45+00:00",
+        "title": "What a Master’s Year Really Gives You",
+        "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+        "summary": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived. Looking back, I realise that the experiences that [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T13:44:35+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5949,42 +5897,6 @@
         "summary": "Deadline: February 1, 2027 Applications are open for the Cambridge Amgen Scholars Programme 2027. The Cambridge Amgen Scholars Programme offers undergraduate students from across Europe the opportunity to take part in an eight week research project within one of the laboratories at the University of Cambridge. Alongside the day-to-day lab work, the programme also includes [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-17T08:34:44+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6",
-        "url": "https://opportunitydesk.org/2026/12/17/ellen-johnson-sirleaf-center-amujae-initiative-cohort-6/",
-        "summary": "Deadline: January 15, 2027 The Ellen Johnson Sirleaf Presidential Center for Women and Development (EJS Center) is now accepting applications for the sixth cohort of the Amujae Initiative. Amujae is the Center’s flagship program, championing women’s ascension to the highest levels of public leadership in Africa. Meaning “we are going up” in the Kru language [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-17T07:23:47+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Sara Blakely Next-Gen Intensive 2027",
-        "url": "https://opportunitydesk.org/2026/12/17/sara-blakely-next-gen-intensive-2027/",
-        "summary": "Deadline: December 31, 2026 Applications are open for the Sara Blakely Next-Gen Intensive 2027. Sara Blakely’s Next-Gen Intensive is an immersive, one-week educational experience designed exclusively for U.S.-based undergraduate college students interested in entrepreneurship, innovation, brand-building and the mindset it takes to turn an idea into a business. Rooted in Sara’s entrepreneurial philosophy, the program [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-17T06:17:00+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Funded Traineeship for Young Graduates at the EU Delegation to Uruguay",
-        "url": "https://opportunitydesk.org/2026/12/17/funded-traineeship-for-young-graduates-at-the-eu-delegation-to-uruguay/",
-        "summary": "Deadline: January 1, 2027 Are you a young graduate interested in international relations? Are you curious to learn more about work of a diplomatic mission and how the EU Delegation represents EU interests and values in Uruguay? Apply now for the Funded Traineeship for Young Graduates at the EU Delegation to Uruguay. This Traineeship is [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-17T06:13:09+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -6152,6 +6064,20 @@
         "stream": "funding"
       },
       {
+        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
+        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
+        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-10-15T14:37:09+00:00",
+        "region": "east_africa",
+        "streams": [
+          "funding",
+          "foundational",
+          "higher"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "Reconnecting Commonwealth Alumni in Samoa",
         "url": "https://cscuk.fcdo.gov.uk/reconnecting-commonwealth-alumni-in-samoa/",
         "summary": "A recent Commonwealth Alumni engagement event in Samoa brought together alumni, education partners, and scholarship stakeholders to renew connections, share experiences, and explore how a stronger network could contribute to the country’s future. Held in October and hosted by the British High Commission in Samoa, the gathering marked an important step in building relationships with […] The post Reconnecting Commonwealth Alumni in Samoa appeared first on Commonwealth Scholarship Commission in the UK .",
@@ -6180,6 +6106,42 @@
   "regions": {
     "global": [
       {
+        "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
+        "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+        "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T16:01:02+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Planning a New Year: Five Ways to Live More Intentionally",
+        "url": "https://opportunitydesk.org/2026/12/20/planning-a-new-year-five-ways-to-live-more-intentionally/",
+        "summary": "There is something beautiful about the beginning of a new year. It offers us a renewed sense of possibility, an opportunity to reimagine our lives, revisit our aspirations and make room for the things we have always wanted to experience. However, much of what we experience in a new year is shaped by the decisions [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T14:32:07+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "What a Master’s Year Really Gives You",
+        "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+        "summary": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived. Looking back, I realise that the experiences that [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-20T13:44:35+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "AI in eLearning: What Works, What the Evidence Shows, and How L&D Teams Should Implement It",
         "url": "https://elearningindustry.com/ai-in-elearning-what-works-what-the-evidence-shows-and-how-ld-teams-should-implement-it",
         "summary": "Discover how AI is changing custom eLearning development, from content curation and course creation to AI-powered media and personalized learning. This post was first published on eLearning Industry .",
@@ -6188,42 +6150,6 @@
         "stream": "edtech",
         "streams": [
           "edtech"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Belgian students protest police brutality and tuition fees",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-        "summary": "Belgian students protest police brutality and tuition fees",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-20T09:20:18+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "British universities can no longer take international students for granted",
-        "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-        "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-20T07:47:06+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "PROTECTION OFFICER (THEMATIC AREAS), P3",
-        "url": "https://reliefweb.int/job/4243252/protection-officer-thematic-areas-p3",
-        "summary": "Country: Syrian Arab Republic Organization: UN Relief and Works Agency for Palestine Refugees in the Near East Closing date: 13 Jan 2027 Posting Title : PROTECTION OFFICER (THEMATIC AREAS), P3 Job Code Title : Protection Officer (Thematic areas) Department/ Office : UNRWA - Programme Protection & Neutrality - Syria Location : FO Syria Posting Period : 17 December 2026-13 January 2027 Job Opening number : 26-HRI-UNRWA - Programme Protection &-290075-R-FO Syria (R) Staffing Exercise : N/A United Nations Core Values: Integrity, Professionalism, Respect for Diversit Org. Setting and Reporting: UNR",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-20T05:47:07+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
         ],
         "region": "global"
       },
@@ -6240,6 +6166,18 @@
         "region": "global"
       },
       {
+        "title": "Conceptions of information-based learning among primary students in Western China: an epistemic network analysis of student drawings",
+        "url": "https://www.nature.com/articles/s41599-026-10505-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Development and validation of an instrument for assessing departmental leadership in China: evidence from H province",
         "url": "https://www.nature.com/articles/s41599-026-10491-2",
         "summary": "",
@@ -6248,6 +6186,42 @@
         "stream": "research",
         "streams": [
           "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "From disengagement to excellence: a motivational instructional approach to enhance student engagement and academic performance in the middle school math classroom",
+        "url": "https://www.nature.com/articles/s41599-026-10440-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Social awareness skills reflected in language textbooks: analysis of Arabic language textbooks in Arab elementary schools",
+        "url": "https://www.nature.com/articles/s41599-026-10149-z",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "ICT competencies in rural settings: current status and improvement strategies for preschool teachers on the southern slopes of Tian Shan Mountains, China",
+        "url": "https://www.nature.com/articles/s41598-026-85001-0",
+        "summary": "",
+        "source": "Nature — Education",
+        "published": "2026-12-20T00:00:00+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational"
         ],
         "region": "global"
       },
@@ -6289,18 +6263,6 @@
         "region": "global"
       },
       {
-        "title": "Regional Economic Empowerment Advisor",
-        "url": "https://reliefweb.int/job/4243634/regional-economic-empowerment-advisor",
-        "summary": "Countries: Brazil, Colombia, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Mexico, Paraguay, Peru Organization: Plan International Latin America and the Caribbean Closing date: 8 Jan 2027 Date: 18 Dec 2026 Location: ROA, Brazil Company: Plan International The Organisation Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-19T04:40:38+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
         "title": "How does the universalization of higher education influence patterns of first marriage?",
         "url": "https://www.nature.com/articles/s41599-026-10213-8",
         "summary": "",
@@ -6337,18 +6299,6 @@
         "region": "global"
       },
       {
-        "title": "Global Talent Mobility Manager",
-        "url": "https://reliefweb.int/job/4243626/global-talent-mobility-manager",
-        "summary": "Country: United States of America Organization: Habitat for Humanity Closing date: 15 Jan 2027 Opportunity Type: Regular Summary: Global Mobility Manager: Help us mobilize talent across borders and build a world where everyone has a decent place to live. What if geography were no longer a barrier to connecting exceptional talent with meaningful work? At Habitat for Humanity International (HFHI), our mission extends across borders, cultures, and communities—and so does our workforce. We are seeking a strategic, collaborative, and solutions-oriented Global Mobility Manager to help shape the futu",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T23:19:02+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
         "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
         "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
         "summary": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
@@ -6357,30 +6307,6 @@
         "stream": "higher",
         "streams": [
           "higher"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Associate Director, International Philanthropy",
-        "url": "https://reliefweb.int/job/4243625/associate-director-international-philanthropy",
-        "summary": "Country: Sweden Organization: International Rescue Committee Closing date: 5 Jan 2027 Application deadline: January 5, 2027. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. IRC Sweden Our team in Germany works to increase funding, raise IRC’s profile and deliver policy and practice change to help restore health, safety, education, economic wellbeing and power to people impacted by conflict and disaster In Europe, the IRC ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T21:57:43+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Grants and Development Manager",
-        "url": "https://reliefweb.int/job/4243624/grants-and-development-manager",
-        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Job Overview: The IRC in Maryland works to leverage public and private funding opportunities through prospecting, proposal development, grants, and subaward contract management. The Grants and Developmen",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T21:26:54+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
         ],
         "region": "global"
       },
@@ -6409,18 +6335,6 @@
         "region": "global"
       },
       {
-        "title": "Lead, Innovation Adoption",
-        "url": "https://reliefweb.int/job/4243601/lead-innovation-adoption",
-        "summary": "Country: United States of America Organization: Habitat for Humanity Closing date: 8 Jan 2027 Opportunity Type: Regular Summary: JOB SUMMARY Serves as a subject matter expert in innovation adoption and systems change programming, leading complex cross-functional initiatives that strengthen Habitat's ability to move promising ideas from experimentation to scale. Provides strategic input on critical initiatives through facilitation, coaching, analysis, and the application of implementation insights, helping teams make informed decisions about what innovations to adopt, adapt, scale, or discontin",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T17:19:03+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
         "title": "Reimagining high school through real-world learning",
         "url": "https://hewlett.org/reimagining-high-school-through-real-world-learning/",
         "summary": "As a high school student at North Kansas City Schools in Missouri, Verity Cloughly interned with a team of paramedics. She practiced sophisticated procedures using simulations, like putting in a bone IV, and flew in a helicopteralongside other first responders, an experience she described as “the coolest thing I’ve ever done.” A few years ago, ... The post Reimagining high school through real-world learning appeared first on Hewlett Foundation .",
@@ -6429,18 +6343,6 @@
         "stream": "school",
         "streams": [
           "school"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "COLOMBIA - CONVOCATORIA PARA EL APOYO FINANCIERO A DOS PROYECTOS DE INVESTIGACIÓN EN ASUNTOS AMBIENTALES CON ENFOQUE DE GÉNERO EN LA AMAZONÍA",
-        "url": "https://reliefweb.int/job/4243593/colombia-convocatoria-para-el-apoyo-financiero-dos-proyectos-de-investigacion-en-asuntos-ambientales-con-enfoque-de-genero-en-la-amazonia",
-        "summary": "Country: Colombia Organization: COOPI - Cooperazione Internazionale Closing date: 24 Jan 2027 Comunicación oficial Desde el Programa Amazonia+, financiado por la Unión Europea e implementado por la Agencia Italiana de Cooperación para el Desarrollo AICS, FIAP Cooperación Española, y Expertise France EF, se ha seleccionado un consorcio de socios implementadores de apoyo para AICS, liderado por COOPI – Cooperazione Internazionale, junto a la Universidad Nacional Abierta y a distancia -UNAD - (Colombia) y la Universidad San Francisco de Quito - USFQ - (Ecuador). En este contexto se lanza la prese",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T16:25:58+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
         ],
         "region": "global"
       },
@@ -6465,102 +6367,6 @@
         "stream": "policy",
         "streams": [
           "policy"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Chargé.e des Partenariats Entreprises F/H",
-        "url": "https://reliefweb.int/job/4243567/chargee-des-partenariats-entreprises-fh",
-        "summary": "Country: France Organization: Médecins Sans Frontières Closing date: 9 Jan 2027 Contexte MSF déploie un plan ambitieux de développement de ses ressources financières privées. Dans ce contexte, vous jouez un rôle stratégique au sein du pôle Partenariats Entreprises. Vous gérez et développez en autonomie un portefeuille d’entreprises et de fondations d’entreprises. Vous négociez et déployez des collaborations pluriannuelles d’envergure, pour maximiser la contribution des partenariats au financement de la mission sociale de MSF. Activités principales Aux côtés des 2 autres chargé.es de Partenaria",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T15:10:49+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Protection from Violence (Community self protection) Adviser Sudan",
-        "url": "https://reliefweb.int/job/4243558/protection-violence-community-self-protection-adviser-sudan",
-        "summary": "Country: Sudan Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 All NRC employees are expected to work in accordance with the organization’s core values: dedication, innovation, inclusivity, and accountability. These attitudes and beliefs shall guide our actions and relationships. What we are looking for The Norwegian Refugee Council (NRC) is seeking a highly qualified, resilient, and dynamic professional to take up the role of Protection from Violence (Community Self-Protection) Adviser for Sudan. The CSP Advisor carries the following roles and responsibilities: 1**. Provide o",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T15:03:25+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Director of Training - HQ",
-        "url": "https://reliefweb.int/job/4243551/director-training-hq",
-        "summary": "Country: Netherlands Organization: International NGO Safety Organisation Closing date: 17 Jan 2027 About INSO Founded in 2011, the International NGO Safety Organisation (INSO) is an international non-governmental organisation that supports humanitarian aid workers by establishing safety coordination platforms in insecure contexts. INSO provides registered NGOs with a range of free services , including real-time incident tracking, analytical reports, safety-related data and mapping, crisis management support, staff orientations and training. INSO works in 26 of the world’s most insecure countri",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:58:15+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Shelter & Settlements and Infrastructure Advisor",
-        "url": "https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor",
-        "summary": "Organization: Danish Refugee Council Closing date: 1 Jan 2027 Are you looking for an exciting professional opportunity with one of the world’s largest NGOs? Do you have extensive experience in Shelter and Settlements programming, particularly in emergencies and fragile settings and contexts of displacement? Are you skilled at integrating Shelter and Settlements interventions with other sectors and implementing large scale Infrastructure programs, and ensuring holistic solutions for affected populations? Who are we? DRC has recently established a new Core Sector Unit globally, combining Shelter",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:23:45+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Janitor",
-        "url": "https://reliefweb.int/job/4243541/janitor",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 Job Grade: SH1A Department: Operations and Resources Location / Work station: Kawangware Working Hours: Monday – Friday | 7.00 AM – 4.00PM Reporting Relationships Reports to: Janitor Supervisor Direct reports: N/A About SHOFCO SHOFCO is a leading community-based organization mobilizing the largest network of social groups in Kenya to provide holistic, needs-driven services and redefine the potential of citizen-led change. We partner across a range of sectors to provide programs ranging from health and education ",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:17:24+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Consultancy Services to Raise Company Staff Awareness on the Inclusion of Persons with Disabilities in the Workplace",
-        "url": "https://reliefweb.int/job/4243331/consultancy-services-raise-company-staff-awareness-inclusion-persons-disabilities-workplace",
-        "summary": "Country: Kenya Organization: European Committee for Agricultural Training Closing date: 18 Jan 2027 The full Request for Proposals (RFP) document is available at the following link: https://bit.ly/4lT76qy About the Organisation CEFA (The European Committee for Training and Agriculture) is an Italian Non-Governmental Organization established in 1972 and active in 10 countries in Africa, Latin America and Eastern Europe. CEFA’s medium- and long-term interventions in the agricultural, environmental and human rights sectors are focused on the sustainable development of communities, achieved by inv",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:15:31+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Site Supervisor",
-        "url": "https://reliefweb.int/job/4243539/site-supervisor",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 About Sankoré International School Sankoré is building a new model of international education, one grounded in excellence, rooted in context, and designed to develop the next generation of African leaders. We are a startup institution that opened in September 2026, and moving to main campus in January 2027. Our ambition is to build not just a strong school, but a high-functioning institution from day one where systems, culture, and operations match the quality of teaching and learning. Sankoré was founded by SHO",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:08:15+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Senior Communications Manager",
-        "url": "https://reliefweb.int/job/4243537/senior-communications-manager",
-        "summary": "Country: Kenya Organization: Shining Hope For Communities Closing date: 1 Jan 2027 Job Rank: Senior Manager Job Grade: SH8 Location: Nairobi, Kenya, working in person, with regular travel to SHOFCO sites and counties Work Hours: Monday - Friday, 8am - 5pm Reporting Relationships Reports to: Director of Communications Direct reports: Program and Media Liaison Officer, Programs Communications Officer, and Photographer Department: Communications Purpose of the role SHOFCO reaches four million people a year across 36 counties, and its communications team turns that work into stories, coverage, and",
-        "source": "ReliefWeb — Education Jobs",
-        "published": "2026-12-18T14:03:33+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding"
         ],
         "region": "global"
       },
@@ -6659,6 +6465,126 @@
           "research"
         ],
         "region": "global"
+      },
+      {
+        "title": "Genetic diagnosis of non-syndromic hearing loss: Development of a targeted panel",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364717",
+        "summary": "by Abigail Gabrielli Dantas Albuquerque Chou, Beatriz Helena Dantas Rodrigues de Albuquerque, Daniel Carlos Ferreira Lanza, Eliene Silva Araújo Genetic testing for non-syndromic hearing loss has improved diagnostic accuracy and enhanced support for genetic counseling, although the condition’s high genetic heterogeneity still makes it difficult to identify priority genes for molecular investigation. The aim of this study was to identify genes supported by convergent evidence for the genetic investigation of non-syndromic hearing loss and to propose a targeted genetic panel. This is a descriptiv",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Synergistic potential of bis-benzidinedioxime palladium(II) and benzidinedioxime as enhancers of gentamicin efficacy against resistant bacteria: Insights from molecular docking and antimicrobial studies",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364696",
+        "summary": "by Reem M. A. Ebrahim, Nooh Mohamed Hajhamed, Abdallah Elssir Ahmed, Ayman Azhary, Yousif Sulfab, Elmugdad A. Ali The rising threat of antibiotic resistance necessitates innovative strategies to enhance the effectiveness of traditional antibiotics, such as aminoglycosides. This research investigates the potential of bis-benzidinedioxime palladium(II) (Pd) and benzidinedioxime (L) as adjuncts to gentamicin (G), based on their structural and physicochemical properties. These include oxime functional groups that can form hydrogen bonds and coordinate metals, as well as the square-planar geometry ",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Human-centered design and stakeholder participation in the design and development of digital health interventions in maternity care: A systematic review",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364694",
+        "summary": "by Sana Behnam-Asl, Carolina Gill, Kelly Umstead, Raunak Mahtani, Kristin P. Tully Engaging stakeholders throughout the design process is central to human-centered design (HCD). This active participation spans problem identification through prototyping, evaluation, and implementation. While HCD is increasingly applied in healthcare, there is limited clarity on how it has been used in maternity care, how diverse stakeholders were involved, and the effectiveness of related methods and strategies in designing digital health interventions. This study aimed to synthesize and analyze the use of HCD ",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Negotiating relational autonomy through peer interaction among breast cancer survivors: A qualitative study within a breast cancer rehabilitation association in China",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364683",
+        "summary": "by Shan Huang Background Peer support can offer experiential knowledge and emotional understanding during breast cancer survivorship, but how everyday peer interactions contribute to the negotiation of relational autonomy remains insufficiently understood. Methods This study used a qualitative descriptive design. Between September 2024 and March 2025, 26 breast cancer survivors were purposively recruited from a breast cancer rehabilitation association affiliated with a hospital in Jiangsu Province, China. Semi-structured interviews were audio-recorded, transcribed verbatim, and analyzed in Chi",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Indole derivatives from Glycosmis cyanocarpa in Alzheimer’s, Parkinson’s and Huntington’s diseases: A network pharmacology-based in silico analysis",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364669",
+        "summary": "by Sania Ashrafi, Ajmain Ishaat Khan, Zubaer Ahmed, Md. Asir Hamim, M. A. K. S. Rafsan, Muhareb Golam Hossain This study investigated the neuroprotective potential of indole derivatives derived from Glycosmis cyanocarpa , specifically 2-hydroxy-3-methyl-6-methoxy-1H-indole and its structural analogs, against Alzheimer's (AD), Parkinson's (PD), and Huntington's diseases (HD). Given the multifactorial nature of these disorders, an integrated in silico approach combining network pharmacology, molecular docking, and molecular dynamics was employed to explore the multi-target therapeutic mechanisms",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Correction: Correction: The effect of mindfulness on the inflammatory, psychological and biomechanical domains of adult patients with low back pain: A randomized controlled clinical trial",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364662",
+        "summary": "by The PLOS One Staff",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364643",
+        "summary": "by Liz Carold Vidal-Valverde, Daniel Pecos-Martín, Jaime Almazán-Polo, Ángel González-de-la-Flor, Lorena Canosa-Carro, Vanesa Abuín-Porras, Alberto Muñoz-Fernández, Sara Mogedano-Cruz, Carlos Romero Morales Background Plantar fasciitis (PF) represents a prevalent pathology, resulting in intense pain and significant disability, with 15% of the population undergoing prolonged treatment and surgical interventions. This research aims to evaluate the efficacy of ultrasound-guided percutaneous electrolysis (PE) versus percutaneous electrical nerve stimulation (PENS), both combined with[an eccentric ",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Psychological defeat and its association with self-efficacy among family caregivers of patients with cancer: A cross-sectional study from Saudi Arabia",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364625",
+        "summary": "by Taqiah Hamoud Khaloufi, Mazen Omar Almulla Family caregivers of patients with cancer are exposed to prolonged, largely uncontrollable stress, yet psychological defeat, a transdiagnostic construct central to social-rank and evolutionary models of depression, has not previously been examined in this population. This study examined the association between psychological defeat and caregiving self-efficacy among family caregivers of patients with cancer in Saudi Arabia and tested demographic differences in both constructs. In a cross-sectional correlational design, 225 family caregivers (75.1% w",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Women’s empowerment and other maternal, child, and household determinants of Vitamin A supplementation coverage among children in 28 sub-Saharan African countries",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364619",
+        "summary": "by Kaung Suu Lwin, Lauren Galvin, Lauren Pandolfelli, Satvika Chalasani, Lauren Rumble, Andreas Hasman Background Vitamin A deficiency remains a major public health problem in high‑mortality settings, yet vitamin A supplementation (VAS) coverage in many countries remains below global targets. Although women’s empowerment is increasingly recognised as an important determinant of child health behaviours, its association with VAS uptake has not been well characterised. We assessed the association between multiple dimensions of women’s empowerment and VAS coverage among children aged 6–59 months i",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Correction: Carotid intima-media thickness in polycystic ovary syndrome and its association with hormone and lipid profiles",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364610",
+        "summary": "by Rhea Jabbour, Johannes Ott, Wolfgang Eppel, Peter Frigo",
+        "source": "PLOS ONE — Education Research",
+        "published": "2026-12-18T14:00:00+00:00",
+        "stream": "research",
+        "streams": [
+          "research"
+        ],
+        "region": "global"
       }
     ],
     "south_asia": [
@@ -6667,7 +6593,7 @@
         "url": "https://kathmandupost.com/national/2026/12/20/under-new-rule-teachers-can-seek-transfer-after-serving-at-one-school-for-a-year",
         "summary": "Eleventh amendment to Education Regulations, 2002 allows permanent community school teachers to transfer after one year, removes consent requirement for school management committees and local governments, and extends maternity leave to 98 days.",
         "source": "The Kathmandu Post — Nepal",
-        "published": "2026-12-20T11:26:27.973009+00:00",
+        "published": "2026-12-20T16:35:33.049586+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -7207,6 +7133,19 @@
         "region": "east_africa"
       },
       {
+        "title": "ESSA Newsletter: November–December 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
+        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-12-17T16:53:09+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational",
+          "school"
+        ],
+        "region": "east_africa"
+      },
+      {
         "title": "Thinking of Studying in 2027? Seven questions to Ask Yourself Before Enrolling",
         "url": "https://www.ednews.africa/p/thinking-of-studying-in-2027-seven",
         "summary": "Brandon Govender, Enrolment Manager at Regent Business School shares seven questions worth considering before committing to your studies in 2027.",
@@ -7399,6 +7338,57 @@
         "region": "east_africa"
       },
       {
+        "title": "ESSA Newsletter: October 2026",
+        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
+        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-30T10:12:16+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational",
+          "edtech",
+          "school"
+        ],
+        "region": "east_africa"
+      },
+      {
+        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
+        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
+        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:16:53+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational",
+          "school"
+        ],
+        "region": "east_africa"
+      },
+      {
+        "title": "Beyond Counting: What Does It Take to Strengthen Foundational Numeracy in Africa?",
+        "url": "https://www.essa-africa.org/beyond-counting-what-does-it-take-to-strengthen-foundational-numeracy-in-africa/",
+        "summary": "Literacy often takes centre stage in discussions about Africa’s learning crisis. However, numeracy is equally critical to children’s educational success and their ability to navigate everyday life. Across Africa, many children progress through school without acquiring the basic mathematical skills needed to understand numbers, solve problems and apply mathematics to real-life situations (UNICEF, 2022). Foundational […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:11:10+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational"
+        ],
+        "region": "east_africa"
+      },
+      {
+        "title": "Language of Instruction and Foundational Learning in Africa: Reflections from the ESSA and REAL Centre Webinar",
+        "url": "https://www.essa-africa.org/language-of-instruction-and-foundational-learning-in-africa-reflections-from-the-essa-and-real-centre-webinar/",
+        "summary": "Across Africa, improving foundational literacy and numeracy remains one of the most urgent education priorities. While access to education has increased significantly over the years, millions of children still struggle to read and understand simple texts by the end of the early grades. One issue that continues to emerge in conversations around foundational learning is […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-11-20T18:02:53+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational"
+        ],
+        "region": "east_africa"
+      },
+      {
         "title": "FAWE Senegal Celebrates 30 Years of Commitment to Girls’ Education and Launches the Academic Year for Phase II of the FAWE-Mastercard Foundation Program",
         "url": "https://fawe.org/en/fawe-senegal-celebrates-30-years-of-commitment-to-girls-education-and-launches-the-academic-year-for-phase-ii-of-the-fawe-mastercard-foundation-program/",
         "summary": "From October 24 to 27, 2026, FAWE Senegal marked a historic milestone by celebrating its 30th anniversary. Three days of activities, centered on mobilization, recognition, and the future, highlighted three decades of action in favor of girls’ and young women’s education, leadership, and empowerment. The celebrations began on Saturday, October 24, with a large citizen walk […] The post FAWE Senegal Celebrates 30 Years of Commitment to Girls’ Education and Launches the Academic Year for Phase II of the FAWE-Mastercard Foundation Program appeared first on FORUM FOR AFRICAN WOMEN EDUCATIONALISTS (",
@@ -7495,6 +7485,20 @@
         "region": "east_africa"
       },
       {
+        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
+        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
+        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-10-15T14:37:09+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding",
+          "foundational",
+          "higher"
+        ],
+        "region": "east_africa"
+      },
+      {
         "title": "FAWE Regional Secretariat Strengthens FAWE Zanzibar’s Capacity Under the Echidna IV Project",
         "url": "https://fawe.org/en/fawe-regional-secretariat-strengthens-fawe-zanzibars-capacity-under-the-echidna-iv-project/",
         "summary": "The FAWE Regional Secretariat has reaffirmed its commitment to supporting national chapters through a dedicated capacity-strengthening mission to FAWE Zanzibar, aimed at enhancing the effective implementation, monitoring, and accountability of the Echidna IV Project. The engagement focused on reviewing programme and monitoring checklists, with the Regional Secretariat team conducting a detailed assessment of the chapter’s […] The post FAWE Regional Secretariat Strengthens FAWE Zanzibar’s Capacity Under the Echidna IV Project appeared first on FORUM FOR AFRICAN WOMEN EDUCATIONALISTS (FAWE) .",
@@ -7515,6 +7519,18 @@
         "stream": "policy",
         "streams": [
           "policy"
+        ],
+        "region": "east_africa"
+      },
+      {
+        "title": "Appel à candidatures : subventions de recherche-action de l’ACSL (2e promotion)",
+        "url": "https://www.essa-africa.org/appel-a-candidatures-subventions-de-recherche-action-de-lacsl-2e-promotion/",
+        "summary": "Financement pouvant aller jusqu’à 15 000 USD pour des projets de recherche-action descriptive et jusqu’à 35 000 USD pour des projets de recherche-action comparative sur le leadership scolaire en Afrique. Comment la recherche peut-elle contribuer à renforcer le leadership scolaire et à améliorer les résultats scolaires à travers l’Afrique ? L’African Centre for School Leadership (ACSL), […]",
+        "source": "ESSA — Education Sub-Saharan Africa",
+        "published": "2026-09-25T09:36:15+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
         ],
         "region": "east_africa"
       }
@@ -7840,6 +7856,78 @@
     ],
     "east_asia": [
       {
+        "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+        "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being sentenced to death in absentia for crimes against humanity over a deadly crackdown during the 2024 uprising that ousted her. More than 50 people were also injured in the clashes that broke out on...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T15:07:48+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hot brake grounds Cathay Pacific flight to New Delhi at Hong Kong airport",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3378773/hot-brake-grounds-cathay-pacific-flight-new-delhi-hong-kong-airport",
+        "summary": "A Cathay Pacific flight bound for New Delhi was unable to take off from Hong Kong airport on Sunday evening because of a brake problem, with firefighters dispatched to the scene. Police said they received a report at 6.29pm that flight CX695 – operated by a Boeing 777-300ER – could not take off because of a hot brake. A hot brake occurs when a wheel brake has absorbed too much friction heat, triggering warnings in the aircraft’s monitoring system. The Fire Services Department said it received a...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T14:55:38+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+        "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+        "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin. The exact date of the collision is not known, but it was first revealed by the US Space Force in September. The new study estimated that the collision had happened some time in August, around five months after the satellite...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T14:00:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+        "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previously been in good health, developed a fever and cough last Thursday. A day later, she was taken to Princess Margaret Hospital with vomiting and fatigue. Her condition deteriorated in the hospital, and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T13:23:52+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hezbollah rallies in opposition to Lebanese disarmament plans",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+        "summary": "Hezbollah supporters began gathering in central Beirut on Sunday morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group. The Iran-backed movement’s chief Naim Qassem plans to make a televised address to supporters gathered near the prime minister’s headquarters – a provocative move, since his speeches are usually broadcast during events held in the group’s stronghold in Beirut’s southern...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T12:44:28+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "America should first answer for its own human rights abuses",
+        "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses",
+        "summary": "The US Congressional-Executive Commission on China has published a report on “The Human Cost of China’s Repression”, and one wonders if the commissioners have stopped to consider what their own government’s conduct has cost people, at home and abroad. China’s hands are not clean. But a body that judges other countries’ records invites scrutiny of its own. Washington’s record, measured largely by its own figures, is grim. Start with the claim that immigration enforcement targets the “worst of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-20T12:30:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "Migrants found on remote Thai island prompt human trafficking probe",
         "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
         "summary": "Thai authorities have found more than 120 migrants from Bangladesh and Myanmar, including ethnic Rohingya, on an uninhabited island off Thailand’s coast, police said on Sunday, prompting a human trafficking probe. Forty-two migrants, comprising 18 members of the persecuted Rohingya minority group and 24 Bangladeshis, were found on Saturday, said Narong Onthong, commander of the local border police unit. Eighty others – 57 from Bangladesh and 23 Myanmar nationals – were found on the same small...",
@@ -7878,7 +7966,7 @@
       {
         "title": "Hong Kong plans stricter safety rules for workers after 24 industrial deaths",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378756/hong-kong-plans-stricter-safety-rules-workers-after-24-industrial-deaths",
-        "summary": "Hong Kong will tighten licence renewal rules for workers in high-risk roles, after recording 24 fatal industrial incidents so far this year, the labour commissioner has said. Commissioner for Labour Sam Hui Chark-shum said on Sunday that overall occupational safety had improved compared with last year, though he did not disclose the total number of industrial accidents this year. He conceded, however, that the 24 fatalities sat at the upper end of the 2021-2025 annual range of 22 to 25. “There...",
+        "summary": "Hong Kong will tighten licence renewal rules for workers in high-risk roles, after recording 24 fatal industrial incidents so far this year, the labour commissioner has said. Commissioner for Labour Sam Hui Chark-shum said on Sunday that overall occupational safety had improved compared with 2025, although he did not disclose the total number of industrial accidents this year. He conceded, however, that the 24 fatalities sat at the upper end of the 2021-25 annual range of 22 to 25. “There are a...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T10:18:54+00:00",
         "stream": "higher",
@@ -7984,9 +8072,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million",
+        "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-        "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, as the number of people affected by data leaks has reached 7.5 million over the past two months. The Hong Kong Productivity Council, which supports small and medium-sized enterprises (SMEs) with digital transformation, also urged companies on Sunday to strengthen their cybersecurity, arguing that compliance would be a key competitive advantage in...",
+        "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, with 7.5 million personal data records affected by leaks over the past two months. The Hong Kong Productivity Council, which supports small and medium-sized enterprises (SMEs) with digital transformation, also urged companies on Sunday to strengthen their cybersecurity, arguing that compliance would be a key competitive advantage in the future. “If...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T06:00:39+00:00",
         "stream": "higher",
@@ -8104,9 +8192,9 @@
         "region": "east_asia"
       },
       {
-        "title": "‘Very cold’: Hong Kong issues frost warning as temperatures drop",
+        "title": "Hong Kong feels chill as temperature drops below 0 degrees on Tai Mo Shan",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3378737/hong-kong-records-103-degrees-winter-low-amid-strong-monsoon-signal",
-        "summary": "Hong Kong’s weather forecaster has warned of frost in the New Territories and on high ground, as an intense winter monsoon is expected to push temperatures in urban areas down to around 9 degrees Celsius (48.2 Fahrenheit) on Sunday night and Monday morning. In a frost warning issued on Sunday, the Hong Kong Observatory told farmers and others concerned that ground frost was likely overnight over inland rural areas and on high ground. It said parts of the New Territories would be “very...",
+        "summary": "Hong Kong recorded its first sub-zero temperature in nearly three years on Sunday night, with the mercury on the city’s highest peak, Tai Mo Shan, falling to minus 0.6 degrees Celsius (30.9 Fahrenheit), as the city’s weather forecaster warned of frost in the New Territories and on high ground. The Transport Department announced on Sunday night that all lanes of Tai Mo Shan Road in both directions near Route Twisk would be closed because of the cold weather. The Hong Kong Observatory said...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-20T02:31:26+00:00",
         "stream": "higher",
@@ -8241,78 +8329,6 @@
         "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire ‌on the road, injuring 29 police officers. Video footage showed protesters lighting a fire on Tel Aviv’s main highway, and police using water cannons to attempt to disperse the crowd. Speaking via video to the crowd, Netanyahu urged his...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-19T22:07:15+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
-        "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-        "summary": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel sounded its horn and sailed out into the Pacific Ocean. As the world’s second-largest producer of silver and zinc, Peru has the resource base to partially finance China’s US$1.3 billion Chancay port under Beijing’s Belt and Road Initiative, with the Latin American country accounting...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T22:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hong Kong is back. But it’s a reinvention, not a return",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
-        "summary": "Returning to Hong Kong after more than a year away feels like walking into a city in mid-rehearsal for a different show. Leading a group of classmates from Oxford here not long ago, I found the city humming with a familiar kinetic energy, but to a new rhythm. The debate over whether Hong Kong is “back” has become a parlour game among observers. Just recently, The Straits Times dissected what the new iteration of the city looks like and whether it can hold its relevance. The answer depends on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T21:30:05+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-        "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-        "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T20:19:05+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-        "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-        "summary": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Russian aggression against commercial vessels,” Nicusor Dan told a press conference, adding that Romania had “scientific evidence from the examination of drone debris”. The European Union and France condemned the attacks. European Council President António Costa said on X that these “Russian drone...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T15:39:29+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
-        "summary": "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured, many reportedly with gunshot wounds, as tensions ran high ahead of Hasina’s possible return from exile. The clashes broke out in the central Bangladeshi districts of Gopalganj, Hasina’s ancestral home, and nearby Madaripur, where protesters blocked highways while expressing support for Hasina’s plan to return from India. The country’s leading...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T15:06:01+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-        "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-        "summary": "The head of the World Health Organization arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity hampers efforts to contain the country’s Ebola outbreak. Tedros Adhanom Ghebreyesus had urged the UN Security Council last week to secure truces lasting at least six months so health workers in the Democratic Republic of Congo (DRC) can safely reach affected communities. He called insecurity the biggest obstacle to containing the fastest-growing Ebola...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-19T14:28:39+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -8778,10 +8794,22 @@
         "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
         "summary": "President Trump has shaken the American research engine to its core.",
         "source": "New York Times — Education",
-        "published": "2026-12-20T10:38:02+00:00",
+        "published": "2026-12-20T13:41:48+00:00",
         "stream": "policy",
         "streams": [
           "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Opinion: Should New York State Schools Have Mandatory Recess? NYC Parents Weigh In",
+        "url": "https://www.the74million.org/article/should-new-york-state-schools-have-mandatory-recess-nyc-parents-weigh-in/",
+        "summary": "When the New York State Senate and Assembly reconvene Jan. 6, they’ll have the option of reintroducing a pair of bills that would mandate a minimum 30 minutes of daily elementary school recess. New York does not currently have any law requiring recess of any duration. New York City only has Department of Education guidance […]",
+        "source": "The 74 Million",
+        "published": "2026-12-20T11:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
         ],
         "region": "north_america"
       },
@@ -8791,18 +8819,6 @@
         "summary": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
         "source": "New York Times — Education",
         "published": "2026-12-20T10:01:54+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-        "summary": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-        "source": "New York Times — Education",
-        "published": "2026-12-20T06:51:42+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -8878,6 +8894,18 @@
         "stream": "school",
         "streams": [
           "school"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
+        "url": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html",
+        "summary": "It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.",
+        "source": "New York Times — Education",
+        "published": "2026-12-18T20:37:27+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
         ],
         "region": "north_america"
       },
@@ -9149,11 +9177,11 @@
         "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
         "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
         "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-        "source": "New York Times — Technology",
+        "source": "New York Times — Education",
         "published": "2026-12-17T16:08:49+00:00",
-        "stream": "edtech",
+        "stream": "policy",
         "streams": [
-          "edtech"
+          "policy"
         ],
         "region": "north_america"
       },
@@ -9238,18 +9266,6 @@
         "stream": "research",
         "streams": [
           "research"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
-        "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
-        "summary": "Assignments that stretch student thinking must change at the pace of technology.",
-        "source": "EdSurge",
-        "published": "2026-12-17T00:00:00+00:00",
-        "stream": "edtech",
-        "streams": [
-          "edtech"
         ],
         "region": "north_america"
       }
