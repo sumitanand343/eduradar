@@ -290,6 +290,18 @@
     ],
     "school": [
       {
+        "title": "Screen Time, Phone Bans & Mental Health: Students Take On ‘The Anxious Generation’",
+        "url": "https://www.the74million.org/article/screen-time-phone-bans-mental-health-students-take-on-the-anxious-generation/",
+        "summary": "The pages are highlighted and flagged with sticky notes, the desks arranged in a circle. And the students get right into it. The students at Denver’s East High School are discussing Jonathan Haidt’s influential book “The Anxious Generation,” which they’ve just finished reading for AP English Language and Composition. Haidt’s 2024 polemic against the harms […]",
+        "source": "The 74 Million",
+        "published": "2026-12-24T17:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "The trends shaping K-12 education this year",
         "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
         "summary": "As students and educators settle into the 2026-27 school year, K-12 leaders are navigating a landscape shaped by rapid technological change, persistent academic challenges, and growing pressure to demonstrate that new tools and strategies actually improve teaching and learning.",
@@ -680,18 +692,6 @@
         "summary": "Teddy bears, markers and squishy toys — specifically the dumpling or butter versions — are common Christmas wish list requests among the 51 students at Rock Creek Grant School in Bullhead, South Dakota. But for a number of children attending the K-8 school on the Standing Rock Indian Reservation, big-ticket items include necessities like warm […]",
         "source": "The 74 Million",
         "published": "2026-12-18T14:09:28+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit",
-        "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
-        "summary": "Nothing gets students to start thinking differently about the importance of regular attendance quite like $100, apparently. That’s the amount Detroit Public Schools Community District awarded to high school students for each week of perfect attendance during a 10-week stretch between the months of January and March. The incentive, delivered in VISA gift cards since […]",
-        "source": "The 74 Million",
-        "published": "2026-12-18T11:30:00+00:00",
         "region": "north_america",
         "streams": [
           "school"
@@ -1098,6 +1098,126 @@
     ],
     "higher": [
       {
+        "title": "China must build up home-grown AI for ethnic minority languages: expert",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+        "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsha, comes as generative AI reshapes information security in China and the rest of the world. Writing in the latest issue of the journal Applied Linguistics, Liang said low-resource languages, such as those spoken by small...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T22:00:11+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+        "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T21:52:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+        "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.” The US and China agreed on Wednesday to...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T21:07:24+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "A Beloved College Is Closing. It Won’t Be the Last.",
+        "url": "https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html",
+        "summary": "Higher education is undergoing profound reorganization. Dozens of colleges have closed in the past several years, and dozens more could follow.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T21:00:06+00:00",
+        "region": "north_america",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Wretched weather in US prompts holiday travel chaos",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+        "summary": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T19:33:27+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+        "summary": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video of the spacewalk is being streamed live at Nasa.gov. Nasa has stressed that the seven-person crew...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T16:40:33+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "PLA garrison in Hong Kong to welcome 4,000 visitors a day for handover anniversary",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary",
+        "summary": "The People’s Liberation Army (PLA) garrison in Hong Kong will open its Ngong Shuen Chau centre to the public free of charge from January 1 as part of celebrations marking the 30th anniversary of the city’s handover. The PLA announced on Thursday that the Hong Kong Garrison Exhibition Centre would admit up to 4,000 visitors a day. Its thematic exhibitions will run as scheduled from 9am to 5pm on weekends and public holidays. Visitors may choose from four daily time slots, with bookings open one...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T16:07:06+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+        "summary": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among leading negotiators, multiple sources said. During the discussions, China expressed little interest...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:59:06+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
+        "summary": "A Hong Kong Airlines flight bound for Sapporo has been forced to turn back after the crew received a hydraulic system warning. Flight HX691 took off at around 9am on Thursday and returned safely at around 10:20am. The airline said passengers would resume their journey on Friday morning because of the evening curfew at Sapporo Airport. It apologised for the inconvenience, adding that no one was injured and the crew had returned to Hong Kong International Airport for inspection. “The airline will...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:54:31+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China unveils plans for key moon missions in 2027, including lander’s first flight",
+        "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
+        "summary": "China plans to carry out two moon missions next year – a survey of the south pole and a test flight to put its key lander on the lunar surface for the first time – as it steps up preparations for a crewed moon landing by 2030. The Chang’e-7 and Lanyue-1 missions were among eight space flights planned for 2027, the China Manned Space Agency said on Thursday. It also invited members of the public to submit possible designs for the missions’ logos. Chang’e-7, which will survey the south pole and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:09:16+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
         "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
         "summary": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for different tasks on a production line of an unnamed domestic supplier of interior car components such as seats, headrests and armrests. Unitree’s Shanghai-listed shares have risen around 80 per cent since October - closing...",
@@ -1398,9 +1518,9 @@
         "stream": "higher"
       },
       {
-        "title": "Hongkongers make 338,900 outbound trips as visitors enjoy city’s Christmas vibe",
+        "title": "Hongkongers make 562,800 outbound trips as visitors enjoy city’s Christmas vibe",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes",
-        "summary": "Hong Kong residents have made more than 338,900 outbound trips on Christmas Eve so far, while visitors have been flocking to the city to soak up the festive atmosphere. The Immigration Department said it had recorded 121,700 inbound trips as of 4pm on Thursday, with around 89,800 mainland Chinese visitors arriving in Hong Kong. Other arrivals made about 31,800 inbound trips. Residents and tourists flocked to popular locations including the West Kowloon Cultural District, Harbour City shopping...",
+        "summary": "Hong Kong residents have made more than 562,800 outbound trips on Christmas Eve so far, while visitors have been flocking to the city to soak up the festive atmosphere. The Immigration Department said it had recorded 169,986 inbound journeys as of 9pm on Thursday, with 124,200 mainland Chinese visitors entering Hong Kong. Arrivals from elsewhere made 45,786 inbound trips. Hongkongers made 562,892 outbound trips, the department said. Residents and tourists flocked to popular locations including...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-24T06:34:01+00:00",
         "region": "east_asia",
@@ -1626,114 +1746,6 @@
         "stream": "higher"
       },
       {
-        "title": "Malaysia’s economy grew 5.5 per cent – why are families budgeting week by week?",
-        "url": "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week",
-        "summary": "A trip to the supermarket is no longer enough for Malaysian shopper Pheonne Banoon Sudin, 32, who now spreads her grocery purchases across several retailers to find the lowest prices. She buys fresh produce from larger chains, pantry staples from neighbourhood mini-markets and discount retailers, and eggs during Friday promotions. To stretch her ringgit further, she has even taken to making her own soy and oat milk and replacing imported ingredients with cheaper alternatives. “It’s definitely so...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:00:13+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Airport Authority sacks contractor who used travellers’ email addresses to rig survey",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379188/airport-authority-sacks-contractor-who-used-travellers-email-addresses-rig-survey",
-        "summary": "The Airport Authority has sacked a contractor whose promoters allegedly harvested travellers’ email addresses to rig a global airport survey in favour of Hong Kong. The authority said in a reply to South China Morning Post on Thursday that it had found breaches of its requirements and suspended related activities at the airport. “The Airport Authority has reviewed the incident, including requirements for the contractor, as well as the training and monitoring mechanisms,” it said. “The authority...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T02:15:51+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-        "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-        "summary": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations’ interim leader Wednesday after the Security Council was unable to select a new secretary general for the regular five-year term. The world body’s General Assembly ratified Pollard, a senior UN insider, to fill in as secretary general from January 1 to February 28. “I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T02:14:36+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Christmas spirit endures as historic Hong Kong hillside chapel enters new chapter",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379166/christmas-spirit-endures-historic-hong-kong-hillside-chapel-enters-new-chapter",
-        "summary": "A modest hillside chapel that has stood as a beacon of comfort at Haven of Hope Hospital in Hong Kong’s Tseung Kwan O for more than six decades is preparing to open for public guided tours, months after earning historic status. The Haven of Hope Chapel had humble beginnings, born out of a vision of the late Norwegian missionary nurse Annie Skau Berntsen, who climbed a hillock on Haven of Hope Road in 1955 to pray with fellow believers. In those early years, Tseung Kwan O was still largely...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T02:00:12+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Man in France allegedly throws twin babies from third-floor window",
-        "url": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
-        "summary": "A man allegedly threw his former partner’s three-month-old twin girls out of the third-floor window of a flat in a Paris suburb on Wednesday, prosecutors and sources said, leaving the infants fighting for their lives. The incident took place in midafternoon in Pantin, northeast of central Paris, when the 48-year-old man arrived at his former partner’s home after many months away, according to a police source. On finding the twins, who were not his children, he threw them out of the window,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T01:54:31+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Singapore store lowers shutters for Jungkook’s shopping spree as fans jostle",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379182/singapore-store-lowers-shutters-jungkooks-shopping-spree-fans-jostle",
-        "summary": "BTS member Jungkook has sent social media buzzing with his luxury shopping spree in Singapore, where a store even lowered its shutters as crowds of fans gathered outside. Videos of the K-pop superstar shopping in Singapore began circulating across social media platforms on Monday, drawing attention to both his purchasing power and immense global popularity. Dressed casually in a charcoal-coloured top, Bermuda shorts and a black face mask, Jungkook caught fans’ attention with his striking...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T01:39:42+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Has Hong Kong forgotten how to enjoy its prosperity?",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378833/has-hong-kong-forgotten-how-enjoy-its-prosperity",
-        "summary": "For many Hong Kong schoolchildren, the Christmas holiday will come with a familiar companion – a stack of revision notes for the examinations awaiting them in January. Their parents may well find themselves in a similar predicament, keeping an eye on work emails between family gatherings and festive celebrations. It is curious that, from childhood to adulthood, so many of us have become accustomed to spending our time off preparing for what comes next. As another year draws to a close, perhaps...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T01:30:05+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-        "summary": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks, Octopus and the Faster Payment System, the bank’s online shutdown for cybersecurity improvements fuelled widespread fears about the safety of the city’s digital financial architecture. “With Octopus and...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T00:30:06+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Pakistani astronaut reveals how much Chinese he needed to go into space",
-        "url": "https://www.scmp.com/news/china/science/article/3379164/pakistani-astronaut-reveals-how-much-chinese-he-needed-go-space",
-        "summary": "Pakistani astronaut Muhammad Zeeshan Ali has told how he needed to master at least 1,000 Chinese words before his stint on the Tiangong space station. On Wednesday, he reflected on his five-day stay on the space station alongside four astronauts from mainland China and Lai Ka-ying, Hong Kong’s first astronaut. Travelling aboard Shenzhou-24 with two other astronauts, Ali became both the first foreign national to travel to China’s space station and Pakistan’s first astronaut to go into orbit,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T00:00:15+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
         "title": "ED Restricts APA Accreditation Arm",
         "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
         "summary": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
@@ -1873,18 +1885,6 @@
         "source": "The PIE News",
         "published": "2026-12-22T17:56:57+00:00",
         "region": "global",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "A Beloved College Is Closing. It Won’t Be the Last.",
-        "url": "https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html",
-        "summary": "Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.",
-        "source": "New York Times — Education",
-        "published": "2026-12-22T15:04:16+00:00",
-        "region": "north_america",
         "streams": [
           "higher"
         ],
@@ -2518,18 +2518,6 @@
         "stream": "labor"
       },
       {
-        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-        "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-        "source": "BBC — Business & Work",
-        "published": "2026-12-18T12:20:42+00:00",
-        "region": "global",
-        "streams": [
-          "labor"
-        ],
-        "stream": "labor"
-      },
-      {
         "title": "Connectors, Not Specialists: What Generative AI Asks of Higher Education in the Global South",
         "url": "https://www.norrageducation.org/connectors-not-specialists-what-generative-ai-asks-of-higher-education-in-the-global-south/",
         "summary": "In this blogpost, Sadaf Taimur argues for elevating interdisciplinary study as a means of counteracting AI-induced labor market pressures on entry-level jobs. For generations, young people across the Global South have been offered a simple promise: specialize, earn the degree, and the job will follow. Generative AI is breaking it. My own educational experience spanned... Read More The post Connectors, Not Specialists: What Generative AI Asks of Higher Education in the Global South appeared first on NORRAG - .",
@@ -2650,6 +2638,30 @@
       }
     ],
     "edtech": [
+      {
+        "title": "How To Measure AI Adoption In L&D [eBook Launch]",
+        "url": "https://elearningindustry.com/how-to-measure-ai-adoption-in-ld-ebook-launch",
+        "summary": "How do you know whether AI adoption in L&D is delivering measurable value? This guide by iSpring outlines a six-step process for tracking usage, evaluating results, and understanding costs so learning teams can make more informed decisions about their AI investments. This post was first published on eLearning Industry .",
+        "source": "eLearning Industry",
+        "published": "2026-12-24T20:00:00+00:00",
+        "region": "global",
+        "streams": [
+          "edtech"
+        ],
+        "stream": "edtech"
+      },
+      {
+        "title": "LTEM Through an Actionable Data Lens: What Tiers 4 to 6 Can and Cannot Tell You",
+        "url": "https://elearningindustry.com/ltem-through-an-actionable-data-lens-what-tiers-4-to-6-can-and-cannot-tell-you",
+        "summary": "Part 2 of the LTEM data-lens series covers Tiers 4 to 6: what knowledge, decision-making, and task competence data can and cannot tell you, and why \"knowledge checks\" can be misleading. This post was first published on eLearning Industry .",
+        "source": "eLearning Industry",
+        "published": "2026-12-24T18:00:03+00:00",
+        "region": "global",
+        "streams": [
+          "edtech"
+        ],
+        "stream": "edtech"
+      },
       {
         "title": "Customer Education Best Practices: A Practical Framework",
         "url": "https://elearningindustry.com/customer-education-best-practices",
@@ -3374,30 +3386,6 @@
         "stream": "edtech"
       },
       {
-        "title": "Performance Consulting For L&D: Diagnose Problems Before Building Training",
-        "url": "https://elearningindustry.com/performance-consulting-in-learning-and-development",
-        "summary": "Learn how performance consulting in Learning and Development helps L&D diagnose performance gaps, uncover root causes, and determine when training is the right solution. This post was first published on eLearning Industry .",
-        "source": "eLearning Industry",
-        "published": "2026-12-14T20:00:17+00:00",
-        "region": "global",
-        "streams": [
-          "edtech"
-        ],
-        "stream": "edtech"
-      },
-      {
-        "title": "How ArcelorMittal's 125,000 Employees Power Performance Through Collective Intelligence",
-        "url": "https://elearningindustry.com/how-arcelormittals-employees-power-performance-through-collective-intelligence",
-        "summary": "Discover how ArcelorMittal deploys an enterprise LMS to 150,000 learners, drive collaborative learning at scale, and deliver measurable business impact. This post was first published on eLearning Industry .",
-        "source": "eLearning Industry",
-        "published": "2026-12-14T18:00:53+00:00",
-        "region": "global",
-        "streams": [
-          "edtech"
-        ],
-        "stream": "edtech"
-      },
-      {
         "title": "Are Kendriya Vidyalayas ready for the AI revolution? KVS Deputy Commissioner explains",
         "url": "https://education.economictimes.indiatimes.com/news/school-education/are-kendriya-vidyalayas-ready-for-the-ai-revolution-kvs-deputy-commissioner-explains/136705299",
         "summary": "Kendriya Vidyalaya Sangathan is strengthening school education through AI-led governance, curriculum reforms, teacher training and student well-being initiatives. Dr. Donnipad Manjunath, Deputy Commissioner, KVS Ernakulam, discusses digital transformation, AI literacy, vocational education, competency-based learning and efforts to prepare students for the changing demands of the future.",
@@ -3623,6 +3611,54 @@
     ],
     "policy": [
       {
+        "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
+        "url": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
+        "summary": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T21:13:02+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "What’s the row over the CLAT 2027? | Explained",
+        "url": "https://www.thehindu.com/news/national/clat-2027-controversy-explained-unfair-exam-faulty-answer-key-ai-doubts-court-petitions-exam-reforms/article71852227.ece",
+        "summary": "Protests against the way the exam was conducted erupted shortly after the declaration of results for CLAT 2027 on December 18, 2026",
+        "source": "The Hindu — Education",
+        "published": "2026-12-24T17:07:15+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
+        "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+        "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T16:07:20+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+        "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+        "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T13:21:31+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "Six sentenced to jail for 2024 school bus fire",
         "url": "https://www.bangkokpost.com/learning/easy/3378257/six-sentenced-to-jail-for-2024-school-bus-fire",
         "summary": "Six people have been sentenced to prison over falsified inspections of a school bus that caught fire and killed 23 passengers, mostly young children, in 2024.",
@@ -3635,72 +3671,12 @@
         "stream": "policy"
       },
       {
-        "title": "What’s the fuss about the CLAT 2027 test? | Explained",
-        "url": "https://www.thehindu.com/news/national/clat-2027-controversy-explained-unfair-exam-faulty-answer-key-ai-doubts-court-petitions-exam-reforms/article71852227.ece",
-        "summary": "Protests against the way the exam was conducted erupted shortly after the declaration of results for CLAT 2027 on December 18, 2026",
-        "source": "The Hindu — Education",
-        "published": "2026-12-24T10:22:24+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "Students fear for final grades after months of university strikes",
         "url": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
         "summary": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
         "source": "BBC — Education",
         "published": "2026-12-24T10:12:21+00:00",
         "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
-        "url": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
-        "summary": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
-        "source": "New York Times — Education",
-        "published": "2026-12-24T10:02:53+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
-        "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
-        "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
-        "source": "New York Times — Education",
-        "published": "2026-12-24T10:00:53+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "South Korean students protest against chief justice’s impeachment",
-        "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-        "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-24T08:07:24+00:00",
-        "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Police detain 2 students in Peshawar after ruckus at Islamia College event",
-        "url": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
-        "summary": "PESHAWAR: Police detained two students here on Wednesday after a rowdy crowd disrupted an event held at Islamia College Peshawar in connection with the 150th birthday of Quaid-i-Azam Mohammad Ali Jinnah. The event was arranged by the provincial tourism and culture department on the sprawling lawns of the historic Islamia College. It was attended by the Khyber Pakhtunkhwa governor and other dignitaries. Artists were invited from across the country to perform at the event. Videos of the event, circulating on social media, show a large crowd shouting slogans during the speech of Governor Faisal K",
-        "source": "Dawn — Pakistan",
-        "published": "2026-12-24T05:00:11+00:00",
-        "region": "south_asia",
         "streams": [
           "policy"
         ],
@@ -3725,18 +3701,6 @@
         "source": "Economic Times — Education (India)",
         "published": "2026-12-24T00:32:00+00:00",
         "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
-        "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
-        "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
-        "source": "New York Times — Education",
-        "published": "2026-12-23T22:22:33+00:00",
-        "region": "north_america",
         "streams": [
           "policy"
         ],
@@ -4581,6 +4545,30 @@
           "policy"
         ],
         "stream": "policy"
+      },
+      {
+        "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss",
+        "summary": "One head teachers' union says Ofsted needs to \"rebuild trust\" in its new system of inspection.",
+        "source": "BBC — Education",
+        "published": "2026-12-15T16:48:46+00:00",
+        "region": "global",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "A case for making psychometric assessment of new admissions by HEIs",
+        "url": "https://www.thehindu.com/education/a-case-for-making-psychometric-assessment-of-new-admissions-by-heis/article71817156.ece",
+        "summary": "Advocates mandatory post-admission psychometric assessments in HEIs to understand student well-being, tailor support, and foster personalized, ethical growth",
+        "source": "The Hindu — Education",
+        "published": "2026-12-15T14:58:56+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
       }
     ],
     "research": [
@@ -5382,6 +5370,234 @@
     ],
     "funding": [
       {
+        "title": "Meet the Judges of the Opportunity Desk Impact Challenge (ODIC) 2026!",
+        "url": "https://opportunitydesk.org/2026/12/24/meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026/",
+        "summary": "We are delighted to officially unveil our distinguished panel of judges for the Opportunity Desk Impact Challenge (ODIC) 2026! Our judges bring together diverse expertise, professional experience and a shared commitment to advancing youth leadership, innovation and social impact across the globe. Working across two rounds of judging, our panel evaluates applications against various criteria, [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-24T21:37:17+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Caseworker",
+        "url": "https://reliefweb.int/job/4244410/caseworker",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T15:42:55+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Finance Lead",
+        "url": "https://reliefweb.int/job/4244407/finance-lead",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:41:00+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Education Specialist",
+        "url": "https://reliefweb.int/job/4244406/education-specialist",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:39:00+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Monitoring, Evaluation, Research and Learning (MERL) Lead",
+        "url": "https://reliefweb.int/job/4244405/monitoring-evaluation-research-and-learning-merl-lead",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:36:30+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Political Economy and Adaptive Delivery Specialist",
+        "url": "https://reliefweb.int/job/4244404/political-economy-and-adaptive-delivery-specialist",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:30:16+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Programme Manager",
+        "url": "https://reliefweb.int/job/4244403/programme-manager",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:28:41+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "NAFAJ Project Manager Sudan Kauda",
+        "url": "https://reliefweb.int/job/4244400/nafaj-project-manager-sudan-kauda",
+        "summary": "Country: Sudan Organization: Norwegian Refugee Council Closing date: 6 Jan 2027 South Kordofan, the Nuba Mountains, continues to experience significant humanitarian needs driven by protracted conflict, displacement, and limited access to basic services. The complexity of the operational environment is characterized by hard-to-reach areas, fragmented service delivery, and dynamic population movements requiring strong, well-planned community-based humanitarian action to ensure effective and timely assistance. The position will lead the implementation the project i.e. Nurturing Area-based Foundat",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T13:47:23+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Grants Manager - Nigeria - M/F",
+        "url": "https://reliefweb.int/job/4244396/grants-manager-nigeria-mf",
+        "summary": "Country: Nigeria Organization: ALIMA Closing date: 14 Jan 2027 ALIMA PRESENTATION ALIMA, the international medical NGO with a human face, which puts the co-construction of projects and career paths at the heart of its model ALIMA ETHOS: ALIMA’s purpose is to save lives and provide care for the most vulnerable populations, without any discrimination based on identity, religion or politics, through actions based on proximity, innovation, and the alliance of organizations and individuals. We act with humanity and impartiality in accordance with universal medical ethics. To gain access to patients",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T13:16:18+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Adjoint au coordinateur général en charge des programmes (F/H) - République Démocratique du Congo",
+        "url": "https://reliefweb.int/job/4244393/adjoint-au-coordinateur-general-en-charge-des-programmes-fh-republique-democratique-du-congo",
+        "summary": "Country: Democratic Republic of the Congo Organization: Médecins du Monde Closing date: 23 Mar 2027 Vous souhaitez intégrer une association militante et agir concrètement pour plus de justice sociale ? Médecins du Monde agit depuis plus de 40 ans pour soigner les populations les plus vulnérables, dénoncer les entraves à l’accès aux soins et faire évoluer durablement les politiques de santé. En France et dans près de 30 pays, nos actions s’articulent autour de six combats politiques : droits et santé sexuels et reproductifs (dont le droit à l’avortement) migration, exil, droits et santé réducti",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T12:29:54+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Ethiopia Backcheck Team Coordinator",
+        "url": "https://reliefweb.int/job/4244383/ethiopia-backcheck-team-coordinator",
+        "summary": "Country: Ethiopia Organization: One Acre Fund Closing date: 25 Jan 2027 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T11:28:51+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Ethiopia Government Relations and Program Support Senior Officer",
+        "url": "https://reliefweb.int/job/4244380/ethiopia-government-relations-and-program-support-senior-officer",
+        "summary": "Country: Ethiopia Organization: One Acre Fund Closing date: 25 Jan 2027 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:42:15+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "MEAL Intern_Nairobi",
+        "url": "https://reliefweb.int/job/4244378/meal-internnairobi",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carbon and ZERO Poverty) – which recognizes the intersectionality between pover",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:16:19+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "MEAL Monitor- Maralal, Samburu County",
+        "url": "https://reliefweb.int/job/4244377/meal-monitor-maralal-samburu-county",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carbon and ZERO Poverty) – which recognizes the intersectionalit",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:13:12+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "MEAL ASSISTANT_GARISSA",
+        "url": "https://reliefweb.int/job/4244376/meal-assistantgarissa",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carb",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:07:33+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Information Management Manager (re-advertisement)",
+        "url": "https://reliefweb.int/job/4244365/information-management-manager-re-advertisement",
+        "summary": "Country: Ukraine Organization: Danish Refugee Council Closing date: 3 Jan 2027 Danish Refugee Council (DRC) is a leading protection agency with a mandate to protect, advocate and promote durable solutions for displacement affected populations. DRC has been operating in Ukraine since 2014, currently DRC employs over 800 staff in Ukraine and implements emergency response in the Protection, Livelihoods, Shelter/NFIs and Humanitarian Disarmament and Peacebuilding (humanitarian mine action) sectors, using direct interventions, support to duty bearers and civil society organizations (CSOs), and part",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T08:53:04+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "Head of Programs - WoS",
+        "url": "https://reliefweb.int/job/4244361/head-programs-wos",
+        "summary": "Country: Syrian Arab Republic Organization: CARE Closing date: 6 Jan 2027 Job Title: Head of Programs - WoS Work Location: Aleppo or Qamishli Advertisement Position Summary The Head of Programs leads the day-to-day delivery of CARE's humanitarian and recovery programs across the Whole of Syria response, covering North-West, North-East and South-Central Syria. Reporting to the Deputy Country Director – Programs, the role turns the country program strategy into annual priorities, workplans and measurable results, and holds program teams accountable for delivering them on time, on budget and to q",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T07:23:41+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "23731 Programme Support Officer (P)",
+        "url": "https://reliefweb.int/job/4244353/23731-programme-support-officer-p",
+        "summary": "Country: Cameroon Organization: International Organization for Migration Closing date: 6 Jan 2027 Under the direct supervision of the Head of Programmes, and in close coordination with the Regional Thematic Specialist (RTS) at the Regional Office (RO) for West and Central Africa in Dakar and relevant Divisions/Departments/Units at Headquarters (HQ), the Programme Support Officer will be responsible and accountable for providing technical inputs and guidance to support the development of strategies, methodologies and contingency plans that respond to new and emerging operational challenges for ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T04:22:32+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "24603 Senior Liaison and Partnerships Officer (P)",
+        "url": "https://reliefweb.int/job/4244352/24603-senior-liaison-and-partnerships-officer-p",
+        "summary": "Country: Côte d'Ivoire Organization: International Organization for Migration Closing date: 5 Jan 2027 Under the direct supervision of the Regional Director (RD), and in close coordination with the IOM Regional Office (RO) for the Western and Central Africa (WCA) Region, relevant Country Offices (COs), Headquarters (HQ) departments and IOM Ivory Coast, the Senior Liaison and Partnerships Officer for the African Development Bank (AfDB) will be responsible and accountable for developing, leading and implementing IOM’s strategic engagement with the AfDB group and provide strategic advice and guid",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T04:16:49+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
         "url": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
         "summary": "Deadline: August 15, 2027 Applications are open for the QS ImpACT Awards 2027. The QS ImpACT Awards recognise outstanding individuals, universities and organisations driving meaningful progress towards a more sustainable, inclusive and equitable future. Across the world, individuals, universities and organisations are developing solutions to some of our most pressing challenges. From advancing climate action [...]",
@@ -5399,6 +5615,18 @@
         "summary": "Deadline: January 22, 2027 Applications are open for the Broadbent Institute Emerging Leaders Program 2027. The Broadbent Institute’s Emerging Leaders Program is the only national professional development program of its kind, offering progressive changemakers a comprehensive leadership curriculum, one-on-one mentorship, and a national network of peers and experienced leaders. Emerging Leaders are selected for this [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-24T03:19:07+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "24427 Accounting Compliance Officer (P)",
+        "url": "https://reliefweb.int/job/4244346/24427-accounting-compliance-officer-p",
+        "summary": "Country: Philippines Organization: International Organization for Migration Closing date: 6 Jan 2027 Under the direct supervision of the Head, Manila Institutional Financial Services (MIFS) and in close coordination with the Chief of Global Accounting, the Accounting Compliance Officer will coordinate and supervise the work of the Accounting Compliance Unit (ACU) and the Consolidated Accounting Unit (CAU), covering the corresponding accounting compliance and consolidated accounting functions performed by Department of Financial and Administrative Management (DFAM) delocalized teams in both Man",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T03:04:33+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5478,11 +5706,11 @@
         "stream": "funding"
       },
       {
-        "title": "Introducing our new Commonwealth Scholarship Commissioners",
-        "url": "https://cscuk.fcdo.gov.uk/introducing-our-new-commonwealth-scholarship-commissioners/",
-        "summary": "We are delighted to announce that six new Commissioners will be joining the Commonwealth Scholarship Commission in the UK from 1 January 2027. The new Commissioners have been appointed by Kirsty McNeill MP, Minister of State at the Foreign, Commonwealth and Development Office, and include university leaders, former civil servants, and global development specialists. They […] The post Introducing our new Commonwealth Scholarship Commissioners appeared first on Commonwealth Scholarship Commission in the UK .",
-        "source": "Commonwealth Scholarships",
-        "published": "2026-12-22T18:21:20+00:00",
+        "title": "Event Management Service for Electronic Case Management System (ECMS) – Business Process Analysis validation Workshop in Baghdad",
+        "url": "https://reliefweb.int/job/4244288/event-management-service-electronic-case-management-system-ecms-business-process-analysis-validation-workshop-baghdad",
+        "summary": "Country: Iraq Organization: International Labour Organization Closing date: 3 Jan 2027 TERMS OF REFERENCE (TOR) Event Management Service for Electronic Case Management System (ECMS) – Business Process Analysis validation Workshop in Baghdad 2 Days, tentatively 10 – 14 January 2027 (TBC) Background and Context: The Government of Iraq has prioritized digital transformation to enhance transparency, efficiency, and accountability in public sector management, including modernizing administrative processes and improving public service delivery. Under the Ministry of Labour and Social Affairs (MoLSA)",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-23T16:58:49+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5490,11 +5718,11 @@
         "stream": "funding"
       },
       {
-        "title": "How NGOs Can Get a Professional Business Email Address and Send Newsletters People Reply To",
-        "url": "https://opportunitydesk.org/2026/12/21/how-to-get-a-professional-business-email-address/",
-        "summary": "Your NGO newsletter should not come from a personal Gmail. Set up professional email on your domain with Venmail from $5/month, use a shared inbox, and send updates supporters actually reply to.",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-21T22:38:56+00:00",
+        "title": "Introducing our new Commonwealth Scholarship Commissioners",
+        "url": "https://cscuk.fcdo.gov.uk/introducing-our-new-commonwealth-scholarship-commissioners/",
+        "summary": "We are delighted to announce that six new Commissioners will be joining the Commonwealth Scholarship Commission in the UK from 1 January 2027. The new Commissioners have been appointed by Kirsty McNeill MP, Minister of State at the Foreign, Commonwealth and Development Office, and include university leaders, former civil servants, and global development specialists. They […] The post Introducing our new Commonwealth Scholarship Commissioners appeared first on Commonwealth Scholarship Commission in the UK .",
+        "source": "Commonwealth Scholarships",
+        "published": "2026-12-22T18:21:20+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5692,6 +5920,162 @@
   "regions": {
     "global": [
       {
+        "title": "Meet the Judges of the Opportunity Desk Impact Challenge (ODIC) 2026!",
+        "url": "https://opportunitydesk.org/2026/12/24/meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026/",
+        "summary": "We are delighted to officially unveil our distinguished panel of judges for the Opportunity Desk Impact Challenge (ODIC) 2026! Our judges bring together diverse expertise, professional experience and a shared commitment to advancing youth leadership, innovation and social impact across the globe. Working across two rounds of judging, our panel evaluates applications against various criteria, [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2026-12-24T21:37:17+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "How To Measure AI Adoption In L&D [eBook Launch]",
+        "url": "https://elearningindustry.com/how-to-measure-ai-adoption-in-ld-ebook-launch",
+        "summary": "How do you know whether AI adoption in L&D is delivering measurable value? This guide by iSpring outlines a six-step process for tracking usage, evaluating results, and understanding costs so learning teams can make more informed decisions about their AI investments. This post was first published on eLearning Industry .",
+        "source": "eLearning Industry",
+        "published": "2026-12-24T20:00:00+00:00",
+        "stream": "edtech",
+        "streams": [
+          "edtech"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "LTEM Through an Actionable Data Lens: What Tiers 4 to 6 Can and Cannot Tell You",
+        "url": "https://elearningindustry.com/ltem-through-an-actionable-data-lens-what-tiers-4-to-6-can-and-cannot-tell-you",
+        "summary": "Part 2 of the LTEM data-lens series covers Tiers 4 to 6: what knowledge, decision-making, and task competence data can and cannot tell you, and why \"knowledge checks\" can be misleading. This post was first published on eLearning Industry .",
+        "source": "eLearning Industry",
+        "published": "2026-12-24T18:00:03+00:00",
+        "stream": "edtech",
+        "streams": [
+          "edtech"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Caseworker",
+        "url": "https://reliefweb.int/job/4244410/caseworker",
+        "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen t",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T15:42:55+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Finance Lead",
+        "url": "https://reliefweb.int/job/4244407/finance-lead",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:41:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Education Specialist",
+        "url": "https://reliefweb.int/job/4244406/education-specialist",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:39:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Monitoring, Evaluation, Research and Learning (MERL) Lead",
+        "url": "https://reliefweb.int/job/4244405/monitoring-evaluation-research-and-learning-merl-lead",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:36:30+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Political Economy and Adaptive Delivery Specialist",
+        "url": "https://reliefweb.int/job/4244404/political-economy-and-adaptive-delivery-specialist",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:30:16+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Programme Manager",
+        "url": "https://reliefweb.int/job/4244403/programme-manager",
+        "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 31 Mar 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T14:28:41+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "NAFAJ Project Manager Sudan Kauda",
+        "url": "https://reliefweb.int/job/4244400/nafaj-project-manager-sudan-kauda",
+        "summary": "Country: Sudan Organization: Norwegian Refugee Council Closing date: 6 Jan 2027 South Kordofan, the Nuba Mountains, continues to experience significant humanitarian needs driven by protracted conflict, displacement, and limited access to basic services. The complexity of the operational environment is characterized by hard-to-reach areas, fragmented service delivery, and dynamic population movements requiring strong, well-planned community-based humanitarian action to ensure effective and timely assistance. The position will lead the implementation the project i.e. Nurturing Area-based Foundat",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T13:47:23+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Grants Manager - Nigeria - M/F",
+        "url": "https://reliefweb.int/job/4244396/grants-manager-nigeria-mf",
+        "summary": "Country: Nigeria Organization: ALIMA Closing date: 14 Jan 2027 ALIMA PRESENTATION ALIMA, the international medical NGO with a human face, which puts the co-construction of projects and career paths at the heart of its model ALIMA ETHOS: ALIMA’s purpose is to save lives and provide care for the most vulnerable populations, without any discrimination based on identity, religion or politics, through actions based on proximity, innovation, and the alliance of organizations and individuals. We act with humanity and impartiality in accordance with universal medical ethics. To gain access to patients",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T13:16:18+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Adjoint au coordinateur général en charge des programmes (F/H) - République Démocratique du Congo",
+        "url": "https://reliefweb.int/job/4244393/adjoint-au-coordinateur-general-en-charge-des-programmes-fh-republique-democratique-du-congo",
+        "summary": "Country: Democratic Republic of the Congo Organization: Médecins du Monde Closing date: 23 Mar 2027 Vous souhaitez intégrer une association militante et agir concrètement pour plus de justice sociale ? Médecins du Monde agit depuis plus de 40 ans pour soigner les populations les plus vulnérables, dénoncer les entraves à l’accès aux soins et faire évoluer durablement les politiques de santé. En France et dans près de 30 pays, nos actions s’articulent autour de six combats politiques : droits et santé sexuels et reproductifs (dont le droit à l’avortement) migration, exil, droits et santé réducti",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T12:29:54+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Ethiopia Backcheck Team Coordinator",
+        "url": "https://reliefweb.int/job/4244383/ethiopia-backcheck-team-coordinator",
+        "summary": "Country: Ethiopia Organization: One Acre Fund Closing date: 25 Jan 2027 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T11:28:51+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "Kazakhstan’s TNE strategy with a regional impact",
         "url": "https://thepienews.com/kazakhstans-tne-strategy-with-a-regional-impact/",
         "summary": "Kazakhstan's regional university partnerships are widening access for students in areas with fewer opportunities for international study, write Darkhan Bilyalov and Renata Apergenova. The post Kazakhstan’s TNE strategy with a regional impact appeared first on The PIE News .",
@@ -5700,6 +6084,42 @@
         "stream": "higher",
         "streams": [
           "higher"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Ethiopia Government Relations and Program Support Senior Officer",
+        "url": "https://reliefweb.int/job/4244380/ethiopia-government-relations-and-program-support-senior-officer",
+        "summary": "Country: Ethiopia Organization: One Acre Fund Closing date: 25 Jan 2027 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural services. On average, this model enables any farmer to increase their income and assets on supported land by more than 35 percent, while permanently improving their resilience. This",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:42:15+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "MEAL Intern_Nairobi",
+        "url": "https://reliefweb.int/job/4244378/meal-internnairobi",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carbon and ZERO Poverty) – which recognizes the intersectionality between pover",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:16:19+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "MEAL Monitor- Maralal, Samburu County",
+        "url": "https://reliefweb.int/job/4244377/meal-monitor-maralal-samburu-county",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carbon and ZERO Poverty) – which recognizes the intersectionalit",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:13:12+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
         ],
         "region": "global"
       },
@@ -5716,14 +6136,26 @@
         "region": "global"
       },
       {
-        "title": "South Korean students protest against chief justice’s impeachment",
-        "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-        "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
-        "source": "Al Jazeera — News (education-gated)",
-        "published": "2026-12-24T08:07:24+00:00",
-        "stream": "policy",
+        "title": "MEAL ASSISTANT_GARISSA",
+        "url": "https://reliefweb.int/job/4244376/meal-assistantgarissa",
+        "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carb",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T10:07:33+00:00",
+        "stream": "funding",
         "streams": [
-          "policy"
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Information Management Manager (re-advertisement)",
+        "url": "https://reliefweb.int/job/4244365/information-management-manager-re-advertisement",
+        "summary": "Country: Ukraine Organization: Danish Refugee Council Closing date: 3 Jan 2027 Danish Refugee Council (DRC) is a leading protection agency with a mandate to protect, advocate and promote durable solutions for displacement affected populations. DRC has been operating in Ukraine since 2014, currently DRC employs over 800 staff in Ukraine and implements emergency response in the Protection, Livelihoods, Shelter/NFIs and Humanitarian Disarmament and Peacebuilding (humanitarian mine action) sectors, using direct interventions, support to duty bearers and civil society organizations (CSOs), and part",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T08:53:04+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
         ],
         "region": "global"
       },
@@ -5736,6 +6168,18 @@
         "stream": "higher",
         "streams": [
           "higher"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Head of Programs - WoS",
+        "url": "https://reliefweb.int/job/4244361/head-programs-wos",
+        "summary": "Country: Syrian Arab Republic Organization: CARE Closing date: 6 Jan 2027 Job Title: Head of Programs - WoS Work Location: Aleppo or Qamishli Advertisement Position Summary The Head of Programs leads the day-to-day delivery of CARE's humanitarian and recovery programs across the Whole of Syria response, covering North-West, North-East and South-Central Syria. Reporting to the Deputy Country Director – Programs, the role turns the country program strategy into annual priorities, workplans and measurable results, and holds program teams accountable for delivering them on time, on budget and to q",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T07:23:41+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
         ],
         "region": "global"
       },
@@ -5776,6 +6220,30 @@
         "region": "global"
       },
       {
+        "title": "23731 Programme Support Officer (P)",
+        "url": "https://reliefweb.int/job/4244353/23731-programme-support-officer-p",
+        "summary": "Country: Cameroon Organization: International Organization for Migration Closing date: 6 Jan 2027 Under the direct supervision of the Head of Programmes, and in close coordination with the Regional Thematic Specialist (RTS) at the Regional Office (RO) for West and Central Africa in Dakar and relevant Divisions/Departments/Units at Headquarters (HQ), the Programme Support Officer will be responsible and accountable for providing technical inputs and guidance to support the development of strategies, methodologies and contingency plans that respond to new and emerging operational challenges for ",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T04:22:32+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "24603 Senior Liaison and Partnerships Officer (P)",
+        "url": "https://reliefweb.int/job/4244352/24603-senior-liaison-and-partnerships-officer-p",
+        "summary": "Country: Côte d'Ivoire Organization: International Organization for Migration Closing date: 5 Jan 2027 Under the direct supervision of the Regional Director (RD), and in close coordination with the IOM Regional Office (RO) for the Western and Central Africa (WCA) Region, relevant Country Offices (COs), Headquarters (HQ) departments and IOM Ivory Coast, the Senior Liaison and Partnerships Officer for the African Development Bank (AfDB) will be responsible and accountable for developing, leading and implementing IOM’s strategic engagement with the AfDB group and provide strategic advice and guid",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T04:16:49+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
         "url": "https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/",
         "summary": "Deadline: January 25, 2027 (Spring) / February 12, 2027 (Summer/Fall) Applications are open for the Youth Ambassadors U.S.A Program 2027. The Youth Ambassadors – U.S.A. connects high school students and adult mentors from across the country with peers and communities in the United States and around the world. You’ll build leadership skills, build international networks, [...]",
@@ -5805,6 +6273,18 @@
         "summary": "Deadline: January 22, 2027 Applications are open for the Broadbent Institute Emerging Leaders Program 2027. The Broadbent Institute’s Emerging Leaders Program is the only national professional development program of its kind, offering progressive changemakers a comprehensive leadership curriculum, one-on-one mentorship, and a national network of peers and experienced leaders. Emerging Leaders are selected for this [...]",
         "source": "Opportunity Desk — Scholarships & Fellowships",
         "published": "2026-12-24T03:19:07+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "24427 Accounting Compliance Officer (P)",
+        "url": "https://reliefweb.int/job/4244346/24427-accounting-compliance-officer-p",
+        "summary": "Country: Philippines Organization: International Organization for Migration Closing date: 6 Jan 2027 Under the direct supervision of the Head, Manila Institutional Financial Services (MIFS) and in close coordination with the Chief of Global Accounting, the Accounting Compliance Officer will coordinate and supervise the work of the Accounting Compliance Unit (ACU) and the Consolidated Accounting Unit (CAU), covering the corresponding accounting compliance and consolidated accounting functions performed by Department of Financial and Administrative Management (DFAM) delocalized teams in both Man",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-24T03:04:33+00:00",
         "stream": "funding",
         "streams": [
           "funding"
@@ -5908,289 +6388,25 @@
         "region": "global"
       },
       {
-        "title": "Correction: Routinely available perioperative variables and EHR-captured postoperative adverse-event indicators after adult abdominal surgery: A retrospective cohort study using MOVER EPIC",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364981",
-        "summary": "by Anqi Shi, Xinyue Cui, Hanling Zheng, Yifan Li",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
+        "title": "Event Management Service for Electronic Case Management System (ECMS) – Business Process Analysis validation Workshop in Baghdad",
+        "url": "https://reliefweb.int/job/4244288/event-management-service-electronic-case-management-system-ecms-business-process-analysis-validation-workshop-baghdad",
+        "summary": "Country: Iraq Organization: International Labour Organization Closing date: 3 Jan 2027 TERMS OF REFERENCE (TOR) Event Management Service for Electronic Case Management System (ECMS) – Business Process Analysis validation Workshop in Baghdad 2 Days, tentatively 10 – 14 January 2027 (TBC) Background and Context: The Government of Iraq has prioritized digital transformation to enhance transparency, efficiency, and accountability in public sector management, including modernizing administrative processes and improving public service delivery. Under the Ministry of Labour and Social Affairs (MoLSA)",
+        "source": "ReliefWeb — Education Jobs",
+        "published": "2026-12-23T16:58:49+00:00",
+        "stream": "funding",
         "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Comparative longitudinal evaluation of DIMS, progressive addition and single-vision lenses on myopia progression, binocular and visual performance in Spanish children",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364980",
-        "summary": "by Salvador Solano-Molina, Miriam Carrillo-Pulido, Sonia Ortiz-Peregrina, Francesco Martino, Rosario G. Anera, José R. Jiménez",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Widespread cryptic RAG-mediated recombination in developing T lymphocytes",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364977",
-        "summary": "by Daniel Sobral, Joana Silva, Diogo Santos, José B. Pereira-Leal, Salvatore Spicuglia, Jocelyne Demengeot, Marie Bonnet-Di Placido",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Association between public-private mix tuberculosis nurse density and community-level tuberculosis incidence rate in South Korea: an ecological cross-sectional study",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364957",
-        "summary": "by Euntae Park, Jinhyun Kim Background South Korea has implemented the public–private mix (PPM) tuberculosis (TB) control program centered on PPM TB nurses to reduce the TB burden; however, evidence on the association between PPM TB nurse density and community-level TB incidence rate remains limited. This study investigated this association and whether it differed by region type in South Korea. Methods In this ecological cross-sectional study, regional data from 229 administrative regions in South Korea were analyzed. Welch’s t-tests compared TB epidemiological indicators by PPM TB nurse deplo",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Psychometric validation of an Arabic version of the WHO-5 wellbeing index among Lebanese adolescents",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364934",
-        "summary": "by Rita Doumit, Souheil Hallit, Maria-Jose Sanchez-Ruiz, Myriam El Khoury-Malhame",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Correction: What emotions are elicited by smells in Japanese people? Emotional measurement using a universal scale in Japanese",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364916",
-        "summary": "by The PLOS One Staff",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Correction: Task demands and visual context naturalness modulate gravitational expectation during ocular tracking of temporarily occluded ballistic trajectories",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364914",
-        "summary": "by The PLOS ONE Staff",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Strategies to promote healthy lifestyle in faith-based organisations: A systematic review",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364859",
-        "summary": "by Ulric Sena Abonie, Martin Ackah, Cosmos Yarfi, Raymon Hunte, Joanne Jeanne Armah, Anthony Weke, Chioma Nmanwanne Iheanacho Background Faith-based organisations serving ethnic minorities often integrate health promotion in their activities. However, their effectiveness remains underexplored. We aimed to assess the evidence on healthy lifestyles strategies within faith-based organisations serving ethnic minorities. Methods Databases were systematically searched from January 2014 to October 2024 and updated in December 2025. Randomised controlled trials (RCTs) and non-randomised controlled tri",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Operationalizing the Triple Helix for agricultural-engineering integration in vocational education: An implementation case from China",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364825",
-        "summary": "by Shihong Li, Yan Wei, Cong Wang Smart agriculture increasingly requires vocational graduates capable of integrating agricultural knowledge with engineering systems and digital technologies, yet vocational institutions often face fragmented curricula, uneven industry participation, and insufficient coordination among government, industry, and university. This study examines how the Triple Helix framework was operationalized in the Intelligent Control Technology programme at Wenzhou Vocational College of Science and Technology (WZVCST), China. A single-institution, implementation-oriented case",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "tvet",
-        "streams": [
-          "tvet"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "A D-S Evidence fusion approach based on improved conflict measure",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364802",
-        "summary": "by Wei Li, Enjie Li Applying Dempster’s combination rule to highly conflicting evidence frequently yields counterintuitive results. This study proposes an enhanced evidence-fusion framework that proceeds in four phases. First, Shafer’s conflict measure is generalised by a conflict weight that accounts for non-empty intersections among focal elements, which yields an improved conflict measure capturing both direct and indirect conflict. Second, a binary conflict measure is constructed by combining the improved measure with the Pearson correlation coefficient between evidence bodies. Third, inte",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Cost-effectiveness analysis of Sacituzumab tirumotecan as second-line therapy for EGFR-mutated advanced NSCLC after its listing in China’s National Reimbursement Drug List",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364800",
-        "summary": "by Liangxiao Wang, Qiuling Zheng Objective Sacituzumab tirumotecan (sac-TMT), a novel antibody-drug conjugate (ADC) targeting trophoblast cell-surface antigen 2 (TROP2), is the first agent of its kind approved for lung cancer indications in China. The objective of this study was to conduct a cost-effectiveness analysis of sac-TMT monotherapy versus platinum-doublet chemotherapy as a second-line treatment for patients with epidermal growth factor receptor (EGFR)-mutant advanced non-small cell lung cancer (NSCLC), to provide evidence for rational clinical medication and medical insurance decisio",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364787",
-        "summary": "by Xiaonan Ma, Donglin Yang This study explored the potential association between diclofenac and renal toxicity pathways implicated in diabetic nephropathy (DN). The integration of network toxicology, transcriptomic analysis, and machine learning suggested that CASP1 (Caspase 1) and CASP8 (Caspase 8) serve as common targets between diclofenac‑associated genes and DN‑related genes. Although CTSB (Cathepsin B) was retained by all three machine-learning algorithms, it showed no significant differential expression and limited diagnostic value when evaluated by expression profiling and individual-g",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "A patient and public involvement investigation to inform a study exploring the relationship between low energy availability and cardiovascular health in physically active females",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364782",
-        "summary": "by Liam Pope, Denise M. Roche, Zoë A. Marshall, Nura Alwan, Richard J. Webb Low energy availability occurs when insufficient dietary energy remains after exercise to support normal physiological functions. Research examining the relationship between low energy availability and cardiovascular health in physically active females must consider participant burden and sensitive discussions about eating behaviours. However, few published patient and public involvement investigations have informed study design in sport and exercise science. This patient and public involvement investigation aimed to i",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Synergistic anti-biofilm activity of baicalein and vancomycin against Staphylococcus aureus",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364777",
-        "summary": "by Dong Wang, Yu Fang, Yadong Li, Yanling Chen Biofilm-associated infections caused by methicillin-resistant Staphylococcus aureus (MRSA) often fail to respond to vancomycin monotherapy. This study evaluated the combined activity of baicalein, a flavonoid from Scutellaria baicalensis Georgi, and vancomycin against MRSA strain USA300 in vitro. The minimum inhibitory concentrations (MICs) of baicalein and vancomycin were 1 mg/mL and 0.98 μg/mL, respectively. In the checkerboard assay, 0.25 mg/mL baicalein combined with 0.245 μg/mL vancomycin inhibited growth, giving a fractional inhibitory conce",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "PIA: Prototype interaction augmentation for few-shot object detection via class-aware attention",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364755",
-        "summary": "by Zongyan An, Zhongbi Chen, Jianlin Zhang, Meihui Li Recently, meta-learning-based few-shot object detection (FSOD) methods have attracted increasing attention. These methods improve few-shot generalization by modeling interactions between support and query features. Most existing approaches use class-specific channel-wise multiplication-based aggregation to facilitate the training of a base detector. However, this per-class aggregation strategy has two limitations. First, prototypes generated from a few support samples may be insufficiently representative, especially when object categories e",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Oscillometry-derived respiratory parameters: Impact of excitation signal type",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364749",
-        "summary": "by Chiara Veneroni, Michele Piazza, Elena De Nigris, Laura Tenero, Davide Bizzotto, Pasquale Pio Pompilio, Raffaele Dellacà, Giorgio Piacentini, Giuliana Ferrante Background Oscillometry is increasingly used to assess respiratory function, but differences in excitation signal design may influence the measured parameters and limit comparability across studies. This study evaluated the effect of excitation signal type on oscillometry-derived parameters by comparing a conventional multi-frequency (5–11–19 Hz) signal with a pseudo-random noise (PSRN) signal. Methods Measurements were performed in ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Can a decision support system solve the drug incompatibility problem?",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364676",
-        "summary": "by Laurine Robert, Louiza Masker, Chloé Rousselière, Nicolas Simon, Pascal Odou, Bertrand Décaudin, Stéphanie Genay Introduction Physical-chemical drug incompatibility is a common but poorly understood issue. The objectives of the present pilot study were to develop rules for detecting incompatible drug pairs administered intravenously, integrate them into a clinical decision support system (CDSS) for clinical pharmacists, and evaluate the rules’ effectiveness. Methods A list of medications frequently administered intravenously in adult perioperative critical care units was compiled. For each ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "A, B, C and 1, 2, 3: Cognitive correlates of reading and mathematics performance in upper-elementary school",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364675",
-        "summary": "by Madelon van den Boer, Astrid Buijs, Elise de Bree Most studies on reading, mathematics and their cognitive correlates concern these skills separately and early in development. We examined what reading and mathematics have in common, in upper-elementary students. Dutch fifth and sixth graders ( N = 1020, 9–13 years old) were administered measures of word reading, arithmetic fluency, and mathematical word problems. Phoneme awareness, rapid automatized naming, number sense, verbal working memory, oral language and attention were included as cognitive correlates. Unique relations between skills",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "school",
-        "streams": [
-          "school"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Mapping soil organic carbon in arid zones: A Random forest approach integrating remote sensing and topographic attributes across different land uses",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364665",
-        "summary": "by Hamed Ghasemi, Ali Akbar Moosavi, Reza Ghasemi-Fasaei, Majid Baghernejad Soil organic carbon (SOC) is crucial for maintaining soil and environmental health. Variations in the soil organic carbon composition and quantity can greatly influence soil and environmental quality. Despite its importance, detailed information on the spatial variability of SOC, particularly in arid/semiarid regions, is often lacking and frequently ignored in these regions. Therefore, this study aimed to: i) predict spatial variation of SOC by using a machine learning model (random forest, RF) and ii) investigate the ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "A method of text sentiment representation based on PAD description",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364646",
-        "summary": "by Can Dong, Fuqiang Hu, Shuaifeng Chen, Yi Guo This paper proposes a Chinese sentence-level sentiment representation method based on the psychological Pleasure-Arousal-Dominance (PAD) model. The method first uses lexicon-based sentiment analysis to identify sentiment-bearing words, polarity, intensity, degree adverbs, and negation cues. It then uses a fine-tuned Chinese BERT semantic-similarity model to match the input sentence with PAD emotion-anchor words and converts the resulting similarity distribution into an initial PAD vector. Finally, lexicon-derived cues are used to adjust the PAD e",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "The effect of gaın and loss framıng messages on rısk perceptıon and knowledge levels regardıng HPV vaccınatıon among unıversıty students: A randomızed controlled trıal",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364636",
-        "summary": "by Tuğba Tahta, Özge Aydoğan Aşır, Sinem Ceylan, Şüheda Çiftçi Background Given the high risk of HPV among young adults and low vaccination rates, evaluating the effectiveness of gain- and loss-framed messages on vaccination-related outcomes is essential. Objective The aim is to compare the effectiveness of gain- and loss-framed messages about the HPV with associated risk perception, knowledge level, and vaccination intention among university students. Methods A three-arm randomized post-test controlled experimental study was conducted with 927 students from a health sciences university. Parti",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "A Bayesian change-point mixed model for changing congruency effects in flanker tasks",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364633",
-        "summary": "by Xingqing Mo, Huiling Ye, Yuanke Qu, Hengtao Zhang The reaction-time difference between incongruent and congruent flanker trials measures interference from distractors. A task-wide estimate can conceal phase changes whose boundaries are uncertain. We propose a Bayesian change-point mixed model that separates changing congruency effects from participant differences and progression shared by both trial types. Bayesian model averaging estimates the effect trajectory, while posterior count and boundary probabilities quantify structural uncertainty and a joint maximum a posteriori partition provi",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-23T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
+          "funding"
         ],
         "region": "global"
       }
     ],
     "south_asia": [
       {
-        "title": "What’s the fuss about the CLAT 2027 test? | Explained",
+        "title": "What’s the row over the CLAT 2027? | Explained",
         "url": "https://www.thehindu.com/news/national/clat-2027-controversy-explained-unfair-exam-faulty-answer-key-ai-doubts-court-petitions-exam-reforms/article71852227.ece",
         "summary": "Protests against the way the exam was conducted erupted shortly after the declaration of results for CLAT 2027 on December 18, 2026",
         "source": "The Hindu — Education",
-        "published": "2026-12-24T10:22:24+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "Police detain 2 students in Peshawar after ruckus at Islamia College event",
-        "url": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
-        "summary": "PESHAWAR: Police detained two students here on Wednesday after a rowdy crowd disrupted an event held at Islamia College Peshawar in connection with the 150th birthday of Quaid-i-Azam Mohammad Ali Jinnah. The event was arranged by the provincial tourism and culture department on the sprawling lawns of the historic Islamia College. It was attended by the Khyber Pakhtunkhwa governor and other dignitaries. Artists were invited from across the country to perform at the event. Videos of the event, circulating on social media, show a large crowd shouting slogans during the speech of Governor Faisal K",
-        "source": "Dawn — Pakistan",
-        "published": "2026-12-24T05:00:11+00:00",
+        "published": "2026-12-24T17:07:15+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -6647,6 +6863,18 @@
         "summary": "Standard English is a practical tool that broadens opportunities, enhances employability, and enables meaningful participation in an increasingly interconnected world",
         "source": "The Hindu — Education",
         "published": "2026-12-19T06:57:20+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "GLOBIS's Yoshito Hori on India expansion, Japan's MBA appeal and the changing business education landscape",
+        "url": "https://education.economictimes.indiatimes.com/news/international/globiss-yoshito-hori-on-india-expansion-japans-mba-appeal-and-the-changing-business-education-landscape/136826731",
+        "summary": "The Founder and President of GLOBIS Corporation and GLOBIS University discusses the institution's India strategy, its decision to keep MBA delivery centralised in Japan, the economics of studying there and why critical thinking and accountability will remain essential in the age of AI.",
+        "source": "Economic Times — Education (India)",
+        "published": "2026-12-18T00:30:00+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -7416,6 +7644,114 @@
     ],
     "east_asia": [
       {
+        "title": "China must build up home-grown AI for ethnic minority languages: expert",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+        "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsha, comes as generative AI reshapes information security in China and the rest of the world. Writing in the latest issue of the journal Applied Linguistics, Liang said low-resource languages, such as those spoken by small...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T22:00:11+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+        "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T21:52:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+        "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.” The US and China agreed on Wednesday to...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T21:07:24+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Wretched weather in US prompts holiday travel chaos",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+        "summary": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T19:33:27+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+        "summary": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video of the spacewalk is being streamed live at Nasa.gov. Nasa has stressed that the seven-person crew...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T16:40:33+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "PLA garrison in Hong Kong to welcome 4,000 visitors a day for handover anniversary",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary",
+        "summary": "The People’s Liberation Army (PLA) garrison in Hong Kong will open its Ngong Shuen Chau centre to the public free of charge from January 1 as part of celebrations marking the 30th anniversary of the city’s handover. The PLA announced on Thursday that the Hong Kong Garrison Exhibition Centre would admit up to 4,000 visitors a day. Its thematic exhibitions will run as scheduled from 9am to 5pm on weekends and public holidays. Visitors may choose from four daily time slots, with bookings open one...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T16:07:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+        "summary": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among leading negotiators, multiple sources said. During the discussions, China expressed little interest...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:59:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
+        "summary": "A Hong Kong Airlines flight bound for Sapporo has been forced to turn back after the crew received a hydraulic system warning. Flight HX691 took off at around 9am on Thursday and returned safely at around 10:20am. The airline said passengers would resume their journey on Friday morning because of the evening curfew at Sapporo Airport. It apologised for the inconvenience, adding that no one was injured and the crew had returned to Hong Kong International Airport for inspection. “The airline will...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:54:31+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "China unveils plans for key moon missions in 2027, including lander’s first flight",
+        "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
+        "summary": "China plans to carry out two moon missions next year – a survey of the south pole and a test flight to put its key lander on the lunar surface for the first time – as it steps up preparations for a crewed moon landing by 2030. The Chang’e-7 and Lanyue-1 missions were among eight space flights planned for 2027, the China Manned Space Agency said on Thursday. It also invited members of the public to submit possible designs for the missions’ logos. Chang’e-7, which will survey the south pole and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-24T13:09:16+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
         "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
         "summary": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for different tasks on a production line of an unnamed domestic supplier of interior car components such as seats, headrests and armrests. Unitree’s Shanghai-listed shares have risen around 80 per cent since October - closing...",
@@ -7692,9 +8028,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Hongkongers make 338,900 outbound trips as visitors enjoy city’s Christmas vibe",
+        "title": "Hongkongers make 562,800 outbound trips as visitors enjoy city’s Christmas vibe",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes",
-        "summary": "Hong Kong residents have made more than 338,900 outbound trips on Christmas Eve so far, while visitors have been flocking to the city to soak up the festive atmosphere. The Immigration Department said it had recorded 121,700 inbound trips as of 4pm on Thursday, with around 89,800 mainland Chinese visitors arriving in Hong Kong. Other arrivals made about 31,800 inbound trips. Residents and tourists flocked to popular locations including the West Kowloon Cultural District, Harbour City shopping...",
+        "summary": "Hong Kong residents have made more than 562,800 outbound trips on Christmas Eve so far, while visitors have been flocking to the city to soak up the festive atmosphere. The Immigration Department said it had recorded 169,986 inbound journeys as of 9pm on Thursday, with 124,200 mainland Chinese visitors entering Hong Kong. Arrivals from elsewhere made 45,786 inbound trips. Hongkongers made 562,892 outbound trips, the department said. Residents and tourists flocked to popular locations including...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-24T06:34:01+00:00",
         "stream": "higher",
@@ -7781,114 +8117,6 @@
         "summary": "Asia marked another unwelcome year of climate milestones in 2026: the heaviest three-day rainfall on record in Bangkok, the longest wet streak in Tokyo since records began and the worst haze episode in more than a decade, triggered by Indonesia’s largest wildfires in recent history. Those events were bookended by calamities largely driven – or amplified – by human-induced global heating, killing thousands in landslides, floods, cyclones, typhoons and storms from Nepal to Indonesia and from the...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-24T05:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ocean Park tightens wind suspension rules as it reopens observation tower",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379216/ocean-park-reopens-observation-tower-after-no-mechanical-or-operational-issues-found",
-        "summary": "Hong Kong’s Ocean Park has reopened its observation tower more than a month after over 40 people were stranded in mid-air for two hours, introducing tighter wind-safety rules under which five rides will be suspended whenever its cable car stops operating. The park said it had lowered the tower’s wind-speed suspension alert threshold from 64km/h to 41km/h (39mph to 25mph) in line with the lower end of Hong Kong’s No 3 typhoon signal. “Suspension arrangements for five wind-sensitive rides, namely...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T04:58:18+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
-        "summary": "The Philippines has reaffirmed its territorial claim over parts of Malaysia’s Sabah state after seven Filipino nationals were sentenced to 15 years’ imprisonment each over firearms, weapons and immigration offences in the neighbouring country. In a statement on Wednesday, the Philippine Department of Foreign Affairs said Manila had never relinquished the claim, citing historical and legal rights as the asserted successor-in-sovereignty to the Sultanate of Sulu. “The Philippines will continue to...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T04:30:15+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "CityU’s School of Continuing and Professional Education to close on January 1",
-        "url": "https://www.scmp.com/news/hong-kong/education/article/3379206/cityus-school-continuing-and-professional-education-close-january-1",
-        "summary": "A 35-year-old continuing education body under City University of Hong Kong (CityU) will cease operations on January 1, the institution has announced. The university announced the closure of its School of Continuing and Professional Education on Thursday without providing further explanations. It said transitional arrangements were in place to address the needs of students, partners, graduates and other stakeholders. “During the transition, CityU has maintained close communication with current...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T04:09:18+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
-        "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
-        "summary": "After a year-long pilot – which saw thousands of researchers worldwide gather experimental data – China has officially launched its “super X-ray machine”, capable of generating beams of light a trillion times brighter than the sun. The High Energy Photon Source (Heps) facility in Beijing’s Huairou district passed its final national acceptance review on Wednesday and opened access to the global scientific community. Heps is the first high-energy synchrotron radiation light source in China and now...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T04:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Brake problem forces Delta Air Lines flight from LA to halt on Hong Kong taxiway",
-        "url": "https://www.scmp.com/news/hong-kong/transport/article/3379203/delta-air-lines-flight-los-angeles-experiences-overheated-brake-hong-kong-airport",
-        "summary": "A Delta Air Lines flight from Los Angeles was forced to halt on the taxiway after landing at Hong Kong airport and was towed to the gate because a brake overheated. The Fire Services Department said it received a ground incident report at 8.22am on Thursday, with no fire or injuries reported. Firefighters were also on standby at the scene. According to the Airport Authority’s website, the flight was DL087. An airline spokesman said the aircraft stopped on the taxiway following indications of a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:56:38+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Chinese student saves collapsed classmate using CPR learned from doctor parents",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379198/chinese-student-saves-collapsed-classmate-using-cpr-learned-doctor-parents",
-        "summary": "A secondary school student in central China has won widespread praise for saving a schoolmate’s life by kneeling on the ground and performing cardiopulmonary resuscitation (CPR) for 10 minutes. “If I had responded a bit more slowly, she might not have come back to life,” Chen Yutong told Jiupai News in late November. “I was quite nervous at the time and worried that I might not be able to save her,” she said, recalling the incident. It happened on November 18, when a female student at Longquan...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:20:22+00:00",
-        "stream": "school",
-        "streams": [
-          "school"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Man’s undying love for his wife; overnight ice rink: China’s viral stories of 2026",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377461/mans-undying-love-his-wife-overnight-ice-rink-chinas-viral-stories-2026",
-        "summary": "We have put together 10 trending stories that went viral in China and resonated with our readers in 2026. If you would like to see more of our reporting, please consider subscribing. 1. Chinese man, 82, travels 12 hours daily for 105 days to visit wife in ICU In a heart-wrenching display of devotion, an elderly man from eastern China spent 12 hours every day for 105 days travelling to visit his wife in hospital. 2. Chinese homeowner buys 34th-floor flat in 32-storey building, gets no...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:20:05+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Malaysia’s king orders resigned Umno ministers to stay in Anwar’s government",
-        "url": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
-        "summary": "Malaysia’s King Sultan Ibrahim Iskandar on Thursday ordered all ministers and their deputies to remain in Prime Minister Anwar Ibrahim’s government, saying the administration should be allowed to complete its full term. The royal intervention puts the monarch at odds with the country’s once-dominant Barisan Nasional (BN) coalition, whose leader Ahmad Zahid Hamidi on Monday quit as deputy prime minister, withdrew support for Anwar and demanded a fresh election. The national palace said Sultan...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:16:30+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
-        "url": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
-        "summary": "An explosion at a chemical plant in central China has killed at least two people, shattering windows in nearby homes and prompting the evacuation of more than 1,000 residents. The blast occurred at around 10.10pm on Wednesday at a facility run by Dexin Chemical Co in Xinjiang county, in Yuncheng, Shanxi province, according to state broadcaster CCTV. It said 15 workers were on duty at the time of the explosion, with at least two killed and nine rescued so far. Shock waves from the blast took out...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-24T03:10:30+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -8338,6 +8566,66 @@
     ],
     "north_america": [
       {
+        "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
+        "url": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
+        "summary": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T21:13:02+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "A Beloved College Is Closing. It Won’t Be the Last.",
+        "url": "https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html",
+        "summary": "Higher education is undergoing profound reorganization. Dozens of colleges have closed in the past several years, and dozens more could follow.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T21:00:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Screen Time, Phone Bans & Mental Health: Students Take On ‘The Anxious Generation’",
+        "url": "https://www.the74million.org/article/screen-time-phone-bans-mental-health-students-take-on-the-anxious-generation/",
+        "summary": "The pages are highlighted and flagged with sticky notes, the desks arranged in a circle. And the students get right into it. The students at Denver’s East High School are discussing Jonathan Haidt’s influential book “The Anxious Generation,” which they’ve just finished reading for AP English Language and Composition. Haidt’s 2024 polemic against the harms […]",
+        "source": "The 74 Million",
+        "published": "2026-12-24T17:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
+        "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+        "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T16:07:20+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+        "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+        "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
+        "source": "New York Times — Education",
+        "published": "2026-12-24T13:21:31+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
         "title": "Elf on the Shelf, Moms and the Never-Ending Labor of the Holidays",
         "url": "https://www.the74million.org/article/elf-on-the-shelf-moms-and-the-never-ending-labor-of-the-holidays/",
         "summary": "Pom Pom is a sensible elf. She went to community college, got an associate’s degree in dental hygiene and drives an SUV. She worked an office job before she joined Santa’s surveillance state, so she doesn’t do flour angels or partake in marshmallow snowball fights like some of her fellow elves. Pom Pom isn’t crafty […]",
@@ -8350,30 +8638,6 @@
         "region": "north_america"
       },
       {
-        "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
-        "url": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
-        "summary": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
-        "source": "New York Times — Education",
-        "published": "2026-12-24T10:02:53+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
-        "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
-        "summary": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
-        "source": "New York Times — Education",
-        "published": "2026-12-24T10:00:53+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
         "title": "The trends shaping K-12 education this year",
         "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
         "summary": "As students and educators settle into the 2026-27 school year, K-12 leaders are navigating a landscape shaped by rapid technological change, persistent academic challenges, and growing pressure to demonstrate that new tools and strategies actually improve teaching and learning.",
@@ -8382,18 +8646,6 @@
         "stream": "school",
         "streams": [
           "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
-        "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
-        "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
-        "source": "New York Times — Education",
-        "published": "2026-12-23T22:22:33+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "north_america"
       },
@@ -8650,18 +8902,6 @@
         "region": "north_america"
       },
       {
-        "title": "A Beloved College Is Closing. It Won’t Be the Last.",
-        "url": "https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html",
-        "summary": "Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.",
-        "source": "New York Times — Education",
-        "published": "2026-12-22T15:04:16+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "north_america"
-      },
-      {
         "title": "Opinion: California Governor Must Opt In to the Federal Scholarship Tax Credit Now",
         "url": "https://www.the74million.org/article/california-governor-must-opt-in-to-the-federal-scholarship-tax-credit-now/",
         "summary": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov. Gavin Newsom must join 34 other states and opt California into the new Federal Scholarship Tax Credit program by […]",
@@ -8799,18 +9039,6 @@
         "summary": "The U.S. Department of Education will ask educators and students nationwide how their schools are handling accusations of staff sexual misconduct. The survey, announced last week, is the latest action the agency is taking to crack down on “pass the trash” practices in which schools reassign staff members who have been accused of inappropriate contact […]",
         "source": "The 74 Million",
         "published": "2026-12-21T20:00:24+00:00",
-        "stream": "school",
-        "streams": [
-          "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study",
-        "url": "https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study/",
-        "summary": "A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year. Teachers and support staff face losing stipends of $2,000 and $1,000, respectively, that they’ve received four years in a row. Gov. Jeff Landry and state lawmakers will need […]",
-        "source": "The 74 Million",
-        "published": "2026-12-21T19:30:00+00:00",
         "stream": "school",
         "streams": [
           "school"
