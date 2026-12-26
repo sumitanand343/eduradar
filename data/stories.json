@@ -2,6 +2,18 @@
   "streams": {
     "foundational": [
       {
+        "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
+        "summary": "A 3-year-old boy died on Saturday after being found in a drainage ditch during a kindergarten trip to play in the snow in Niigata Prefecture, police said. Kindergarten staff called police at around noon, saying that they realised the boy from Yokohama near Tokyo had gone missing during a headcount at their accommodation in the ski resort town of Yuzawa. Firefighters searching for the boy found him lying faceup in a ditch in a residential area at around 2.20pm. He was taken to a hospital but was...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:11:37+00:00",
+        "region": "east_asia",
+        "streams": [
+          "foundational"
+        ],
+        "stream": "foundational"
+      },
+      {
         "title": "Can Connecticut’s Early Childhood Endowment Deliver Cheaper Care and More Seats?",
         "url": "https://www.the74million.org/zero2eight/can-connecticuts-early-childhood-endowment-deliver-cheaper-care-and-more-seats/",
         "summary": "Last year, Connecticut took a huge step toward transforming its childcare and early childhood education system into something new: It created the Early Childhood Education Endowment, a standalone fund that is filled each year with surplus money from the state budget and is dedicated to funding childcare and early learning. The state promised to use […]",
@@ -10,19 +22,6 @@
         "region": "north_america",
         "streams": [
           "foundational"
-        ],
-        "stream": "foundational"
-      },
-      {
-        "title": "ESSA Newsletter: November–December 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
-        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-12-17T16:53:09+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
-          "school"
         ],
         "stream": "foundational"
       },
@@ -75,20 +74,6 @@
         "stream": "foundational"
       },
       {
-        "title": "ESSA Newsletter: October 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
-        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-30T10:12:16+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
-          "edtech",
-          "school"
-        ],
-        "stream": "foundational"
-      },
-      {
         "title": "Why Kindergarten Shouldn’t Feel Like Starting Over",
         "url": "https://www.edsurge.com/news/why-kindergarten-shouldnt-feel-like-starting-over",
         "summary": "On “This Week with EdSurge,” two guests explain how early educators build belonging.",
@@ -107,43 +92,6 @@
         "source": "EdSurge",
         "published": "2026-11-23T00:00:00+00:00",
         "region": "north_america",
-        "streams": [
-          "foundational"
-        ],
-        "stream": "foundational"
-      },
-      {
-        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
-        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
-        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:16:53+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
-          "school"
-        ],
-        "stream": "foundational"
-      },
-      {
-        "title": "Beyond Counting: What Does It Take to Strengthen Foundational Numeracy in Africa?",
-        "url": "https://www.essa-africa.org/beyond-counting-what-does-it-take-to-strengthen-foundational-numeracy-in-africa/",
-        "summary": "Literacy often takes centre stage in discussions about Africa’s learning crisis. However, numeracy is equally critical to children’s educational success and their ability to navigate everyday life. Across Africa, many children progress through school without acquiring the basic mathematical skills needed to understand numbers, solve problems and apply mathematics to real-life situations (UNICEF, 2022). Foundational […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:11:10+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational"
-        ],
-        "stream": "foundational"
-      },
-      {
-        "title": "Language of Instruction and Foundational Learning in Africa: Reflections from the ESSA and REAL Centre Webinar",
-        "url": "https://www.essa-africa.org/language-of-instruction-and-foundational-learning-in-africa-reflections-from-the-essa-and-real-centre-webinar/",
-        "summary": "Across Africa, improving foundational literacy and numeracy remains one of the most urgent education priorities. While access to education has increased significantly over the years, millions of children still struggle to read and understand simple texts by the end of the early grades. One issue that continues to emerge in conversations around foundational learning is […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:02:53+00:00",
-        "region": "east_africa",
         "streams": [
           "foundational"
         ],
@@ -257,20 +205,6 @@
         "region": "north_america",
         "streams": [
           "foundational"
-        ],
-        "stream": "foundational"
-      },
-      {
-        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
-        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
-        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-10-15T14:37:09+00:00",
-        "region": "east_africa",
-        "streams": [
-          "funding",
-          "foundational",
-          "higher"
         ],
         "stream": "foundational"
       }
@@ -602,18 +536,6 @@
         "stream": "school"
       },
       {
-        "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
-        "url": "https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits/",
-        "summary": "Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit. Chalkbeat traced multiple nonprofit scholarship-granting organizations registered in 49 states and the District of Columbia to Andrew Price, the chief […]",
-        "source": "The 74 Million",
-        "published": "2026-12-18T19:30:00+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
         "title": "Reimagining high school through real-world learning",
         "url": "https://hewlett.org/reimagining-high-school-through-real-world-learning/",
         "summary": "As a high school student at North Kansas City Schools in Missouri, Verity Cloughly interned with a team of paramedics. She practiced sophisticated procedures using simulations, like putting in a bone IV, and flew in a helicopteralongside other first responders, an experience she described as “the coolest thing I’ve ever done.” A few years ago, ... The post Reimagining high school through real-world learning appeared first on Hewlett Foundation .",
@@ -621,19 +543,6 @@
         "published": "2026-12-18T17:03:50+00:00",
         "region": "global",
         "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "ESSA Newsletter: November–December 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
-        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-12-17T16:53:09+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
           "school"
         ],
         "stream": "school"
@@ -798,20 +707,6 @@
         "stream": "school"
       },
       {
-        "title": "ESSA Newsletter: October 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
-        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-30T10:12:16+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
-          "edtech",
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
         "title": "3 ways to bring career exploration into everyday STEAM lessons",
         "url": "https://www.eschoolnews.com/steam/2026/11/30/3-ways-to-bring-career-exploration-into-everyday-steam-lessons/",
         "summary": "Ask a classroom of middle school students to picture someone working in space exploration, and chances are they’ll think of an astronaut. Possibly a rocket scientist. Or maybe someone at NASA’s Mission Control.",
@@ -832,19 +727,6 @@
         "region": "europe",
         "streams": [
           "tvet",
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
-        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
-        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:16:53+00:00",
-        "region": "east_africa",
-        "streams": [
-          "foundational",
           "school"
         ],
         "stream": "school"
@@ -1013,6 +895,174 @@
     ],
     "higher": [
       {
+        "title": "Man kills 4, including 3 children, in Florida stabbing",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+        "summary": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. The man also survived what police said were self-inflicted stab wounds and remains at a hospital. St Petersburg Assistant Police Chief Mike Kovacsev told local media at the scene that the man called the emergency services at around 6am local time on Saturday and said he would kill his family at the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T20:24:59+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+        "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+        "summary": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar. “We lost 20 women because of the pushing and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T19:56:06+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+        "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+        "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,” the regional command told broadcaster ABC News. The US Southern Command (Southcom) statement echoed one made days earlier, saying that the exercises involved a range of possible...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T19:13:34+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+        "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+        "summary": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate for multilateralism, according to a person familiar with the plans. Speaking during a live broadcast, Lula said he had ‌planned to attend the forum in 2010 but had been unable to do so because of health issues. He last attended in 2007. “Now I’m returning to Davos,” he said. “I’m going...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T18:40:20+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+        "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+        "summary": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told Agence France-Presse. The 48-year-old suspect, named only as Aboubacar G, denies the allegations he committed the crime that happened on Wednesday in the northeastern suburb of Pantin, despite testimony from multiple witnesses. Another judge later on Saturday ordered the suspect...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T17:46:58+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+        "summary": "Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions banning its military activities. After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations ⁠on Saturday by creating a sand berm ‌outside the airport. Passengers who had either arrived at Rafic Hariri International Airport or ‌had...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T17:21:52+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
+        "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
+        "summary": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-honoured Boxing Day tradition whose days may be numbered. Participants say the centuries-old sport, in which dogs traditionally tracked and killed foxes, is a cherished part of social life in the countryside and an economic lifeline for rural communities. Opponents regard it as cruel. Nowadays, the hounds follow a scent trail that is intended to stop them sniffing out live foxes...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T16:59:03+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+        "summary": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognised government said on social media. The strike came amid escalating fighting ‌between Yemen’s Iran-aligned Houthis and government forces. Military spokesperson Majed Abdullah Al-Nuzaily said the Houthis were continuing to commit “crimes against civilians in Taiz”, adding that the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T15:32:26+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+        "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+        "summary": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued alive and taken to hospitals. At a press conference on Saturday, Lieutenant Colonel Silva Martins said an initial check of fire department records showed the facility had valid safety and operating...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T15:25:56+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+        "url": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
+        "summary": "Thailand’s prime minister has visited Hong Kong’s Che Kung Temple during a private Christmas trip to the city. A video circulating on social media shows Anutin Charnvirakul holding a giant incense stick to pay his respects at the temple in Sha Tin. His wife, Thananon, and son, Seranee, stand beside him. Anutin on Friday posted a photo on Facebook of a wooden prayer plaque bearing his Chinese name, Chen Xiyao, and the number 0032 – a reference to him as the 32nd prime minister of...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:42:32+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+        "summary": "The year 2026 opened with cautious optimism for US-China relations. After more than a decade of tensions, Washington and Beijing anticipated a series of leader-level meetings. By year’s end, Donald Trump and Xi Jinping had met four times, projecting public bonhomie that helped to preserve a fragile trade truce even as strategic competition continued beneath the surface. But as 2027 dawns, that optimism is fading, with political calculations shifting on both sides and the durability of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:00:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+        "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+        "summary": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed and diverted. More than 100 flights in Japan were cancelled on Saturday as the country braced for “once-in-a-decade” snowfall. Over 80 were Japan Airlines flights and around 30 were operated by All Nippon Airways. Some flights between Hong Kong and Sapporo were severely delayed or diverted. The Japan Meteorological Agency warned of heavy snow and blizzards in northern...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T13:04:25+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong food fair draws Boxing Day crowds, but not all stall holders are smiling",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
+        "summary": "Hongkongers flocked to a major food festival for dried seafood and snacks on Boxing Day, but not all stall holders were expecting a boost from the footfall. Visitors to the five-day Hong Kong Food Festival at the Hong Kong Convention and Exhibition Centre in Wan Chai were greeted by the scent of abalone and chicken broth as they checked out more than 100 stalls selling various goods, including fresh fruit and imported confectionery. Residents said they spent between HK$500 and HK$1,200, but not...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T12:59:18+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
+        "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+        "summary": "The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes. This comes amid a broader push by the People’s Liberation Army to strengthen its logistical capabilities to sustain increasingly lengthy operations far from home shores, including the construction of larger naval replenishment ships. Defence intelligence outlet Janes, citing an unnamed Russian industry source,...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T12:53:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say",
         "summary": "A Tesla private car was hit by a Rolls-Royce on Saturday afternoon outside a harbourfront shopping centre in Tsim Sha Tsui, leaving four people injured, according to police. The force said on Saturday that the crash took place outside K11 MUSEA at 2.49pm, when the Tesla was driving westbound on Salisbury Road, followed by the Rolls-Royce. “As they drove by [the shopping centre], [the Tesla] stopped due to traffic lights. The [Rolls-Royce] was suspected of hitting it,” the spokesman said. The...",
@@ -1025,7 +1075,7 @@
         "stream": "higher"
       },
       {
-        "title": "Cousin of slain chef Jacky Liang to break news to victim’s mother in China",
+        "title": "Cousin of slain New York chef Jacky Liang to break news to his mother in China",
         "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
         "summary": "The cousin of Jacky Liang Jiecai, the Chinese immigrant chef fatally attacked at a New York subway station last month, plans to travel to southern China to break the news of his death to the victim’s 75-year-old mother. Jimmy Wu Jiming announced his plans in a statement provided to the South China Morning Post by the family’s legal team on Saturday. “My family and I will soon travel to our ancestral village in Enping, Guangdong, China, to honour Jacky’s life and memory,” Wu said. “There, in...",
         "source": "South China Morning Post — Education",
@@ -1073,9 +1123,9 @@
         "stream": "higher"
       },
       {
-        "title": "Hong Kong woman, 20, loses HK$130,000 worth of valuables in suspected burglary",
+        "title": "HK$1 million in cash, jewellery stolen in suspected Yuen Long burglary",
         "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary",
-        "summary": "A 20-year-old Hong Kong woman has reported the loss of valuables worth HK$130,000 (US$16,583) in a suspected burglary, after finding her front door forced open. Police received a report at 10.18pm on Friday from the woman, surnamed Cheung, who lives in a village house on Tai Shu Ha Road East in Yuen Long. She said the door had been pried open and the flat appeared to have been ransacked. Officers found that jewellery worth about HK$45,000 had been stolen, along with cash and foreign currency...",
+        "summary": "Two suspected burglary cases with losses worth more than HK$1.1 million (US$140,300) were recorded in Yuen Long over the Christmas holiday, with one happening in a private residential complex next to a railway station. A 50-year-old woman alerted police at 1.30pm on Saturday about signs of a break-in at a flat where her brother and his friend lived, with officers finding about HK$1 million worth of stolen items. A source said the targeted flat was located in a private residential estate on Kam...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T09:30:24+00:00",
         "region": "east_asia",
@@ -1085,9 +1135,9 @@
         "stream": "higher"
       },
       {
-        "title": "Hong Kong issues frost warning on higher ground, inland New Territories on Sunday",
+        "title": "Hong Kong issues frost warning for high ground in New Territories",
         "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-        "summary": "The Hong Kong Observatory has warned of ground frost on Sunday morning on high ground or inland in the New Territories, with temperatures expected to drop further to as low as 5 degrees Celsius (41 Fahrenheit). The forecaster said on Saturday that the weather would be mainly cloudy, with temperatures at its Tsim Sha Tsui headquarters ranging between 11 and 14 degrees. “It will be very cold over parts of the New Territories. Temperatures will be significantly lower on high ground,” it...",
+        "summary": "The Hong Kong Observatory has warned of frost on high ground or inland in the New Territories on Sunday morning, with temperatures expected to drop to as low as 5 degrees Celsius (41 Fahrenheit). The forecaster said on Saturday that an intense winter monsoon was bringing cold and very dry weather to the coast of Guangdong. “It will be very cold over parts of the New Territories. Temperatures will be significantly lower on high ground,” it said. The Observatory said temperatures could fall to as...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T08:04:13+00:00",
         "region": "east_asia",
@@ -1265,9 +1315,9 @@
         "stream": "higher"
       },
       {
-        "title": "Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday, an 18% increase",
+        "title": "Hong Kong Christmas visitor numbers up 18% as mainland Chinese arrivals surge",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-        "summary": "The number of visitors to Hong Kong over the first two days of the Christmas holiday has increased by 18 per cent compared with the same period last year, with those from mainland China up by 22 per cent. Mainland arrival numbers on Saturday had already exceeded the previous two days’ respective tallies by 4pm, with 139,081 visits recorded. Immigration statistics reviewed by the South China Morning Post on Saturday also showed that Hongkongers made 1,249,814 outbound trips on December 24 and 25,...",
+        "summary": "The number of visitors to Hong Kong on Christmas Eve and Christmas Day increased by 18 per cent from the same period last year, with arrivals from mainland China up by 22 per cent. On Saturday, more than 206,500 inbound trips by non-residents were recorded by 9pm, with mainlanders making 158,707 of them. Visitors from elsewhere accounted for 47,814. The Immigration Department also recorded 398,583 outbound trips by residents. Immigration statistics reviewed by the South China Morning Post on...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T04:40:35+00:00",
         "region": "east_asia",
@@ -1387,7 +1437,7 @@
       {
         "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
         "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-        "summary": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At least two explosions were heard on either side of midnight local time in the Ukrainian capital, according to Agence France-Presse journalists, about an hour after the 48-hour truce had finished. “The capital is under ballistic missile attack,” Kyiv’s Mayor Vitali Klitschko posted on Telegram shortly after midnight, urging...",
+        "summary": "Russia pounded Ukrainian cities with resumed attacks overnight into Saturday, Kyiv said, as a brief Christmas ceasefire ended with Moscow refusing calls to extend it. Ukraine said 10 of its regions came under attack, with Russian ballistic missiles hitting the capital Kyiv, where authorities reported one person killed. Another person was killed in the southern city of Zaporizhzhia, which has faced increased Russian attack this month, authorities said. Ukraine and European countries had called on...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T02:00:36+00:00",
         "region": "east_asia",
@@ -1474,186 +1524,6 @@
         "summary": "Oscar Joseph Ramos Jnr’s first inkling that he had lost his job as an AirAsia Philippines pilot came when he returned home from a flight to find he was locked out of the company intranet. It was November 24 and just a few hours earlier, the management of the regional airline’s Philippine subsidiary had held an all-hands meeting and warned staff cuts were coming. Low-cost carriers across Southeast Asia have endured a blizzard of bad news in recent months, as soaring fuel prices, currency...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T00:00:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-        "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-        "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking the re-election of President Bola Tinubu in January’s election. The group said that although its...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T23:26:01+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-        "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
-        "summary": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British moves to bring in safeguards for AI development this year, hosting summits of senior figures from global companies to discuss the issue and telling them that the technology posed existential ‌dangers. Earlier on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T16:56:47+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-        "summary": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, 79, and her now-banned Awami League party can stage a comeback, while threatening fresh unrest in a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T14:46:57+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Can China-Russia ties survive a shifting balance of power?",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
-        "summary": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned. Still, that shifting dynamic made a repeat of Cold War patterns unlikely, the observer and a second analyst said, pointing instead to a three-way relationship with the United States shaped by mutual restraint. Li Xing, a professor of history at Beijing Normal University, said China-Russia ties remained cooperative, supported by mature...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T14:00:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
-        "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.5 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T12:52:44+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
-        "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-        "summary": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models. US-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same. “Given the regulatory environment, SourceX has...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T12:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
-        "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
-        "summary": "Finland’s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a deliberate act against Finland. A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland that had crossed into the country over its 1,340km (830 miles) eastern border with Russia. “The object that violated our airspace on Wednesday, December...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T12:10:54+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
-        "summary": "Beijing is no longer the whole story for visiting world leaders, who increasingly moved beyond the red-carpet protocols of the capital and into the industrial heartland during their trips to China in 2026. More than 50 foreign leaders visited China in the past 12 months. Notably, many routed their itineraries straight through manufacturing hubs, particularly the Yangtze River Delta, tailoring their visits to the industrial needs and ambitions of their own economies. After the formalities of his...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T12:00:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Boy, 11, in intensive care with flu-linked brain infection despite vaccination",
-        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379359/boy-11-intensive-care-flu-linked-brain-infection-despite-vaccination",
-        "summary": "An 11-year-old boy has been admitted to an intensive care unit after contracting influenza A with encephalopathy, with a Hong Kong expert warning it is “unusual” to see three consecutive severe paediatric flu cases involving brain infections or encephalitis. The Centre for Health Protection said on Friday that the boy developed a fever and a cough with sputum on December 13. He was admitted to Princess Margaret Hospital on December 20 as his condition worsened, then transferred to the paediatric...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T11:45:59+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
-        "summary": "A North Korean soldier crawled under electric wire fences and dodged a minefield by following animal tracks to slip across the heavily armed land border into South Korea. At sea, a North Korean civilian fled in a small wooden boat with eight members of her family, evading a patrol ship. They risked death to take the shortest route from North Korea to South Korea, part of a small group of North Koreans who have managed to flee in recent years despite a tough North Korean crackdown on escape...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T11:30:13+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-        "summary": "US President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference towards Moscow and the country’s leader, Vladimir Putin. Asked by a reporter if Russia was behind the December 12 blasts, Trump said that “I wouldn’t know” and asked, “Why would it be Russia?” The Associated Press reported Wednesday that US and allied intelligence agencies suspect the explosions were caused by Russian...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T10:10:49+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China woman cares for 100 ‘family’ animals at derelict zoo costing US$45,000 a year to run",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379348/china-woman-cares-100-family-animals-derelict-zoo-costing-us45000-year-run",
-        "summary": "A dedicated zookeeper in central China refuses to abandon the more than 100 animals left inside a closed amusement park, continuing to care for them despite years of virtually no income. Wei Xiuyun, 68, runs the zoo with her son at a defunct suburban theme park in Yueyang, Hunan province. The park’s rides have long stood derelict among weeds and litter, leaving the zoo as its only operating attraction since the park closed two years ago because of poor management. With no other staff, Wei and...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T10:10:06+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong stresses charging piles are safe after EV emits smoke in Fanling",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling",
-        "summary": "Hong Kong authorities have voiced concern after an electric vehicle emitted smoke at a charging station on Thursday, while stressing that all charging piles across the city meet safety standards. “Preliminary findings suggest the smoke originated from the underside of the vehicle and did not involve the charging pile,” an Environment and Ecology Bureau spokesman told the South China Morning Post on Friday. “This is an isolated case, and all charging piles in Hong Kong must comply with safety...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T10:05:55+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
-        "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
-        "summary": "China’s Communist Party mouthpiece has pushed back against the narrative of an “economic winter”, likening it to a deliberately manufactured “flu virus” aimed at undermining public confidence as the country wraps up a challenging year. In a commentary published on Thursday, People’s Daily said the narrative had gained traction among some Western media outlets and Chinese social media commentators, accusing them of “one-sidedly exaggerating difficulties, amplifying anxiety and deliberately...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T10:00:53+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "How China’s military spent the past year gearing up for its key 2027 target",
-        "url": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target",
-        "summary": "This year saw the Chinese military making a critical final push towards its goal of becoming a modern fighting force in time for its 100th anniversary in 2027. The People’s Liberation Army has expanded its operations, extended its global presence and continued institutional reforms. Meanwhile, the ongoing anti-corruption drive brought down more senior figures as political control over the military tightened. Here are some of the key developments in 2026. New equipment The Fujian aircraft...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T10:00:13+00:00",
         "region": "east_asia",
         "streams": [
           "higher"
@@ -1967,6 +1837,18 @@
         "summary": "With thousands of motorists arrested for driving under the influence, the AA is calling for tougher year-round enforcement rather than seasonal road safety campaigns.",
         "source": "EdNews Africa",
         "published": "2026-12-18T18:55:41+00:00",
+        "region": "east_africa",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "MG3: Big Personality, Small Price Tag",
+        "url": "https://www.ednews.africa/p/mg3-big-personality-small-price-tag",
+        "summary": "The MG3 brings fresh styling, decent comfort and competitive pricing to the small hatchback market, but its performance leaves a little to be desired.",
+        "source": "EdNews Africa",
+        "published": "2026-12-18T10:03:31+00:00",
         "region": "east_africa",
         "streams": [
           "higher"
@@ -3488,6 +3370,30 @@
     ],
     "policy": [
       {
+        "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says",
+        "url": "https://kathmandupost.com/world/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemen-s-taiz-government-says",
+        "summary": "The strike came amid escalating fighting between ​Yemen’s Iran-aligned Houthis and government forces.",
+        "source": "The Kathmandu Post — Nepal",
+        "published": "2026-12-26T21:15:34.539632+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+        "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
+        "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+        "source": "New York Times — Education",
+        "published": "2026-12-26T13:04:49+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "Fixing American Education, One Child at a Time",
         "url": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
         "summary": "If you want to help struggling kids bewildered by math, here’s your chance.",
@@ -3542,18 +3448,6 @@
         "source": "The Hindu — Education",
         "published": "2026-12-26T08:03:21+00:00",
         "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-        "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-        "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
-        "source": "New York Times — Education",
-        "published": "2026-12-26T08:00:07+00:00",
-        "region": "north_america",
         "streams": [
           "policy"
         ],
@@ -3764,36 +3658,12 @@
         "stream": "policy"
       },
       {
-        "title": "Nearly 100 ID cards found dumped in Loei",
-        "url": "https://www.bangkokpost.com/learning/easy/3378566/nearly-100-id-cards-found-dumped-in-loei",
-        "summary": "Nearly 100 identification cards, ATM cards and student cards were found dumped in a black rubbish bag in Loei’s Wang Saphung district, starting an investigation by authorities.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T09:19:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
         "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
         "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
         "source": "BBC — Education",
         "published": "2026-12-25T08:19:46+00:00",
         "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Suvarnabhumi Airport gives away 2,000 teddy bears for Christmas and New Year",
-        "url": "https://www.bangkokpost.com/learning/easy/3378508/suvarnabhumi-airport-gives-away-2000-teddy-bears-for-christmas-and-new-year",
-        "summary": "Suvarnabhumi International Airport has begun spreading holiday cheer by giving away 2,000 white teddy bears to arriving international passengers as part of its Christmas and New Year celebrations.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T03:32:00+00:00",
-        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -3848,36 +3718,12 @@
         "stream": "policy"
       },
       {
-        "title": "Six sentenced to jail for 2024 school bus fire",
-        "url": "https://www.bangkokpost.com/learning/easy/3378257/six-sentenced-to-jail-for-2024-school-bus-fire",
-        "summary": "Six people have been sentenced to prison over falsified inspections of a school bus that caught fire and killed 23 passengers, mostly young children, in 2024.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T11:53:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "Students fear for final grades after months of university strikes",
         "url": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
         "summary": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
         "source": "BBC — Education",
         "published": "2026-12-24T10:12:21+00:00",
         "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Social activist Gun Jompalang arrested",
-        "url": "https://www.bangkokpost.com/learning/easy/3378177/social-activist-gun-jompalang-arrested",
-        "summary": "Police and Department of Special Investigation (DSI) officials reportedly arrested well-known social activist Guntouch Pongpaiboonwet, better known as Gun Jompalang, in Bangkok early on Thursday morning for several charges.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T02:06:00+00:00",
-        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -4040,18 +3886,6 @@
         "stream": "policy"
       },
       {
-        "title": "Colder air returning this weekend",
-        "url": "https://www.bangkokpost.com/learning/easy/3377745/colder-air-returning-this-weekend",
-        "summary": "The Thai Meteorological Department (TMD) has forecast that temperatures will rise from until Friday before going down again over the weekend.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-23T07:01:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "The credibility test: Education controversies and decisions that defined 2026",
         "url": "https://education.economictimes.indiatimes.com/news/industry/the-credibility-test-the-education-controversies-and-decisions-that-defined-2026/136957450",
         "summary": "From an examination crisis that shook students’ faith in the testing system to questions over rankings, equity regulations and private university accountability, 2026 put the governance of Indian education under an uncomfortable spotlight.",
@@ -4130,30 +3964,6 @@
         "source": "The Hindu — Education",
         "published": "2026-12-22T15:00:06+00:00",
         "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Lese-majeste defendant Jutatip has a year-end wish - to stay out of jail",
-        "url": "https://www.bangkokpost.com/learning/advanced/3376934/lesemajeste-defendant-jutatip-has-a-yearend-wish-to-stay-out-of-jail",
-        "summary": "Jutatip Sirikhan was among the young activists who emerged during Thailand’s pro-democracy movement in the 2020s. She now faces a Dec 24 judgement in a lese-majeste case over a speech at a 2020 protest outside parliament.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-22T09:29:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Fleeing Japanese motorcycle thief plucked from sea",
-        "url": "https://www.bangkokpost.com/learning/easy/3376860/fleeing-japanese-motorcycle-thief-plucked-from-sea",
-        "summary": "SURAT THANI – A Japanese man accused of stealing a motorcycle fled from his island hostel room and swam out to sea in a futile bid to escape police arrest on Monday.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-22T05:34:00+00:00",
-        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -4304,18 +4114,6 @@
         "stream": "policy"
       },
       {
-        "title": "Australian journalist believes rights violated during Thai detention",
-        "url": "https://www.bangkokpost.com/learning/easy/3376301/australian-journalist-believes-rights-violated-during-thai-detention",
-        "summary": "An Australian journalist working in Hat Yai district of Songkla has asked the National Human Right Commission (NHRC) to review if a police officer violated his rights.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-21T11:41:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "How Did the Chile Cross the Globe?",
         "url": "https://www.nytimes.com/2026/12/21/dining/how-did-the-chile-cross-the-globe.html",
         "summary": "A new book from the scholar Andrew Dalby posits a different theory of how the spice conquered the world.",
@@ -4346,18 +4144,6 @@
         "source": "FCDO (UK) — Education & Development",
         "published": "2026-12-21T09:08:54+00:00",
         "region": "global",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Runaway capybara in Pai finds its own way back",
-        "url": "https://www.bangkokpost.com/learning/easy/3376259/runaway-capybara-in-pai-finds-its-own-way-back",
-        "summary": "The second of two capybaras that escaped from their enclosure in Pai district of Mae Hong Son has returned home on its own.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-21T06:53:00+00:00",
-        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -4441,6 +4227,102 @@
         "summary": "The Consortium of NLUs has constituted a grievance redressal committee following the CLAT 2027 result controversy. However, students continue to flag rank inflation, alleged answer key errors and poor question framing, while AI-generated paper allegations and demands for a re-examination have intensified questions over the examination's fairness and transparency.",
         "source": "Economic Times — Education (India)",
         "published": "2026-12-19T17:34:48+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+        "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+        "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+        "source": "BBC — Education",
+        "published": "2026-12-19T14:49:15+00:00",
+        "region": "global",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Why India’s geospatial boom needs both coders and field-savvy geographers",
+        "url": "https://www.thehindu.com/education/why-indias-geospatial-boom-needs-both-coders-and-field-savvy-geographers/article71834625.ece",
+        "summary": "Yet as software companies, climate consultancies, and infrastructure agencies race to hire, the talent pipeline is straining at both ends: fresh graduates are arriving with textbook theory rather than applied computational skills, while experienced analysts are hitting a career ceiling",
+        "source": "The Hindu — Education",
+        "published": "2026-12-19T09:43:56+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Exploring five new fields in which Computer Science plays an important part",
+        "url": "https://www.thehindu.com/education/exploring-five-new-fields-in-which-computer-science-plays-an-important-part/article71817843.ece",
+        "summary": "Most careers now are interdisciplinary and the world is your oyster if you like Computer Science",
+        "source": "The Hindu — Education",
+        "published": "2026-12-19T07:57:45+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Scholarships: December 19, 2026",
+        "url": "https://www.thehindu.com/education/scholarships-december-19-2026/article71806929.ece",
+        "summary": "Information on financial aid for students",
+        "source": "The Hindu — Education",
+        "published": "2026-12-19T07:08:33+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Keep options open",
+        "url": "https://www.thehindu.com/education/keep-options-open/article71818248.ece",
+        "summary": "Uncertain about your career options? Low on self-confidence? This column may help",
+        "source": "The Hindu — Education",
+        "published": "2026-12-19T07:02:11+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Why standard English matters in education",
+        "url": "https://www.thehindu.com/education/why-standard-english-matters-in-education/article71807647.ece",
+        "summary": "Standard English is a practical tool that broadens opportunities, enhances employability, and enables meaningful participation in an increasingly interconnected world",
+        "source": "The Hindu — Education",
+        "published": "2026-12-19T06:57:20+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+        "source": "BBC — Education",
+        "published": "2026-12-18T15:20:54+00:00",
+        "region": "global",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "GLOBIS's Yoshito Hori on India expansion, Japan's MBA appeal and the changing business education landscape",
+        "url": "https://education.economictimes.indiatimes.com/news/international/globiss-yoshito-hori-on-india-expansion-japans-mba-appeal-and-the-changing-business-education-landscape/136826731",
+        "summary": "The Founder and President of GLOBIS Corporation and GLOBIS University discusses the institution's India strategy, its decision to keep MBA delivery centralised in Japan, the economics of studying there and why critical thinking and accountability will remain essential in the age of AI.",
+        "source": "Economic Times — Education (India)",
+        "published": "2026-12-18T00:30:00+00:00",
         "region": "south_asia",
         "streams": [
           "policy"
@@ -5222,6 +5104,18 @@
     ],
     "funding": [
       {
+        "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
+        "url": "https://www.the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off/",
+        "summary": "Fewer than 2,000 teaching positions are vacant in Mississippi — a dramatic decline from last year, when twice as many jobs were unfilled. The Mississippi Department of Education announced the new numbers, drawn from surveys, on Thursday at the state Board of Education’s final meeting of the year. The surveys indicate that retention and recruitment […]",
+        "source": "The 74 Million",
+        "published": "2026-12-26T17:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
         "url": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
         "summary": "Deadline: January 17, 2027 Applications are open for the Hospital Partnerships Alliance Global Innovation Challenge 2027. Healthcare is entering a period of profound transformation. Demographic shifts, climate pressures, technological disruption, and workforce shortages are testing health systems globally. The hardest challenges in health cannot be solved by single institutions or traditional top-down processes alone. The [...]",
@@ -5510,20 +5404,6 @@
         "region": "global",
         "streams": [
           "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
-        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
-        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-10-15T14:37:09+00:00",
-        "region": "east_africa",
-        "streams": [
-          "funding",
-          "foundational",
-          "higher"
         ],
         "stream": "funding"
       },
@@ -6026,6 +5906,18 @@
     ],
     "south_asia": [
       {
+        "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says",
+        "url": "https://kathmandupost.com/world/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemen-s-taiz-government-says",
+        "summary": "The strike came amid escalating fighting between ​Yemen’s Iran-aligned Houthis and government forces.",
+        "source": "The Kathmandu Post — Nepal",
+        "published": "2026-12-26T21:15:34.539632+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
         "title": "Decoding the CLAT 2027 controversy",
         "url": "https://www.thehindu.com/education/decoding-the-clat-2027-controversy/article71842024.ece",
         "summary": "Analysis of CLAT 2027 controversy highlights psychometric flaws, fairness concerns, and reforms from Classical Test Theory to Item Response Theory",
@@ -6492,18 +6384,6 @@
           "policy"
         ],
         "region": "south_asia"
-      },
-      {
-        "title": "Students divided over possibility of retest as CLAT UG counselling put on hold",
-        "url": "https://www.thehindu.com/education/clat-ug-counselling-put-on-hold-students-divided-over-possibility-of-retest/article71841235.ece",
-        "summary": "Students also say it may impact their scores and ranking as the hearing on petitions challenging the final answer key and results is pending in the court",
-        "source": "The Hindu — Education",
-        "published": "2026-12-21T14:26:57+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
       }
     ],
     "east_africa": [
@@ -6689,19 +6569,6 @@
         "region": "east_africa"
       },
       {
-        "title": "ESSA Newsletter: November–December 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-november-december-2026/",
-        "summary": "Our final newsletter of 2026 celebrates 10 years of ESSA. Watch our anniversary film, see what’s new in the African Education Research Database, and read about ESSA’s contributions to the Secondary Education in Africa report by the Mastercard Foundation, alongside updates on school leadership and early childhood development.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-12-17T16:53:09+00:00",
-        "stream": "foundational",
-        "streams": [
-          "foundational",
-          "school"
-        ],
-        "region": "east_africa"
-      },
-      {
         "title": "Thinking of Studying in 2027? Seven questions to Ask Yourself Before Enrolling",
         "url": "https://www.ednews.africa/p/thinking-of-studying-in-2027-seven",
         "summary": "Brandon Govender, Enrolment Manager at Regent Business School shares seven questions worth considering before committing to your studies in 2027.",
@@ -6760,71 +6627,6 @@
           "higher"
         ],
         "region": "east_africa"
-      },
-      {
-        "title": "ESSA Newsletter: October 2026",
-        "url": "https://www.essa-africa.org/essa-newsletter-october-2026/",
-        "summary": "In our October newsletter, catch up on ESSA’s latest work across Early Childhood Development, school leadership, EdTech and African-led research. You will also find details of upcoming events, new research, opportunities and our ESSA@10 anniversary celebration.",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-30T10:12:16+00:00",
-        "stream": "foundational",
-        "streams": [
-          "foundational",
-          "edtech",
-          "school"
-        ],
-        "region": "east_africa"
-      },
-      {
-        "title": "Bridging Gaps and Transforming Futures: The Role of Technology in Enhancing Foundational Learning",
-        "url": "https://www.essa-africa.org/bridging-gaps-and-transforming-futures-the-role-of-technology-in-enhancing-foundational-learning/",
-        "summary": "Across Africa, millions of children go to school every day eager to learn, yet many reach the end of primary school without mastering basic reading and mathematics (UNESCO, 2022). This foundational learning crisis is one of the most pressing educational challenges of our time, demanding innovative, evidence-based solutions that go beyond traditional classroom methods. Technology […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:16:53+00:00",
-        "stream": "foundational",
-        "streams": [
-          "foundational",
-          "school"
-        ],
-        "region": "east_africa"
-      },
-      {
-        "title": "Beyond Counting: What Does It Take to Strengthen Foundational Numeracy in Africa?",
-        "url": "https://www.essa-africa.org/beyond-counting-what-does-it-take-to-strengthen-foundational-numeracy-in-africa/",
-        "summary": "Literacy often takes centre stage in discussions about Africa’s learning crisis. However, numeracy is equally critical to children’s educational success and their ability to navigate everyday life. Across Africa, many children progress through school without acquiring the basic mathematical skills needed to understand numbers, solve problems and apply mathematics to real-life situations (UNICEF, 2022). Foundational […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:11:10+00:00",
-        "stream": "foundational",
-        "streams": [
-          "foundational"
-        ],
-        "region": "east_africa"
-      },
-      {
-        "title": "Language of Instruction and Foundational Learning in Africa: Reflections from the ESSA and REAL Centre Webinar",
-        "url": "https://www.essa-africa.org/language-of-instruction-and-foundational-learning-in-africa-reflections-from-the-essa-and-real-centre-webinar/",
-        "summary": "Across Africa, improving foundational literacy and numeracy remains one of the most urgent education priorities. While access to education has increased significantly over the years, millions of children still struggle to read and understand simple texts by the end of the early grades. One issue that continues to emerge in conversations around foundational learning is […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-11-20T18:02:53+00:00",
-        "stream": "foundational",
-        "streams": [
-          "foundational"
-        ],
-        "region": "east_africa"
-      },
-      {
-        "title": "ESSA Job Vacancy: Consultancy: ECD Programme Learning and Evidence Synthesis",
-        "url": "https://www.essa-africa.org/essa-job-vacancy-consultancy-ecd-programme-learning-and-evidence-synthesis/",
-        "summary": "ABOUT ESSA ESSA improves education using evidence and data from Africa in research, advocacy and programme design. We take a systems approach by identifying challenges and co-designing solutions in partnership with local education researchers, higher education leaders, policymakers, funders and employers to improve education outcomes for young people. Our research generates actionable insights that inform decisions, policies and practice and […]",
-        "source": "ESSA — Education Sub-Saharan Africa",
-        "published": "2026-10-15T14:37:09+00:00",
-        "stream": "funding",
-        "streams": [
-          "funding",
-          "foundational",
-          "higher"
-        ],
-        "region": "east_africa"
       }
     ],
     "west_africa": [
@@ -6842,128 +6644,7 @@
       }
     ],
     "mena": [],
-    "southeast_asia": [
-      {
-        "title": "Nearly 100 ID cards found dumped in Loei",
-        "url": "https://www.bangkokpost.com/learning/easy/3378566/nearly-100-id-cards-found-dumped-in-loei",
-        "summary": "Nearly 100 identification cards, ATM cards and student cards were found dumped in a black rubbish bag in Loei’s Wang Saphung district, starting an investigation by authorities.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T09:19:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Suvarnabhumi Airport gives away 2,000 teddy bears for Christmas and New Year",
-        "url": "https://www.bangkokpost.com/learning/easy/3378508/suvarnabhumi-airport-gives-away-2000-teddy-bears-for-christmas-and-new-year",
-        "summary": "Suvarnabhumi International Airport has begun spreading holiday cheer by giving away 2,000 white teddy bears to arriving international passengers as part of its Christmas and New Year celebrations.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T03:32:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Six sentenced to jail for 2024 school bus fire",
-        "url": "https://www.bangkokpost.com/learning/easy/3378257/six-sentenced-to-jail-for-2024-school-bus-fire",
-        "summary": "Six people have been sentenced to prison over falsified inspections of a school bus that caught fire and killed 23 passengers, mostly young children, in 2024.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T11:53:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Social activist Gun Jompalang arrested",
-        "url": "https://www.bangkokpost.com/learning/easy/3378177/social-activist-gun-jompalang-arrested",
-        "summary": "Police and Department of Special Investigation (DSI) officials reportedly arrested well-known social activist Guntouch Pongpaiboonwet, better known as Gun Jompalang, in Bangkok early on Thursday morning for several charges.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T02:06:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Colder air returning this weekend",
-        "url": "https://www.bangkokpost.com/learning/easy/3377745/colder-air-returning-this-weekend",
-        "summary": "The Thai Meteorological Department (TMD) has forecast that temperatures will rise from until Friday before going down again over the weekend.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-23T07:01:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Lese-majeste defendant Jutatip has a year-end wish - to stay out of jail",
-        "url": "https://www.bangkokpost.com/learning/advanced/3376934/lesemajeste-defendant-jutatip-has-a-yearend-wish-to-stay-out-of-jail",
-        "summary": "Jutatip Sirikhan was among the young activists who emerged during Thailand’s pro-democracy movement in the 2020s. She now faces a Dec 24 judgement in a lese-majeste case over a speech at a 2020 protest outside parliament.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-22T09:29:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Fleeing Japanese motorcycle thief plucked from sea",
-        "url": "https://www.bangkokpost.com/learning/easy/3376860/fleeing-japanese-motorcycle-thief-plucked-from-sea",
-        "summary": "SURAT THANI – A Japanese man accused of stealing a motorcycle fled from his island hostel room and swam out to sea in a futile bid to escape police arrest on Monday.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-22T05:34:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Australian journalist believes rights violated during Thai detention",
-        "url": "https://www.bangkokpost.com/learning/easy/3376301/australian-journalist-believes-rights-violated-during-thai-detention",
-        "summary": "An Australian journalist working in Hat Yai district of Songkla has asked the National Human Right Commission (NHRC) to review if a police officer violated his rights.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-21T11:41:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Runaway capybara in Pai finds its own way back",
-        "url": "https://www.bangkokpost.com/learning/easy/3376259/runaway-capybara-in-pai-finds-its-own-way-back",
-        "summary": "The second of two capybaras that escaped from their enclosure in Pai district of Mae Hong Son has returned home on its own.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-21T06:53:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "One of two escaped capybaras still missing in Pai",
-        "url": "https://www.bangkokpost.com/learning/easy/3374721/one-of-two-escaped-capybaras-still-missing-in-pai",
-        "summary": "A rescue team in Pai district, Mae Hong Son on Friday located one of two missing capybaras that escaped from their enclosure earlier in the week.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-18T08:40:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      }
-    ],
+    "southeast_asia": [],
     "latin_america": [
       {
         "title": "CIPPEC lanza el Observatorio Electoral Argentino",
@@ -7148,6 +6829,186 @@
     ],
     "east_asia": [
       {
+        "title": "Man kills 4, including 3 children, in Florida stabbing",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+        "summary": "A man stabbed a woman and three children to death in a Florida flat on Saturday morning and then tried to kill himself, police said. Two other children survived and are being treated at a hospital. The man also survived what police said were self-inflicted stab wounds and remains at a hospital. St Petersburg Assistant Police Chief Mike Kovacsev told local media at the scene that the man called the emergency services at around 6am local time on Saturday and said he would kill his family at the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T20:24:59+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+        "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+        "summary": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of the state government where locals were gathered to receive a food handout. This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar. “We lost 20 women because of the pushing and...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T19:56:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+        "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+        "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of US Naval Station Guantanamo Bay, Cuba,” the regional command told broadcaster ABC News. The US Southern Command (Southcom) statement echoed one made days earlier, saying that the exercises involved a range of possible...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T19:13:34+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+        "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+        "summary": "Brazilian President Luiz Inacio Lula da Silva said ⁠on Saturday he ⁠would attend the World Economic Forum’s ⁠annual meeting in Davos, Switzerland, for the first time in two decades, where he plans to advocate for multilateralism, according to a person familiar with the plans. Speaking during a live broadcast, Lula said he had ‌planned to attend the forum in 2010 but had been unable to do so because of health issues. He last attended in 2007. “Now I’m returning to Davos,” he said. “I’m going...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T18:40:20+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+        "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+        "summary": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told Agence France-Presse. The 48-year-old suspect, named only as Aboubacar G, denies the allegations he committed the crime that happened on Wednesday in the northeastern suburb of Pantin, despite testimony from multiple witnesses. Another judge later on Saturday ordered the suspect...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T17:46:58+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+        "summary": "Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions banning its military activities. After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations ⁠on Saturday by creating a sand berm ‌outside the airport. Passengers who had either arrived at Rafic Hariri International Airport or ‌had...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T17:21:52+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
+        "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
+        "summary": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-honoured Boxing Day tradition whose days may be numbered. Participants say the centuries-old sport, in which dogs traditionally tracked and killed foxes, is a cherished part of social life in the countryside and an economic lifeline for rural communities. Opponents regard it as cruel. Nowadays, the hounds follow a scent trail that is intended to stop them sniffing out live foxes...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T16:59:03+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+        "summary": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognised government said on social media. The strike came amid escalating fighting ‌between Yemen’s Iran-aligned Houthis and government forces. Military spokesperson Majed Abdullah Al-Nuzaily said the Houthis were continuing to commit “crimes against civilians in Taiz”, adding that the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T15:32:26+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+        "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+        "summary": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued alive and taken to hospitals. At a press conference on Saturday, Lieutenant Colonel Silva Martins said an initial check of fire department records showed the facility had valid safety and operating...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T15:25:56+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
+        "url": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
+        "summary": "Thailand’s prime minister has visited Hong Kong’s Che Kung Temple during a private Christmas trip to the city. A video circulating on social media shows Anutin Charnvirakul holding a giant incense stick to pay his respects at the temple in Sha Tin. His wife, Thananon, and son, Seranee, stand beside him. Anutin on Friday posted a photo on Facebook of a wooden prayer plaque bearing his Chinese name, Chen Xiyao, and the number 0032 – a reference to him as the 32nd prime minister of...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:42:32+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
+        "summary": "A 3-year-old boy died on Saturday after being found in a drainage ditch during a kindergarten trip to play in the snow in Niigata Prefecture, police said. Kindergarten staff called police at around noon, saying that they realised the boy from Yokohama near Tokyo had gone missing during a headcount at their accommodation in the ski resort town of Yuzawa. Firefighters searching for the boy found him lying faceup in a ditch in a residential area at around 2.20pm. He was taken to a hospital but was...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:11:37+00:00",
+        "stream": "foundational",
+        "streams": [
+          "foundational"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+        "summary": "The year 2026 opened with cautious optimism for US-China relations. After more than a decade of tensions, Washington and Beijing anticipated a series of leader-level meetings. By year’s end, Donald Trump and Xi Jinping had met four times, projecting public bonhomie that helped to preserve a fragile trade truce even as strategic competition continued beneath the surface. But as 2027 dawns, that optimism is fading, with political calculations shifting on both sides and the durability of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T14:00:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+        "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+        "summary": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed and diverted. More than 100 flights in Japan were cancelled on Saturday as the country braced for “once-in-a-decade” snowfall. Over 80 were Japan Airlines flights and around 30 were operated by All Nippon Airways. Some flights between Hong Kong and Sapporo were severely delayed or diverted. The Japan Meteorological Agency warned of heavy snow and blizzards in northern...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T13:04:25+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong food fair draws Boxing Day crowds, but not all stall holders are smiling",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
+        "summary": "Hongkongers flocked to a major food festival for dried seafood and snacks on Boxing Day, but not all stall holders were expecting a boost from the footfall. Visitors to the five-day Hong Kong Food Festival at the Hong Kong Convention and Exhibition Centre in Wan Chai were greeted by the scent of abalone and chicken broth as they checked out more than 100 stalls selling various goods, including fresh fruit and imported confectionery. Residents said they spent between HK$500 and HK$1,200, but not...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T12:59:18+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
+        "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+        "summary": "The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes. This comes amid a broader push by the People’s Liberation Army to strengthen its logistical capabilities to sustain increasingly lengthy operations far from home shores, including the construction of larger naval replenishment ships. Defence intelligence outlet Janes, citing an unnamed Russian industry source,...",
+        "source": "South China Morning Post — Education",
+        "published": "2026-12-26T12:53:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say",
         "summary": "A Tesla private car was hit by a Rolls-Royce on Saturday afternoon outside a harbourfront shopping centre in Tsim Sha Tsui, leaving four people injured, according to police. The force said on Saturday that the crash took place outside K11 MUSEA at 2.49pm, when the Tesla was driving westbound on Salisbury Road, followed by the Rolls-Royce. “As they drove by [the shopping centre], [the Tesla] stopped due to traffic lights. The [Rolls-Royce] was suspected of hitting it,” the spokesman said. The...",
@@ -7160,7 +7021,7 @@
         "region": "east_asia"
       },
       {
-        "title": "Cousin of slain chef Jacky Liang to break news to victim’s mother in China",
+        "title": "Cousin of slain New York chef Jacky Liang to break news to his mother in China",
         "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
         "summary": "The cousin of Jacky Liang Jiecai, the Chinese immigrant chef fatally attacked at a New York subway station last month, plans to travel to southern China to break the news of his death to the victim’s 75-year-old mother. Jimmy Wu Jiming announced his plans in a statement provided to the South China Morning Post by the family’s legal team on Saturday. “My family and I will soon travel to our ancestral village in Enping, Guangdong, China, to honour Jacky’s life and memory,” Wu said. “There, in...",
         "source": "South China Morning Post — Education",
@@ -7208,9 +7069,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Hong Kong woman, 20, loses HK$130,000 worth of valuables in suspected burglary",
+        "title": "HK$1 million in cash, jewellery stolen in suspected Yuen Long burglary",
         "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary",
-        "summary": "A 20-year-old Hong Kong woman has reported the loss of valuables worth HK$130,000 (US$16,583) in a suspected burglary, after finding her front door forced open. Police received a report at 10.18pm on Friday from the woman, surnamed Cheung, who lives in a village house on Tai Shu Ha Road East in Yuen Long. She said the door had been pried open and the flat appeared to have been ransacked. Officers found that jewellery worth about HK$45,000 had been stolen, along with cash and foreign currency...",
+        "summary": "Two suspected burglary cases with losses worth more than HK$1.1 million (US$140,300) were recorded in Yuen Long over the Christmas holiday, with one happening in a private residential complex next to a railway station. A 50-year-old woman alerted police at 1.30pm on Saturday about signs of a break-in at a flat where her brother and his friend lived, with officers finding about HK$1 million worth of stolen items. A source said the targeted flat was located in a private residential estate on Kam...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T09:30:24+00:00",
         "stream": "higher",
@@ -7220,9 +7081,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Hong Kong issues frost warning on higher ground, inland New Territories on Sunday",
+        "title": "Hong Kong issues frost warning for high ground in New Territories",
         "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
-        "summary": "The Hong Kong Observatory has warned of ground frost on Sunday morning on high ground or inland in the New Territories, with temperatures expected to drop further to as low as 5 degrees Celsius (41 Fahrenheit). The forecaster said on Saturday that the weather would be mainly cloudy, with temperatures at its Tsim Sha Tsui headquarters ranging between 11 and 14 degrees. “It will be very cold over parts of the New Territories. Temperatures will be significantly lower on high ground,” it...",
+        "summary": "The Hong Kong Observatory has warned of frost on high ground or inland in the New Territories on Sunday morning, with temperatures expected to drop to as low as 5 degrees Celsius (41 Fahrenheit). The forecaster said on Saturday that an intense winter monsoon was bringing cold and very dry weather to the coast of Guangdong. “It will be very cold over parts of the New Territories. Temperatures will be significantly lower on high ground,” it said. The Observatory said temperatures could fall to as...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T08:04:13+00:00",
         "stream": "higher",
@@ -7352,9 +7213,9 @@
         "region": "east_asia"
       },
       {
-        "title": "Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday, an 18% increase",
+        "title": "Hong Kong Christmas visitor numbers up 18% as mainland Chinese arrivals surge",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-        "summary": "The number of visitors to Hong Kong over the first two days of the Christmas holiday has increased by 18 per cent compared with the same period last year, with those from mainland China up by 22 per cent. Mainland arrival numbers on Saturday had already exceeded the previous two days’ respective tallies by 4pm, with 139,081 visits recorded. Immigration statistics reviewed by the South China Morning Post on Saturday also showed that Hongkongers made 1,249,814 outbound trips on December 24 and 25,...",
+        "summary": "The number of visitors to Hong Kong on Christmas Eve and Christmas Day increased by 18 per cent from the same period last year, with arrivals from mainland China up by 22 per cent. On Saturday, more than 206,500 inbound trips by non-residents were recorded by 9pm, with mainlanders making 158,707 of them. Visitors from elsewhere accounted for 47,814. The Immigration Department also recorded 398,583 outbound trips by residents. Immigration statistics reviewed by the South China Morning Post on...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T04:40:35+00:00",
         "stream": "higher",
@@ -7441,186 +7302,6 @@
         "summary": "Rahul Sharma ran the length of Sri Lanka in six days, 13 hours and 22 minutes, setting a world record. But he still calls it a failure. “I see it as a failure, even though we got the world record,” he said. The run covered 568km (353 miles). Sharma had told people he wanted to finish in six days. Privately, he was aiming for five and a half. He had also set himself a target of 100km a day, and he fell short of it. When he reached the island’s southernmost point in late December 2025, he...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-26T03:00:17+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test",
-        "url": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-        "summary": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. The decision by the Barisan Nasional (BN) coalition to pull its support for Anwar in December capped a year in which his once-unlikely allies became increasingly fierce electoral rivals, while a series of controversies tested the prime minister and his administration’s reformist credentials. Anwar,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T03:00:10+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Members of ‘drinking club with a running problem’ dash for charity in Hong Kong",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong",
-        "summary": "Wearing Santa hats and decked out in festive gear, 131 people gathered in Sun Yat Sen Memorial Park in Hong Kong for a charity run earlier this month. The trail of the 37th Santa Hash on December 6 circled around the Central-Sheung Wan-High West area with checkpoints scattered across hiking trails, hills and busy streets. The Santa Hash and other hash club running events distinguish themselves from regular jogging clubs through an unconventional tradition, with members playfully describing...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T02:15:07+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-        "summary": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At least two explosions were heard on either side of midnight local time in the Ukrainian capital, according to Agence France-Presse journalists, about an hour after the 48-hour truce had finished. “The capital is under ballistic missile attack,” Kyiv’s Mayor Vitali Klitschko posted on Telegram shortly after midnight, urging...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T02:00:36+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "China vet treats lions, bears in ‘real-life Zootopia’ clinic, exposing wildlife vet shortage",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage",
-        "summary": "A Chinese veterinarian and his animal hospital have gone viral for treating a diverse range of animals, from household pets to lions and bears, highlighting people’s growing attachment to animals in China. Mingyu Animal Hospital, on the outskirts of Shijiazhuang in northern China’s Hebei province, became an online sensation after posting footage of a variety of animals – including lions, capybaras and marmosets – receiving treatment. The hospital earned the nickname “real-life Zootopia”. Its...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T02:00:14+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Why Hong Kong-based expats are looking to build up overseas property portfolios",
-        "url": "https://www.scmp.com/business/article/3379304/why-hong-kong-based-expats-are-looking-build-overseas-property-portfolios",
-        "summary": "Welsh teacher Huw Alexander has invested in stocks in Hong Kong, his adopted home of seven years, but said he always felt the pull of adding “some bricks and mortar” to his assets. In October, the 30-year-old took the plunge and paid about £250,000 (US$319,250) for a 456-square-foot flat at the Priors Gate development in Birmingham, a city northwest of London, which is set to be completed in September. “I did look at a few different markets but the UK seems the safest long term, and I’m more...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T02:00:11+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-        "summary": "North Korean leader Kim Jong-un attended the grand ⁠opening of a ⁠ski resort with his family, celebrating what state media said on Saturday was a reminder of the “level of civilised life” he wants to provide for the people. Kim praised the ‌scenic Samjiyon mountain resort near the border with China as an accomplishment of “a high level of qualification”, proving the success of the ruling Workers’ Party’s revolutionary construction policy, KCNA state news agency said. “He hoped that the area will...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T01:30:11+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Revived Trump-Xi bromance caps a year of showman diplomacy",
-        "url": "https://www.scmp.com/opinion/china-opinion/article/3379003/revived-trump-xi-bromance-caps-year-showman-diplomacy",
-        "summary": "Picture hosting a summit with the heads of the world’s leading political and economic powers on your own property, with a gold-plated statue of yourself at the entrance. Normally, this would be the stuff of Hollywood, not actual track-one diplomacy. That was exactly the spectacle orchestrated by US President Donald Trump, though, when the Group of 20 nations converged on the Trump National Doral resort in Doral, Florida, on December 14 and 15. The summit was the first in the United States since...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T01:30:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago",
-        "summary": "Hongkonger Joslyn Pang Kwan-yi was on her third day on the Camino de Santiago, a medieval pilgrimage route ending in Spain, when the boardwalk she was strolling along in northern Portugal came to an abrupt end. Her map directed the 25-year-old towards the sea, leaving her puzzled. “We looked around to see why, thinking we had missed a sign on the path or wondering if we were expected to swim,” she said. “At that moment you feel like you have been driven to a dead end.” Looking ahead, she saw two...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T00:30:07+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379343/china-ramps-studies-goguryeo-and-balhae-kingdoms-amid-cultural-security-push",
-        "summary": "Two universities in northeastern China have opened research centres dedicated to Goguryeo and Balhae, ancient kingdoms at the centre of a historical dispute between China and the Koreas. Yanbian University, in the city of Yanji in Jilin province’s Yanbian Korean autonomous prefecture bordering North Korea, unveiled its Goguryeo Balhae Research Institute earlier this month, alongside a national forum attended by more than 100 scholars from over 30 universities, research institutes and museums. In...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T00:00:12+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "AirAsia hinted the worst was over. A day later it cut 250 jobs",
-        "url": "https://www.scmp.com/week-asia/economics/article/3379082/airasia-hinted-worst-was-over-day-later-it-cut-250-jobs",
-        "summary": "Oscar Joseph Ramos Jnr’s first inkling that he had lost his job as an AirAsia Philippines pilot came when he returned home from a flight to find he was locked out of the company intranet. It was November 24 and just a few hours earlier, the management of the regional airline’s Philippine subsidiary had held an all-hands meeting and warned staff cuts were coming. Low-cost carriers across Southeast Asia have endured a blizzard of bad news in recent months, as soaring fuel prices, currency...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-26T00:00:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-        "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-        "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking the re-election of President Bola Tinubu in January’s election. The group said that although its...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T23:26:01+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-        "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
-        "summary": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British moves to bring in safeguards for AI development this year, hosting summits of senior figures from global companies to discuss the issue and telling them that the technology posed existential ‌dangers. Earlier on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T16:56:47+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-        "summary": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, 79, and her now-banned Awami League party can stage a comeback, while threatening fresh unrest in a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T14:46:57+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Can China-Russia ties survive a shifting balance of power?",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
-        "summary": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned. Still, that shifting dynamic made a repeat of Cold War patterns unlikely, the observer and a second analyst said, pointing instead to a three-way relationship with the United States shaped by mutual restraint. Li Xing, a professor of history at Beijing Normal University, said China-Russia ties remained cooperative, supported by mature...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T14:00:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
-        "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.5 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-25T12:52:44+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -8070,6 +7751,30 @@
     ],
     "north_america": [
       {
+        "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
+        "url": "https://www.the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off/",
+        "summary": "Fewer than 2,000 teaching positions are vacant in Mississippi — a dramatic decline from last year, when twice as many jobs were unfilled. The Mississippi Department of Education announced the new numbers, drawn from surveys, on Thursday at the state Board of Education’s final meeting of the year. The surveys indicate that retention and recruitment […]",
+        "source": "The 74 Million",
+        "published": "2026-12-26T17:30:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+        "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
+        "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+        "source": "New York Times — Education",
+        "published": "2026-12-26T13:04:49+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
         "title": "Fixing American Education, One Child at a Time",
         "url": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
         "summary": "If you want to help struggling kids bewildered by math, here’s your chance.",
@@ -8102,18 +7807,6 @@
         "stream": "school",
         "streams": [
           "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-        "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-        "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
-        "source": "New York Times — Education",
-        "published": "2026-12-26T08:00:07+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "north_america"
       },
@@ -8534,18 +8227,6 @@
         "stream": "edtech",
         "streams": [
           "edtech"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct",
-        "url": "https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html",
-        "summary": "A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.",
-        "source": "New York Times — Education",
-        "published": "2026-12-21T23:25:37+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "north_america"
       }
