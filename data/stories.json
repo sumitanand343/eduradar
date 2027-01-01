@@ -314,6 +314,18 @@
     ],
     "school": [
       {
+        "title": "Opinion: Democracy Doesn’t Begin at 18",
+        "url": "https://www.the74million.org/article/democracy-doesnt-begin-at-18/",
+        "summary": "In the days since the midterms, I’ve been thinking about a question that can get lost in conversations about voter turnout: Where do young people who are still too young to cast a ballot fit into our democracy? Before I could even vote, I understood the importance of political participation. In 2014, I saw myself […]",
+        "source": "The 74 Million",
+        "published": "2027-01-01T11:30:00+00:00",
+        "region": "north_america",
+        "streams": [
+          "school"
+        ],
+        "stream": "school"
+      },
+      {
         "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
         "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
         "summary": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no need for separate teachers for subjects at primary level",
@@ -583,18 +595,6 @@
         "summary": "California has an unprecedented opportunity to bring billions of additional dollars in urgently needed educational support to its students and families without taking a single dime from the state’s public school budget. To seize it, Gov. Gavin Newsom must join 34 other states and opt California into the new Federal Scholarship Tax Credit program by […]",
         "source": "The 74 Million",
         "published": "2026-12-22T13:30:00+00:00",
-        "region": "north_america",
-        "streams": [
-          "school"
-        ],
-        "stream": "school"
-      },
-      {
-        "title": "Our 16 Most Read, Powerful and Talked-About Education Essays of 2026",
-        "url": "https://www.the74million.org/article/our-16-most-read-powerful-and-talked-about-education-essays-of-2026/",
-        "summary": "For the first time since we at The 74 started compiling our annual year-end roster of most read, talked-about and impactful essays, op-eds with a local focus were the top attention-getters by a huge margin. Whether it was the proposed end of high school graduation exams in New Jersey, success in engaging students in Washington, […]",
-        "source": "The 74 Million",
-        "published": "2026-12-22T11:30:00+00:00",
         "region": "north_america",
         "streams": [
           "school"
@@ -1050,6 +1050,366 @@
     ],
     "higher": [
       {
+        "title": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
+        "summary": "In early December, as Donald Trump rolled out the red carpet for visiting world leaders and welcomed Xi Jinping to a private dinner at the Trump Doral club in Miami, changes were already rippling through his administration and inner circle. The sudden departures in the wake of the Republican defeat in the midterm elections have raised questions about whether Trump’s second term is heading towards the kind of instability that marked his first, when senior staffers were repeatedly and often...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T14:00:26+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
+        "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting The US and China had agreed to extend their trade truce by six months, US President Donald Trump said, days after he met with Chinese leader Xi Jinping in Miami. Read the full story here. 2. Chinese Princeton PhD...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T14:00:17+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Ukraine to get first Swedish combat jets in February",
+        "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+        "summary": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable of shooting down the Russian glide bombs that are causing extensive destruction in areas close to the front line, he said in a video message broadcast from Kyiv. Also, Ukraine is in talks with the US regarding the delivery of 100 new F-16 fighter jets, he said, though Zelensky did not provide further...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T13:01:00+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
+        "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
+        "summary": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years. Retail and restaurant chains with origins in China now operate 1,165 outlets in the US, according to a report by independent research firm Twoshoe Labs. The report found that 90 China-origin chains had operations across 47 US states, as well as Washington and Puerto Rico. Roughly...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T13:00:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "US AI models are pulling ahead, but Beijing still has an edge",
+        "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+        "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth. In December, a separate assessment by the China...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T12:30:06+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+        "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+        "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s Day. It was published a day after the Standing Committee of the National People’s Congress, the top legislative body, removed former Shanghai party chief Chen Jining and other officials who are under investigation, including former Beijing vice-mayor Xia Linmao and Shenzhen’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T12:19:15+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Germany mulls ban after fireworks kill 2 over New Year",
+        "url": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
+        "summary": "At least two people died in fireworks accidents as Germany rang in the new year, authorities said late on Thursday and early on Friday, prompting debate over the country’s liberal pyrotechnics laws. Unlike countries such as France, Australia or the United States – where private fireworks are either largely banned or heavily restricted – Germany has a tradition of amateur pyrotechnics for the big night. A 39-year-old man in Saterland in northern Germany suffered fatal head injuries, local media...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:49:36+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Fatal Kowloon Peak landslide: 9 more charged",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380080/fatal-kowloon-peak-landslide-9-more-charged",
+        "summary": "Nine more people have been charged with offences including breaching a condition of stay in connection with unauthorised slope works that triggered a fatal landslide on Hong Kong’s Kowloon Peak. Police said on Friday that, among a group of people arrested earlier over the works at Fu Yung Pei Village, a mainland Chinese man, 31, and two foreign women, aged 28 and 30, had been provisionally charged with one count of breaching a condition of stay. Another mainland man, 57, and five foreign men,...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:22:04+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+        "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin, China’s ambassador in Cuba, lashed out at the United States over the attacks and pledged Beijing’s firm support for the Cuban people. “Energy storage equipment supporting 85-megawatt photovoltaic power stations has been successfully connected to the grid in Cuba with China’s help....",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:05:47+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
+        "summary": "Bipartisan legislation signed into law by US President Donald Trump on December 30 is expected to add further tension to the already fragile relationship between Beijing and Washington over the issue of arms sales to Taiwan. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (Porcupine) Act essentially grants Taiwan the same top-tier treatment for US arms transfers enjoyed by Washington’s closest allies. The bipartisan bill was introduced by US senators on May...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:00:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "From champagne to jail: inside Singapore Changi Airport’s unruly passenger problem",
+        "url": "https://www.scmp.com/week-asia/people/article/3380076/champagne-jail-inside-singapore-changi-airports-unruly-passenger-problem",
+        "summary": "As Singapore cements its reputation as one of the world’s most seamless aviation hubs, a string of outbursts at Changi Airport has thrust the treatment of frontline workers into the spotlight. On Tuesday, Australian Audra May Pettett, 56, was jailed for three weeks after she hurled vulgarities at Immigration and Checkpoints Authority officers and slapped an officer’s thigh at Terminal 3 in August. Pettett felt unwell after drinking two to three glasses of champagne before her flight to Brisbane,...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:36:02+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong’s 2026 mean temperature of 24.8 degrees ties 2024 as warmest year on record",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380074/hong-kongs-2026-mean-temperature-248-degrees-ties-2024-warmest-year-record",
+        "summary": "Hong Kong’s annual mean temperature reached 24.8 degrees Celsius (76.6 Fahrenheit) in 2026, tying 2024 as the city’s warmest year since records began in 1884. The Hong Kong Observatory said on Friday that the figure made 2026 one of the warmest years on record. According to the forecaster’s records, the city’s annual mean temperature first hit 24 degrees in 1998 and has soared above it eight times between 2015 and 2026. The years 2024 and 2026 are at the top of the chart with an annual mean...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:23:56+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3380071/new-year-travellers-stuck-over-10-hours-cathay-flight-taipei-delayed",
+        "summary": "A Cathay Pacific Airways flight from Taipei to Hong Kong was delayed by more than 10 hours on Friday due to a technical issue, frustrating passengers travelling for the New Year holiday. Flight CX407, operated by a Boeing 777-300, was scheduled to leave Taiwan Taoyuan International Airport at about 8am but was later rescheduled to 6.30pm, according to the flight status page on Cathay’s website. The airline apologised for the delay and the inconvenience caused, and thanked customers for their...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:02:43+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380053/china-brave-mother-gathers-local-leads-alerts-police-rescue-son-cambodia-scam-gang",
+        "summary": "A mother in eastern China has touched hearts across the internet after travelling alone to Cambodia four times over 520 days in search of her missing son. Zhu Youqing, who runs a flower shop with her husband in Shaoxing, Zhejiang province, reported her eldest son, Wu, missing in July 2025. According to mainland Chinese media reports, the then-19-year-old had been searching online for a summer job when a stranger promised him a high-paying position. Telling his parents he was going to work in a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:20+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
+        "url": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
+        "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air Force had ordered the tankers, citing a Russian industry source who said the first aircraft was expected in 2027. The source did not disclose the number ordered, and neither Beijing nor Moscow has publicly confirmed the...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:17+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+        "url": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+        "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sander. Packed with office towers, the mall hosts a full line-up of high-end brands. On regular workdays, crowds pass through to grab food and coffee, but few people step inside those luxury...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:12+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+        "url": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+        "summary": "The deepening rift within Malaysia’s government has turned royal authority into a competing source of political legitimacy for Prime Minister Anwar Ibrahim and his embattled coalition partner Umno, complicating efforts to reconcile differences, analysts warn. In his New Year’s Eve address, Anwar pressed on with government business despite an unresolved cabinet dispute, piling pressure on United Malays National Organisation president Ahmad Zahid Hamidi. Anwar’s decision to push forward with a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T09:00:18+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+        "summary": "The year 2027 is shaping up to be consequential for Hong Kong’s politics, as the city not only commemorates the 30th anniversary of its return to Chinese rule but also holds both its next top leadership race and the municipal-level district council polls. Here are five things to watch in Hong Kong politics in 2027. 1. Chief executive election Hong Kong’s powerful 1,500-member Election Committee is set to select the city’s next chief executive in March. The successful candidate will assume office...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T09:00:12+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong caps 2026 with record 360 million passenger trips as arrivals jump 11%",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380054/hong-kong-caps-2026-record-360-million-passenger-trips-arrivals-jump-11",
+        "summary": "Hong Kong registered more than 360 million inbound and outbound passenger trips in 2026, a record, as arrivals from outside mainland China grew 4 per cent despite a turbulent global environment. Total passenger traffic through the city’s sea, land and air checkpoints rose more than 9 per cent year on year, the Immigration Department said on Friday. Visitor arrivals were the highest since the Covid-19 pandemic. Secretary for Culture, Sports and Tourism Rosanna Law Shuk-pui said arrivals jumped a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:48:18+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Focusing on Ocean Park’s finances ignores its scientific potential",
+        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379944/focusing-ocean-parks-finances-ignores-its-scientific-potential",
+        "summary": "Hong Kong is hearing the wrong story about Ocean Park. Focusing too much on dollars and cents ignores the true value it can provide to the city. In March, a veterinary team at Ocean Park operated on a cownose ray whose stomach had ruptured. Scans showed foreign material in its body cavity. The team spent about two hours removing the material and repairing the stomach wall. The park’s director of veterinary services Paolo Martelli said he knew of no earlier case of such a repair in this...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:30:09+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+        "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. Known domestically as Xiaohongshu, the company is driving that push through Dots Studio, its artificial intelligence division, and its AI search platform Dots – a name it happens to share with US start-up OpenAI’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:00:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
+        "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that it had carried out about 490 inspections in an operation code-named “Kinetic”, from November 15 to 28 and December 18 to 31 last year. The inspections led to 97 fixed penalty notices. “Prohibition on possessing specified...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:58:09+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
+        "summary": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People’s Liberation Army (PLA) garrison compound, with many saying they relished a rare glimpse inside the military site. Families with children, elderly residents and young people formed long queues outside Ngong Shuen Chau Barracks on Stonecutters Island on Friday morning. The garrison opened its doors to individual visitors on the first day of a year-long programme of holiday openings. Ho...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:30:08+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+        "url": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+        "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on Tuesday that he had already spent weeks in intensive care in December due to heart failure, after struggling for years with multiple diseases. “For nearly three years, as he battled uraemia and coronary heart disease, he never sank into despair but faced his...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:00:14+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Zheng Qinwen’s AI start-up investment; IShowSpeed visits Malaysia: SCMP’s 7 highlights",
+        "url": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
+        "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Chinese tennis star hits an ace with investment in US$1b AI start-up A venture capital platform linked to the family of tennis ace Zheng Qinwen has invested in a high-flying artificial intelligence start-up, as the 24-year-old joins a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T06:41:29+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+        "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside residents of neighbouring villages to search for survivors and assist in rescue operations, officials said. The figures released by authorities have varied. Federal minister Jitendra Singh said Thursday that at least 65...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T06:18:54+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Hong Kong’s New Year’s Day buzzes with drones, lion dances, babies and PLA open day",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
+        "summary": "Hong Kong marked New Year’s Day with drone and lion dance shows and welcomed its first babies of 2027 shortly after midnight, as officials highlighted the 30th anniversary of the city’s return to Chinese rule and pledged to contribute further to national development. Tsim Sha Tsui was among the most popular festive spots on Friday, with visitors photographing the Avenue of Stars, strolling along the Victoria Harbour waterfront, and watching dragon and lion dances and a drone show, one of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:31:51+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+        "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+        "summary": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and pivot towards industrial, healthcare and consumer plays. While regulatory approvals from Beijing and lower valuations remained hurdles, they also said high-quality issuers with clear paths to profit...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:11:10+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
+        "summary": "The Hong Kong government should focus on nurturing young professionals in its review and reform of a fund supporting the film sector, experts have said, adding that the grants are vital to bringing new blood into the industry. However, other industry figures have called on officials to prioritise speaking to large-scale film investors, who say a commercially successful industry will naturally attract new talent. Culture minister Rosanna Law Shuk-pui last month said that the overhaul would cover...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:08:44+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+        "url": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+        "summary": "As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to swell offshore liquidity, trade flows alone could not anchor lasting global demand, said Bruno S. Sergi, a Harvard University instructor specialising in development economics and emerging markets. “The challenge is...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:00:12+00:00",
+        "region": "east_asia",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
         "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
         "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
         "summary": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom said in November he was commuting all death sentences across California to life imprisonment, renewing the spotlight on the death penalty in the United States, one of the few wealthy countries to retain capital punishment. But the Democratic governor, who is widely expected to make a run for the White...",
@@ -1112,7 +1472,7 @@
       {
         "title": "At least 5 babies born in Hong Kong in first 20 minutes of New Year’s Day",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3380014/least-5-babies-born-hong-kong-first-20-minutes-new-years-day",
-        "summary": "Hong Kong welcomed at least five babies into the world in the first 20 minutes of New Year’s Day, with a boy born at the stroke of midnight becoming the latest addition to a family of five. The baby, weighing 3.04kg (6.7lbs), was delivered naturally at CUHK Medical Centre, a private teaching hospital owned by the Chinese University of Hong Kong. He is his parents’ third child. Seven minutes later, a girl weighing 3.19kg was born at Pamela Youde Nethersole Eastern Hospital in Chai Wan, becoming...",
+        "summary": "Hong Kong welcomed at least five babies in the first 20 minutes of New Year’s Day, including a boy born at the stroke of midnight who became the fifth member of his family. The baby, who weighed 3.04kg (6.7lbs), was delivered naturally at CUHK Medical Centre, a private teaching hospital owned by the Chinese University of Hong Kong. He is his parents’ third child. His parents, Mr and Mrs Tsoy, both 37, said they had not expected him to arrive three weeks before his January 21 due date, let alone...",
         "source": "South China Morning Post — Education",
         "published": "2027-01-01T03:13:40+00:00",
         "region": "east_asia",
@@ -1268,7 +1628,7 @@
       {
         "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
         "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-        "summary": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on...",
+        "summary": "US President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive ⁠parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a tariff of 35 per cent according to value. For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Mexico-Canada...",
         "source": "South China Morning Post — Education",
         "published": "2026-12-31T22:50:16+00:00",
         "region": "east_asia",
@@ -1302,138 +1662,6 @@
         "stream": "higher"
       },
       {
-        "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
-        "url": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
-        "summary": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons. Kosinski, who joined the University of Hong Kong Business School as a visiting professor in August, has been trying to understand how large language models (LLMs) function and reason since before the release of modern AI chatbots. “In AI, the leadership so far was in the Bay...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T22:00:18+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "India is happy to manufacture for the West – but it won’t cut China out",
-        "url": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
-        "summary": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West raised a glass to life after Chinese factories. Yet by December 28, more than 300 Chinese suppliers had set up shop at a trade fair in Mumbai, selling everything from textiles to machinery. Many in the West welcome India’s factories. But India isn’t walking away...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T21:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-        "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-        "summary": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told French citizens in his 10th and final new year speech. “Each day, I have tried to keep the commitments I made to you.” Macron was elected in 2017 as a fresh-faced moderniser, but after ‌two terms and nearly a decade in power, the Europhile centrist leaves...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T21:15:29+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-        "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-        "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least 2042. The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T20:39:45+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-        "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-        "summary": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been married by now, perhaps even a father. “It has been five years. As Shaoxiong’s mother, I often dream of him,” Li said in an interview. “His passing was the cruellest blow, one that devastated our whole family.” On November 9, 2021, Li’s son Zheng Shaoxiong was...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T20:03:41+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "World welcomes 2027 with fireworks and fanfare",
-        "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-        "summary": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia were among the first to kick off global New Year’s celebrations with fireworks that included Sydney’s biggest-ever harbour display amid heightened security following the country’s worst mass shooting in decades a year ago. As the stroke of midnight swept inexorably westward from one time zone to the next,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T17:29:24+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Yacht catches fire off Hong Kong’s Kwun Tong before New Year’s Eve fireworks",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379992/yacht-catches-fire-hong-kongs-kwun-tong-new-years-eve-fireworks",
-        "summary": "A yacht caught fire less than an hour before Hong Kong’s New Year’s Eve fireworks display over Victoria Harbour, with 14 people evacuated. Police received multiple reports at about 11.30pm on Thursday about a burning boat off Kwun Tong Public Pier. Firefighters and marine police were sent to put out the fire and evacuate the 14 people on board. They were taken by a police boat to Kwun Tong pier, where ambulances were waiting. Officers suspected the engine could have caught fire. The Fire...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T16:59:21+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
-        "summary": "Hong Kong Adventist Hospital has revealed that a data breach reported last month was far larger than first thought, spanning two hospitals and compromising personal data for 646,000 people at one site and 965,000 at the other. The Health Bureau said it was highly concerned about the incident. As a precaution, it immediately suspended the connection between the hospital and its eHealth system. The private hospital said on Thursday night that a thorough investigation of the Stubbs Road leak...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T16:08:36+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
-        "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
-        "summary": "Iran is preparing for two more years of “no war, no peace” during the remainder of President Donald Trump’s term as it seeks to weaken the US capacity to resume large-scale hostilities, according to a regional security analyst. The fragile stalemate between the two combatants could soon unravel, however, with Trump reportedly weighing a resumption of major military operations against Iran and Tehran warning on Thursday that renewed fighting could engulf the wider Middle East. Ali Alfoneh, a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:45:56+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-        "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-        "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and Beijing. The year also saw US Marines on Okinawa receive new truck-mounted anti-ship missile launchers, adding American firepower near waters the Chinese navy uses to reach the open Pacific. Some of Washington’s most ambitious weapons, however, remain further from...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:30:07+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-        "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-        "summary": "President Xi Jinping applauded China for its economic resilience, pointed ahead to the Communist Party’s national congress and called for all-out efforts to build a “world-class military” in his annual televised New Year’s address on Thursday. Xi noted that the party would hold its five-yearly national congress in 2027 to map out a “grand blueprint for Chinese modernisation”. “We must unite as one, forge ahead with determination and do solid work across all fronts to welcome the successful...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:12:02+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
         "title": "Year in review 2026: South Asia’s biggest international education stories",
         "url": "https://thepienews.com/year-in-review-2026-south-asias-biggest-international-education-stories/",
         "summary": "As visa refusals rose for South Asian applicants to the UK and Australia, overseas universities opened campuses in India and Sri Lanka, Nepal tightened oversight of study abroad agents, Pakistan widened access to foreign degrees and New Delhi struck deals on student mobility and research. The post Year in review 2026: South Asia’s biggest international education stories appeared first on The PIE News .",
@@ -1452,246 +1680,6 @@
         "source": "PLOS ONE — Education Research",
         "published": "2026-12-31T14:00:00+00:00",
         "region": "global",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Ocean Park separates panda Ying Ying from her twin cubs after she pushes one away",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379984/ocean-park-separates-panda-ying-ying-her-twin-cubs-after-she-pushes-one-away",
-        "summary": "Hong Kong’s Ocean Park has temporarily separated twin giant panda cubs from their mother after online footage showed her growling at and swatting one of them, appearing to push it away. The theme park in Wong Chuk Hang said on Thursday that adult “Ying Ying” had behaved differently from her usual interactions with her two-year-old cubs, “Jia Jia” and “De De”. The park said she had driven away De De, the younger of the twins. “To ensure the safety and animal welfare of the three giant pandas, the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:40:14+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
-        "summary": "A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce. Global shipment volumes of multilayer ceramic capacitors (MLCCs) – critical parts that regulate electrical currents in products ranging from smartphones to data centres – are projected to edge down 1 per cent year on year in 2027, TrendForce data released on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:30:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Ex-lawmaker Lo Wai-kwok takes the reins of Hong Kong’s new building maintenance body",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379978/ex-lawmaker-lo-wai-kwok-takes-reins-hong-kongs-new-building-maintenance-body",
-        "summary": "A former lawmaker for the engineering sector will take the reins of a new Hong Kong government body set up to support owners in renovating their buildings under an overhaul triggered by the deadly Tai Po fire in November 2025. The Development Bureau announced on Thursday that Lo Wai-kwok, 74, will chair the board of the Building Maintenance Support and Services Council for three years from Friday. The government also appointed six official and nine non-official board members from the building,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:02:55+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
-        "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-        "summary": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all Hungarians. Hungary’s largest ‌ethnic minority, the Roma have long suffered poverty and discrimination, with a court jailing four neo-Nazis for killing Roma families in a spree of racist violence in 2008 and 2009 that shocked the country at the time. Police...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:34:45+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "A China-hawkish US Congress will test American dream for Asian-Americans",
-        "url": "https://www.scmp.com/opinion/world-opinion/article/3379715/china-hawkish-us-congress-will-test-american-dream-asian-americans",
-        "summary": "Come January 3, a Democrat-led Congress could pose a challenge not only to China but also to Asian-Americans living in the United States. The Democrats’ midterm victory was one of the largest electoral waves in recent American political history. While affordability was widely cited as the primary driver, the swing was also seen as a repudiation of US President Donald Trump’s “Make America Great Again” movement – particularly its hardline anti-immigration agenda and the aggressive enforcement...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
-        "url": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
-        "summary": "People’s Liberation Army activities around Taiwan dropped in 2026, reversing the steady escalation seen in recent years. From August 2022 to the end of 2025, fighter jets, warships and coastguard vessels approached the island on almost a daily basis. This year’s reversal, which was especially marked with regard to aerial activities, was attributed to a number of reasons. Analysts cited the stabilisation of relations between Beijing and Washington, changes to the PLA’s training and the possible...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:08:23+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Hong Kong welcomes 2027 as John Lee says city will ‘shine even brighter’",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
-        "summary": "Hong Kong’s leader has vowed that the city will “shine even brighter” as it marks the 30th anniversary of its return to Chinese rule in 2027, pledging to drive economic growth and improve livelihoods, while crowds packed both sides of Victoria Harbour for the New Year’s Eve fireworks. In a New Year video address on Thursday, Chief Executive John Lee Ka-chiu said that 2027 would be a pivotal moment to celebrate the success of the “one country, two systems” framework. “I thank President Xi...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:02:05+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-        "url": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-        "summary": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to reassure Beijing of his desire to avoid confrontation could paradoxically increase the risk of a cross-strait war, raising questions about the reliability of Taiwan’s most important security partner. US news outlet Axios reported on Sunday that a text message...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:31:53+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
-        "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
-        "summary": "Political unrest in Bangladesh following ousted leader Sheikh Hasina’s failed bid to re-enter the country could undermine international confidence in its garment industry just as India stands to gain greater access to Western markets through new trade agreements, according to analysts. The stakes are high for Bangladesh, with garments accounting for more than 80 per cent of its export earnings, 10 per cent of its economic output and 4 million jobs. Bangladeshi authorities rebuffed Hasina’s bid...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:30:15+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-        "summary": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days. Attackers were found to be exploiting flaws in corporate office, financial and payment systems – as well as weak authentication – to forge payment instructions and make unauthorised transfers, the Network Security Threat and Vulnerability Information Sharing...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:30:09+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
-        "url": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
-        "summary": "Deadline: Varies Applications for the GREAT Scholarships 2027-2028 are now open. The GREAT Scholarships, launched by the British Council’s Study UK campaign together with a number of other UK universities, supports students from 18 countries to access world-class UK higher education opportunities. In the 2027-28 academic year, over 150 scholarships are offered by over 75 [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T11:28:25+00:00",
-        "region": "global",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "2026 – China’s year of intensive, strategic major-power diplomacy",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
-        "summary": "China spent 2026 on an intense schedule of high-level diplomacy to stabilise ties with major powers as changes in US foreign policy generated upheaval around the world. Despite a series of diplomatic advances, Beijing faced persistent structural and geopolitical headwinds throughout the year. China-US ties China and the United States ended 2025 with the threat of an escalation in their trade war but pivoted towards managed engagement in 2026, with the presidents of the two countries holding an...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:03:21+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Trump slaps 15% tariff on copper imports",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-        "summary": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence boom, making it vital in the race to dominate the technology. The new tariff, announced by the White House late on Wednesday, takes effect from Friday, and will double to 30 per cent in January 2028. “Copper is being imported into the United...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T10:31:51+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-        "summary": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter storm in more than half a century, with heavy snowfall and rain reported since Friday. Jammu and Kashmir Deputy Chief Minister Surinder Kumar Choudhary said “28 bodies have been found so far” and 60 people were still missing after the avalanche struck the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T10:23:12+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Retired Chinese forensic doctor unafraid of bounty, turns decades of lessons into bestsellers",
-        "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3379957/retired-chinese-forensic-doctor-unafraid-bounty-turns-decades-lessons-bestsellers",
-        "summary": "A veteran Chinese forensic doctor says he has a bounty on his head for daring to speak the truth, but insists he is unafraid because he has “lived a fulfilling life.” Liu Liang, 65, retired from the Department of Forensic Medicine at Huazhong University of Science and Technology in March. After retiring, he published his first book, The Truth Will Not Remain Silent, which draws on the 4,000 cases he handled during his 43-year career, presenting them as cautionary tales. The book sold 500,000...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T10:05:06+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Mind the gap: Hong Kong’s construction industry riddled with faults in 2026",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379935/mind-gap-hong-kongs-construction-industry-riddled-faults-2026",
-        "summary": "From defective lifts in public housing estates and a HK$13.5 billion (US$1.72 billion) hospital block to under-reinforced luxury villas, 2026 was a year that tested residents’ faith in Hong Kong’s building standards. Many of the faults surfaced through complaints by residents and buyers rather than the oversight of industry gatekeepers, turning a wave of site lapses into a reckoning over regulation and accountability. The South China Morning Post looks at the major construction scandals and...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T10:00:18+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Iron fist against corruption and countdown to 21st party congress: 2026 in China politics",
-        "url": "https://www.scmp.com/news/china/article/3379916/iron-fist-against-corruption-and-countdown-21st-party-congress-2026-china-politics",
-        "summary": "We have put together stories from our reporting on the events that made a mark on Chinese politics this year. If you would like to see more of our reporting, please consider subscribing. 1. No warning, no mercy: why China moved fast to topple Chen Jining Just days after President Xi Jinping returned to Beijing from the Asia-Pacific Economic Cooperation (Apec) leaders’ meeting and bilateral engagements in Shenzhen, the ruling Communist Party’s anti-corruption watchdog struck at the top office in...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T09:30:08+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
-        "url": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
-        "summary": "Myanmar President Min Aung Hlaing’s visit to China this week could strengthen his government’s position ahead of February’s peace talks, but analysts say Beijing’s considerable influence over ethnic armed groups may do little to persuade the country’s powerful rebel armies to come to the table. Even as Min Aung Hlaing was in China, three major armed groups, including the Kachin Independence Army (KIA), which controls territory along the Chinese border, stayed away from preliminary peace talks...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T09:00:29+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "AI, 6G and chips: Hong Kong institutions pitch plans for university town sites",
-        "url": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
-        "summary": "Research into 6G networks, AI-powered manufacturing and future semiconductor modelling feature among proposals from 10 higher education institutions vying for sites in Hong Kong’s Northern Metropolis university town, as the deadline for applications closed on Thursday. All eight publicly funded universities and two self-financing institutions have joined the race for land, pitching revamped curriculums for the artificial intelligence (AI) era alongside partnerships with technology enterprises...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T08:07:49+00:00",
-        "region": "east_asia",
-        "streams": [
-          "higher"
-        ],
-        "stream": "higher"
-      },
-      {
-        "title": "Legco weighs probe as lawmaker Johnny Ng’s links to landslide site owner deepen",
-        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379933/legco-weighs-probe-lawmaker-johnny-ngs-links-landslide-site-owner-deepen",
-        "summary": "Hong Kong’s legislature will consider whether an investigation is necessary after further links emerged between lawmaker Johnny Ng Kit-chong and the owner of the land where a fatal landslide occurred, which has been tied to unauthorised slope works. Ng has been drawn into controversy over his ties to Benson Wang, sole director of Fu Yung Pei Village Group, which owns the Kowloon Peak lot where a landslide buried an illegal worker alive on Monday. Wang on Thursday was charged with employing...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T08:03:32+00:00",
-        "region": "east_asia",
         "streams": [
           "higher"
         ],
@@ -2003,6 +1991,18 @@
         "summary": "At a QS conference in London, university and business leaders said universities must organise around the needs of their cities. They warned that Manchester's model took decades to build and can't simply be copied. The post Manchester VC makes the case for civic universities appeared first on The PIE News .",
         "source": "The PIE News",
         "published": "2026-12-23T12:35:18+00:00",
+        "region": "global",
+        "streams": [
+          "higher"
+        ],
+        "stream": "higher"
+      },
+      {
+        "title": "Academics seek Zohran Mamdani’s help to rescue historic New York university",
+        "url": "https://www.ft.com/content/0a4dc592-f459-4bd8-b119-aceeee2603a9?syn-25a6b1a6=1",
+        "summary": "The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses",
+        "source": "Financial Times — Education",
+        "published": "2026-12-23T12:00:07+00:00",
         "region": "global",
         "streams": [
           "higher"
@@ -2581,6 +2581,18 @@
         "summary": "Discover how a Learning and Development strategy can align employee skills with business goals for improved performance. This post was first published on eLearning Industry .",
         "source": "eLearning Industry",
         "published": "2026-12-31T20:00:51+00:00",
+        "region": "global",
+        "streams": [
+          "edtech"
+        ],
+        "stream": "edtech"
+      },
+      {
+        "title": "Human‐labelled feedback signals more investment: Explaining differential perceptions of AI vs. human instructor feedback",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70099?af=R",
+        "summary": "British Journal of Educational Technology, EarlyView.",
+        "source": "British Journal of Educational Technology (Wiley)",
+        "published": "2026-12-31T14:56:24+00:00",
         "region": "global",
         "streams": [
           "edtech"
@@ -3514,18 +3526,6 @@
         "stream": "edtech"
       },
       {
-        "title": "AI for schools: What families and schools can expect from Microsoft",
-        "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
-        "summary": "This fall, Microsoft became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers. Today we are building on that commitment and publishing “Understanding AI for Schools” a plain-language guide that explains how our education AI products work and what control schools have over them. The post AI for schools: What families and schools can expect from Microsoft appeared first on Microsoft Education Blog .",
-        "source": "Microsoft Education — Blog",
-        "published": "2026-12-09T16:45:29+00:00",
-        "region": "global",
-        "streams": [
-          "edtech"
-        ],
-        "stream": "edtech"
-      },
-      {
         "title": "Lifelong Learning Week 2026: Rethinking AI in Education: Teachers’ Well-being and Inclusion at the Centre",
         "url": "https://efvet.org/lifelong-learning-week-2026-rethinking-ai-in-education-teachers-well-being-and-inclusion-at-the-centre/",
         "summary": "Brussels, 3 December 2026 How can education systems integrate artificial intelligence while ensuring that teachers remain supported, confident and at the centre of the learning process? This question shaped a discussion organised by the European Forum of Technical and Vocational Education and Training (EfVET) and the Association for Teacher Education in Europe (ATEE), as […] The post Lifelong Learning Week 2026: Rethinking AI in Education: Teachers’ Well-being and Inclusion at the Centre appeared first on EfVET .",
@@ -3542,11 +3542,83 @@
     ],
     "policy": [
       {
+        "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+        "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+        "summary": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+        "source": "New York Times — Education",
+        "published": "2027-01-01T14:00:05+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Why did UGC drop 43 papers from CUET-PG?",
+        "url": "https://www.thehindu.com/education/why-did-ugc-drop-43-papers-from-cuet-pg/article71880241.ece",
+        "summary": "The major reduction has been for the Acharya papers, which cover traditional Indian studies and are mainly in Sanskrit, with 25 papers having been discontinued and only one paper on offer this year.",
+        "source": "The Hindu — Education",
+        "published": "2027-01-01T13:15:10+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Chiang Mai festival charged for illegal release of sky lanterns",
+        "url": "https://www.bangkokpost.com/learning/easy/3380414/chiang-mai-festival-charged-for-illegal-release-of-sky-lanterns",
+        "summary": "Officials of Chiang Mai’s Mae On district have filed four charges against Chiangmai CAD Khomloy Sky Lanterns Festival for allegedly allowing sky lanterns to be released during New Year celebrations without permission.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2027-01-01T10:18:00+00:00",
+        "region": "southeast_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+        "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+        "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+        "source": "New York Times — Education",
+        "published": "2027-01-01T10:00:25+00:00",
+        "region": "north_america",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Why are bar lectures becoming India’s new learning trend?",
+        "url": "https://www.thehindu.com/education/why-are-bar-lectures-becoming-indias-new-learning-trend/article71876217.ece",
+        "summary": "“The idea challenges the traditional understanding of a classroom. There are no academic qualifications to prove. Instead, there is a speaker, an interesting subject, an informal gathering and an audience willing to listen, question and learn.”",
+        "source": "The Hindu — Education",
+        "published": "2027-01-01T08:05:40+00:00",
+        "region": "south_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
+        "title": "Stability and growth focus of Prime Minister’s New Year address",
+        "url": "https://www.bangkokpost.com/learning/easy/3380392/stability-and-growth-focus-of-prime-ministers-new-year-address",
+        "summary": "Prime Minister Anutin Charnvirakul outlined the government’s policy direction for 2027 in his New Year address on Friday.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2027-01-01T07:11:00+00:00",
+        "region": "southeast_asia",
+        "streams": [
+          "policy"
+        ],
+        "stream": "policy"
+      },
+      {
         "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
         "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
         "summary": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
         "source": "New York Times — Education",
-        "published": "2027-01-01T01:16:35+00:00",
+        "published": "2027-01-01T01:16:36+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -3560,30 +3632,6 @@
         "source": "New York Times — Education",
         "published": "2026-12-31T19:34:28+00:00",
         "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Why are bar lectures becoming India’s new learning trend?",
-        "url": "https://www.thehindu.com/education/why-are-bar-lectures-becoming-indias-new-learning-trend/article71876217.ece",
-        "summary": "“The idea challenges the traditional understanding of a classroom. There are no academic qualifications to prove. Instead, there is a speaker, an interesting subject, an informal gathering and an audience willing to listen, question and learn.”",
-        "source": "The Hindu — Education",
-        "published": "2026-12-31T15:20:22+00:00",
-        "region": "south_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "PM Shehbaz says Rs50bn to be allocated for merit-based scholarships in next fiscal year",
-        "url": "https://www.dawn.com/news/2054989/pm-shehbaz-says-rs50bn-to-be-allocated-for-merit-based-scholarships-in-next-fiscal-year",
-        "summary": "Prime Minister Shehbaz Sharif on Thursday announced the allocation of Rs50 billion for merit-based educational scholarships in the upcoming fiscal year under the ‘Ban. He made the remarks while speaking at the inauguration of ‘ Bano Shaheen ’, an initiative of the Ministry of Planning, Development and Special Initiatives (MoPDSI) that aims to “engage one million young people across Pakistan as agents of positive social change”. Speaking on the occasion, PM Shehbaz greeted students, their teachers and parents, and extended warm wishes ahead of the new year. He expressed confidence that the yout",
-        "source": "Dawn — Pakistan",
-        "published": "2026-12-31T14:19:42+00:00",
-        "region": "south_asia",
         "streams": [
           "policy"
         ],
@@ -3919,18 +3967,6 @@
         "summary": "Entering a skilled trade or attending college remains a strong path of upward mobility.",
         "source": "New York Times — Education",
         "published": "2026-12-28T21:15:14+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "‘Education Is Better Than Eating’",
-        "url": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-        "summary": "American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.",
-        "source": "New York Times — Education",
-        "published": "2026-12-28T20:53:53+00:00",
         "region": "north_america",
         "streams": [
           "policy"
@@ -4430,18 +4466,6 @@
         "stream": "policy"
       },
       {
-        "title": "Suvarnabhumi Airport gives away 2,000 teddy bears for Christmas and New Year",
-        "url": "https://www.bangkokpost.com/learning/easy/3378508/suvarnabhumi-airport-gives-away-2000-teddy-bears-for-christmas-and-new-year",
-        "summary": "Suvarnabhumi International Airport has begun spreading holiday cheer by giving away 2,000 white teddy bears to arriving international passengers as part of its Christmas and New Year celebrations.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T03:32:00+00:00",
-        "region": "southeast_asia",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
         "title": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
         "url": "https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html",
         "summary": "The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.",
@@ -4472,30 +4496,6 @@
         "source": "New York Times — Education",
         "published": "2026-12-24T16:07:21+00:00",
         "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
-        "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
-        "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
-        "source": "New York Times — Education",
-        "published": "2026-12-24T13:21:31+00:00",
-        "region": "north_america",
-        "streams": [
-          "policy"
-        ],
-        "stream": "policy"
-      },
-      {
-        "title": "Six sentenced to jail for 2024 school bus fire",
-        "url": "https://www.bangkokpost.com/learning/easy/3378257/six-sentenced-to-jail-for-2024-school-bus-fire",
-        "summary": "Six people have been sentenced to prison over falsified inspections of a school bus that caught fire and killed 23 passengers, mostly young children, in 2024.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T11:53:00+00:00",
-        "region": "southeast_asia",
         "streams": [
           "policy"
         ],
@@ -5467,6 +5467,90 @@
     ],
     "funding": [
       {
+        "title": "Seeding The Future Global Food System Challenge 2027 ($250,000 prize)",
+        "url": "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/",
+        "summary": "Deadline: February 15, 2027 Applications are open for the Seeding the Future Global Food System Challenge 2027. Hosted by Welthungerhilfe (WHH), founded and funded by the Seeding the Future Foundation (STF), the Challenge recognizes and supports breakthrough innovations that can spark transformations of our food systems, with a particular focus on addressing critical challenges in the Global South. The [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T10:53:54+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "White House Fellows Program 2027-2028",
+        "url": "https://opportunitydesk.org/2027/01/01/white-house-fellows-program-2027-2028/",
+        "summary": "Deadline: January 14, 2027 Applications are open for the White House Fellows Program 2027-2028. In 1964, President Lyndon B. Johnson established the White House Fellows program, providing emerging leaders the opportunity to understand how government serves the country—and how they can contribute. The motto of the White House Fellows’ seal is cum viso magnanimitatis, meaning [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T10:10:39+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "AfricaTech Prize 2027 for African Startups",
+        "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+        "summary": "Deadline: February 10, 2027 Applications are open for the AfricaTech Prize 2027. The AfricaTech Prize recognizes African startups that use technology to address major economic, social, and environmental challenges across the continent. Since 2022, this Prize has highlighted Africa’s entrepreneurial talent and connected high-potential startups with investors, partners, and a global audience. For the first [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:35:57+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "African Skills Hubs Competition 2027 ($10,000 award)",
+        "url": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+        "summary": "Deadline: February 28, 2027 Applications are open for the African Skills Hubs Competition 2027. The African Skills Hubs Competition is a joint initiative of the International Labour Organization (ILO), the United Nations Industrial Development Organization (UNIDO) and Humana People to People, with the financial support of the Humana People to People Education & Training Foundation. [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:20:44+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "One Family Foundation Regional Engagement Fellow – Europe 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/one-family-foundation-regional-engagement-fellow-europe-2027/",
+        "summary": "Deadline: Unspecified Applications are open for the One Family Foundation Regional Engagement Fellow – Europe 2027. The Regional Engagement Fellow will support the Regional Coordinator in engaging with governments, regional institutions, and ecosystem partners. The role is designed to provide exposure to regional social innovation work while contributing to policy engagement, partnership-building, and program support. [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:03:18+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/marine-and-community-conservation-externship-2027/",
+        "summary": "Deadline: January 24, 2027 Applications are invited for the National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027. The National Geographic Society + The Nature Conservancy Marine and Community Conservation Externship is an 8-week, part-time, fully remote experience where you’ll investigate the health of our oceans and translate global marine challenges into [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T07:37:00+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
+        "title": "NSF Research Experiences for Undergraduates (REU) at the Smithsonian Conservation Biology Institute 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/nsf-research-experiences-for-undergraduates-2027/",
+        "summary": "Deadline: January 15, 2027 Applications are invited for the NSF Research Experiences for Undergraduates (REU) at the Smithsonian Conservation Biology Institute 2027. The Smithsonian-Mason School of Conservation (SMSC) is seeking to fill 10 REU positions for Summer 2027 at the NSF-funded REU site “Saving Endangered Species and Habitats: Next-generation Education, Research, and Training for Conservation [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T01:10:00+00:00",
+        "region": "global",
+        "streams": [
+          "funding"
+        ],
+        "stream": "funding"
+      },
+      {
         "title": "WASH Project Manager DR Congo Goma, Nord Kivu",
         "url": "https://reliefweb.int/job/4244922/wash-project-manager-dr-congo-goma-nord-kivu",
         "summary": "Country: Democratic Republic of the Congo Organization: Norwegian Refugee Council Closing date: 15 Jan 2027 Contexte Le Conseil Norvégien pour les Réfugiés (NRC) est une organisation non gouvernementale internationale, indépendante et d’origine norvégienne, présente dans plus de 25 pays à travers le monde. Elle œuvre en faveur des populations déplacées en raison des conflits et des catastrophes. En République Démocratique du Congo (RDC), NRC est opérationnel depuis 2001 et met en œuvre des programmes dans les domaines de l’Éducation, de la Réponse Rapide aux Mouvements de Population (RRM), de ",
@@ -5635,54 +5719,6 @@
         "stream": "funding"
       },
       {
-        "title": "Halcyon Climate Innovation Program in Mexico 2027",
-        "url": "https://opportunitydesk.org/2026/12/31/halcyon-climate-innovation-program-in-mexico-2027/",
-        "summary": "Deadline: February 16, 2027 Applications are open for the Halcyon Climate Innovation Program in Mexico 2027. The Halcyon 2027 Climate Innovation program in Mexico is aimed at founders across the country who develop solutions to address urgent challenges related to climate change adaptation and strengthening climate resilience. The selected entrepreneurs will participate in a hybrid [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T11:54:52+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "SEARCA Travel Grant Program 2027",
-        "url": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
-        "summary": "Deadline: February 28, 2027 Applications are open for the SEARCA Travel Grant Program 2027. As Southeast Asia’s champion of excellence in agricultural and rural development, SEARCA offers Travel Grants to professionals, social scientists, and graduate students in the region. These grants support paper presentations (priority) or participation in conferences—face-to-face or online—to share findings, build networks, [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T11:14:08+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "EJN Virtual Media Workshop on Methane Reporting 2027",
-        "url": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
-        "summary": "Deadline: January 15, 2027 Applications are open for the EJN Virtual Media Workshop on Methane Reporting 2027. Control of methane emissions needs public discussion, support from industry and enabling policies, all of which can be catalyzed through media coverage. To spark such coverage in southeast Asia, the Earth Journalism Network (EJN) is holding a virtual [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T10:58:39+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
-        "url": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
-        "summary": "Deadline: January 10, 2027 Applications are open for the EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India. The Earth Journalism Network (EJN) invites communicators and content creators to join a workshop on renewable energy in Mumbai from February 22-24, 2027. This opportunity is open to content creators interested in deepening their [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T10:47:02+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
         "title": "Area Manager",
         "url": "https://reliefweb.int/job/4244876/area-manager",
         "summary": "Country: Sudan Organization: Danish Refugee Council Closing date: 13 Jan 2027 About the job The Area Manager will lead DRC’s program implementation and support services in Gedaref, Sudan in line with DRC Sudan’s country strategy and compliant with the organization’s policies. The aim of this role is to translate programme and operational strategy into action at field level. The Area Manager is directly responsible for managing support staff in their base, and for leading program staff to ensure programmes are delivered to high standards, on time and within budget. Based in Gedaref, the Area Ma",
@@ -5700,18 +5736,6 @@
         "summary": "Country: Syrian Arab Republic Organization: Agency for Technical Cooperation and Development Closing date: 13 Jan 2027 ABOUT ACTED “ We go the last mile. Founded in Afghanistan, against the backdrop of a forgotten crisis, Acted’s mission is to save lives and support people in meeting their needs in hard-to-reach areas. Millions of vulnerable people around the world need humanitarian assistance today, and hundreds of millions will need it tomorrow, in the face of the growing threat of climate change. We believe that our assistance must be conceptualised and delivered within the framework of peo",
         "source": "ReliefWeb — Education Jobs",
         "published": "2026-12-31T09:01:21+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
-        "url": "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027/",
-        "summary": "Deadline: January 18, 2027 Applications are open for the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) for African languages. Each fellow leads their own research project for eight months, from January to August [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T08:44:05+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -5748,18 +5772,6 @@
         "summary": "Country: Syrian Arab Republic Organization: Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة الصحة النفسية والدعم النفسي الاجتماعي – MHPSS Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2). مكتب دمشق: متطوعان/متطوعتان (2). مكتب دير الزور: متطوعان/متطوعتان (2). عدد الفرص المتاحة: 6 فرص تطوعية. نبذة عن المنظمة ماري للبحوث والتنمية (MRD) منظمة غير ربحية تعمل على تعزيز السلام والحوار المدني والتنمية المستدامة، وتنفيذ تدخلات إنسانية وتنموية تهدف إلى دعم المجتمعات المحلية وتعزيز",
         "source": "ReliefWeb — Education Jobs",
         "published": "2026-12-31T08:37:46+00:00",
-        "region": "global",
-        "streams": [
-          "funding"
-        ],
-        "stream": "funding"
-      },
-      {
-        "title": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
-        "url": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
-        "summary": "Deadline: February 19, 2027 Applications are open for the FutureHouse Millennium Fellowship Program 2027. The FutureHouse Fellowship program supports exceptional scientists charting their own paths using AI to make rigorous scientific discoveries. The face of science today is changing under our feet, primarily as a result of rapid improvements in the scientific reasoning abilities of large [...]",
-        "source": "Opportunity Desk — Scholarships & Fellowships",
-        "published": "2026-12-31T08:26:05+00:00",
         "region": "global",
         "streams": [
           "funding"
@@ -6017,6 +6029,90 @@
   "regions": {
     "global": [
       {
+        "title": "Seeding The Future Global Food System Challenge 2027 ($250,000 prize)",
+        "url": "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/",
+        "summary": "Deadline: February 15, 2027 Applications are open for the Seeding the Future Global Food System Challenge 2027. Hosted by Welthungerhilfe (WHH), founded and funded by the Seeding the Future Foundation (STF), the Challenge recognizes and supports breakthrough innovations that can spark transformations of our food systems, with a particular focus on addressing critical challenges in the Global South. The [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T10:53:54+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "White House Fellows Program 2027-2028",
+        "url": "https://opportunitydesk.org/2027/01/01/white-house-fellows-program-2027-2028/",
+        "summary": "Deadline: January 14, 2027 Applications are open for the White House Fellows Program 2027-2028. In 1964, President Lyndon B. Johnson established the White House Fellows program, providing emerging leaders the opportunity to understand how government serves the country—and how they can contribute. The motto of the White House Fellows’ seal is cum viso magnanimitatis, meaning [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T10:10:39+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "AfricaTech Prize 2027 for African Startups",
+        "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+        "summary": "Deadline: February 10, 2027 Applications are open for the AfricaTech Prize 2027. The AfricaTech Prize recognizes African startups that use technology to address major economic, social, and environmental challenges across the continent. Since 2022, this Prize has highlighted Africa’s entrepreneurial talent and connected high-potential startups with investors, partners, and a global audience. For the first [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:35:57+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "African Skills Hubs Competition 2027 ($10,000 award)",
+        "url": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+        "summary": "Deadline: February 28, 2027 Applications are open for the African Skills Hubs Competition 2027. The African Skills Hubs Competition is a joint initiative of the International Labour Organization (ILO), the United Nations Industrial Development Organization (UNIDO) and Humana People to People, with the financial support of the Humana People to People Education & Training Foundation. [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:20:44+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "One Family Foundation Regional Engagement Fellow – Europe 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/one-family-foundation-regional-engagement-fellow-europe-2027/",
+        "summary": "Deadline: Unspecified Applications are open for the One Family Foundation Regional Engagement Fellow – Europe 2027. The Regional Engagement Fellow will support the Regional Coordinator in engaging with governments, regional institutions, and ecosystem partners. The role is designed to provide exposure to regional social innovation work while contributing to policy engagement, partnership-building, and program support. [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T09:03:18+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/marine-and-community-conservation-externship-2027/",
+        "summary": "Deadline: January 24, 2027 Applications are invited for the National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027. The National Geographic Society + The Nature Conservancy Marine and Community Conservation Externship is an 8-week, part-time, fully remote experience where you’ll investigate the health of our oceans and translate global marine challenges into [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T07:37:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "NSF Research Experiences for Undergraduates (REU) at the Smithsonian Conservation Biology Institute 2027",
+        "url": "https://opportunitydesk.org/2027/01/01/nsf-research-experiences-for-undergraduates-2027/",
+        "summary": "Deadline: January 15, 2027 Applications are invited for the NSF Research Experiences for Undergraduates (REU) at the Smithsonian Conservation Biology Institute 2027. The Smithsonian-Mason School of Conservation (SMSC) is seeking to fill 10 REU positions for Summer 2027 at the NSF-funded REU site “Saving Endangered Species and Habitats: Next-generation Education, Research, and Training for Conservation [...]",
+        "source": "Opportunity Desk — Scholarships & Fellowships",
+        "published": "2027-01-01T01:10:00+00:00",
+        "stream": "funding",
+        "streams": [
+          "funding"
+        ],
+        "region": "global"
+      },
+      {
         "title": "WASH Project Manager DR Congo Goma, Nord Kivu",
         "url": "https://reliefweb.int/job/4244922/wash-project-manager-dr-congo-goma-nord-kivu",
         "summary": "Country: Democratic Republic of the Congo Organization: Norwegian Refugee Council Closing date: 15 Jan 2027 Contexte Le Conseil Norvégien pour les Réfugiés (NRC) est une organisation non gouvernementale internationale, indépendante et d’origine norvégienne, présente dans plus de 25 pays à travers le monde. Elle œuvre en faveur des populations déplacées en raison des conflits et des catastrophes. En République Démocratique du Congo (RDC), NRC est opérationnel depuis 2001 et met en œuvre des programmes dans les domaines de l’Éducation, de la Réponse Rapide aux Mouvements de Population (RRM), de ",
@@ -6097,6 +6193,18 @@
         "stream": "funding",
         "streams": [
           "funding"
+        ],
+        "region": "global"
+      },
+      {
+        "title": "Human‐labelled feedback signals more investment: Explaining differential perceptions of AI vs. human instructor feedback",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70099?af=R",
+        "summary": "British Journal of Educational Technology, EarlyView.",
+        "source": "British Journal of Educational Technology (Wiley)",
+        "published": "2026-12-31T14:56:24+00:00",
+        "stream": "edtech",
+        "streams": [
+          "edtech"
         ],
         "region": "global"
       },
@@ -6399,105 +6507,33 @@
           "research"
         ],
         "region": "global"
-      },
-      {
-        "title": "Leakage-controlled benchmark evaluation of ensemble machine learning models for chronic kidney disease classification from clinical and laboratory data",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365077",
-        "summary": "by Maliha Binte Mukhles, Sung Won Kim, Muntaha Binte Mukhles, Soyaab Islam, M. Ishtiaque Ahmed Background Chronic kidney disease (CKD) may remain clinically silent until substantial renal impairment has occurred. Machine learning (ML) can support CKD/non-CKD classification from structured clinical and laboratory data, but reliable performance estimation requires careful control of preprocessing, feature selection, and validation design. This study evaluated conventional and ensemble ML models using a leakage-controlled benchmark workflow. Methods The University of California, Irvine (UCI) CKD ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Sex inequities and long-term burden of thyroid diseases in Kazakhstan and Central Asia: A population-based analysis of Global Burden of Disease data, 1990–2023",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365076",
-        "summary": "by Laila Nazarova, Ardak Nurbakyt, Maiya Zhakupova, Valikhan Akhmetov, Balday Issenova, Aizhan Zholdasbekova, Nadira Aitambayeva, Nazerke Narymbayeva, Shnara Svetlanova, Bibinur Sydykova, Indira Karibayeva Background Thyroid diseases contribute to the burden of noncommunicable diseases mainly through long-term disability, but region-specific evidence from Central Asia is limited. We assessed temporal trends, sex differences, and the short-term outlook for thyroid disease burden in Kazakhstan and the Central Asia region. Methods We conducted a descriptive ecological analysis of Global Burden of",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Real-time ultrasound-guided dynamic pressure-controlled lung recruitment in gynecological laparoscopic surgery: A randomized controlled trial protocol",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365067",
-        "summary": "by Qiande Yu, Jiangyu Ma Background Postoperative atelectasis is common after gynecological laparoscopic surgery under general anesthesia; however, the efficacy of individualized ultrasound-guided lung recruitment strategies against objective imaging endpoints remains to be established. Objective This assessor-blinded, two-center, randomized controlled trial aims to assess the efficacy of a real-time, ultrasound-guided, dynamic pressure-controlled lung recruitment strategy in preventing postoperative atelectasis in patients undergoing gynecological laparoscopic surgery. Methods A total of 176 ",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Pulmonary surfactants as biomimetic components in liposomal drug delivery systems for pulmonary applications: A scoping review protocol",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365066",
-        "summary": "by Lucas Noboru Fatori Trevizan, Wallacy Silva de Lima, José Vitor Melchiades Aparecida, Maria Eduarda Ramalho, Lucas Amaral-Machado Inflammatory and infectious lung diseases remain major causes of morbidity and mortality worldwide. Despite therapeutic advances, limitations in pulmonary drug delivery continue to compromise treatment outcomes. Liposomal systems have emerged as promising platforms due to their biocompatibility and structural similarity to pulmonary surfactants, supporting the development of biomimetic strategies for pulmonary applications. However, the current literature remains",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Health system segmentation, educational attainment, and lymphoma survival in the Ecuadorian Andes: An exploratory analysis of socio-clinical vulnerability patterns",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365055",
-        "summary": "by Rafael Loachamín-Huertas, Raul Ayala Davila, Monsermín Gualán, Daniel Zurita-Loma, Philip J. Cooper, Natalia Romero-Sandoval, on behalf of Social and Environmental Determinants of Health Inequalities (SEDHI) research group Background Lymphoma incidence is rising in Andean middle-income countries, yet data on survival disparities remain scarce. We investigated the associations of healthcare provider at initial diagnosis, educational attainment, and tumour characteristics with lymphoma survival in an urban Andean setting. Methods A population-based retrospective cohort study of 4,602 adults d",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Pandemic context shifts children’s use of saliva sharing as a cue to social relationships",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365050",
-        "summary": "by Pinar Aldan, Ashley J. Thomas, Yarrow Dunham Research suggests that from young ages, people use cues like physical proximity and saliva sharing to build a reliable map of how individuals around them relate to one another. However, less is known about how context or time-specific norms influence children’s expectations about social relationships. We present two studies (conducted with 179 3–11-year-olds [95 girls, 84 boys; 108 White, 20 Multiracial, 17 Asian, 11 other, 23 did not report race/ethnicity] and 82 adults [ M age = 46.78; 28 women, 48 men, 6 did not report gender; 60 White, 8 Blac",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Spatial differentiation mechanisms and synergistic governance pathways of sports and leisure facilities in the Yangtze River Delta region, China",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365049",
-        "summary": "by Xin Lyu, Yanling Li, Wenhui Lyu, Yuming Tai The spatially coordinated layout of sports and leisure facilities at the urban agglomeration scale is critical for advancing the equalization of regional public sports services and implementing the national fitness strategy. Existing studies have predominantly focused on intra-city analysis, with limited systematic investigation into the spatial differentiation, agglomeration patterns, and cross-city spillover mechanisms underlying sports and leisure facility quantity and density within the context of Yangtze River Delta (YRD) integration. Grounde",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
-      },
-      {
-        "title": "Behavioral engagement with flow-associated activities and burnout among undergraduate students",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365024",
-        "summary": "by Matthew P. Cheah, Viviana Schroeder, Aaryan Midha, Clarissa Cabrera, Aneri Narayan, Jonathan Cheah, Patricia George, Hao-Hua Wu, with the Undergraduate Burnout Study Group Introduction Burnout in students is a widely recognized phenomenon that has attracted growing concern in recent years. Engaging in recreational activities associated with the “flow state” has been proposed as a potential buffer against burnout, yet this relationship remains underexplored in undergraduate populations. Prior work has primarily focused on the intensity and quality of flow experiences rather than behavioral e",
-        "source": "PLOS ONE — Education Research",
-        "published": "2026-12-31T14:00:00+00:00",
-        "stream": "research",
-        "streams": [
-          "research"
-        ],
-        "region": "global"
       }
     ],
     "south_asia": [
+      {
+        "title": "Why did UGC drop 43 papers from CUET-PG?",
+        "url": "https://www.thehindu.com/education/why-did-ugc-drop-43-papers-from-cuet-pg/article71880241.ece",
+        "summary": "The major reduction has been for the Acharya papers, which cover traditional Indian studies and are mainly in Sanskrit, with 25 papers having been discontinued and only one paper on offer this year.",
+        "source": "The Hindu — Education",
+        "published": "2027-01-01T13:15:10+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
+      {
+        "title": "Why are bar lectures becoming India’s new learning trend?",
+        "url": "https://www.thehindu.com/education/why-are-bar-lectures-becoming-indias-new-learning-trend/article71876217.ece",
+        "summary": "“The idea challenges the traditional understanding of a classroom. There are no academic qualifications to prove. Instead, there is a speaker, an interesting subject, an informal gathering and an audience willing to listen, question and learn.”",
+        "source": "The Hindu — Education",
+        "published": "2027-01-01T08:05:40+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "south_asia"
+      },
       {
         "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
         "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
@@ -6519,30 +6555,6 @@
         "stream": "teacher",
         "streams": [
           "teacher"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "Why are bar lectures becoming India’s new learning trend?",
-        "url": "https://www.thehindu.com/education/why-are-bar-lectures-becoming-indias-new-learning-trend/article71876217.ece",
-        "summary": "“The idea challenges the traditional understanding of a classroom. There are no academic qualifications to prove. Instead, there is a speaker, an interesting subject, an informal gathering and an audience willing to listen, question and learn.”",
-        "source": "The Hindu — Education",
-        "published": "2026-12-31T15:20:22+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "south_asia"
-      },
-      {
-        "title": "PM Shehbaz says Rs50bn to be allocated for merit-based scholarships in next fiscal year",
-        "url": "https://www.dawn.com/news/2054989/pm-shehbaz-says-rs50bn-to-be-allocated-for-merit-based-scholarships-in-next-fiscal-year",
-        "summary": "Prime Minister Shehbaz Sharif on Thursday announced the allocation of Rs50 billion for merit-based educational scholarships in the upcoming fiscal year under the ‘Ban. He made the remarks while speaking at the inauguration of ‘ Bano Shaheen ’, an initiative of the Ministry of Planning, Development and Special Initiatives (MoPDSI) that aims to “engage one million young people across Pakistan as agents of positive social change”. Speaking on the occasion, PM Shehbaz greeted students, their teachers and parents, and extended warm wishes ahead of the new year. He expressed confidence that the yout",
-        "source": "Dawn — Pakistan",
-        "published": "2026-12-31T14:19:42+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
         ],
         "region": "south_asia"
       },
@@ -7437,6 +7449,30 @@
     "mena": [],
     "southeast_asia": [
       {
+        "title": "Chiang Mai festival charged for illegal release of sky lanterns",
+        "url": "https://www.bangkokpost.com/learning/easy/3380414/chiang-mai-festival-charged-for-illegal-release-of-sky-lanterns",
+        "summary": "Officials of Chiang Mai’s Mae On district have filed four charges against Chiangmai CAD Khomloy Sky Lanterns Festival for allegedly allowing sky lanterns to be released during New Year celebrations without permission.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2027-01-01T10:18:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
+        "title": "Stability and growth focus of Prime Minister’s New Year address",
+        "url": "https://www.bangkokpost.com/learning/easy/3380392/stability-and-growth-focus-of-prime-ministers-new-year-address",
+        "summary": "Prime Minister Anutin Charnvirakul outlined the government’s policy direction for 2027 in his New Year address on Friday.",
+        "source": "Bangkok Post — Education (Thailand)",
+        "published": "2027-01-01T07:11:00+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "southeast_asia"
+      },
+      {
         "title": "Khao Kho seeing fewer Myanmar visitors this year",
         "url": "https://www.bangkokpost.com/learning/easy/3380175/khao-kho-seeing-fewer-myanmar-visitors-this-year",
         "summary": "Local songthaew, or two-row pickup trucks, operators in Khao Kho of Phetchabun have reported a drop in bookings from Myanmar migrant workers as many whom have opted to visit Chiang Mai or hire private vans instead.",
@@ -7526,30 +7562,6 @@
         "summary": "Nearly 100 identification cards, ATM cards and student cards were found dumped in a black rubbish bag in Loei’s Wang Saphung district, starting an investigation by authorities.",
         "source": "Bangkok Post — Education (Thailand)",
         "published": "2026-12-25T09:19:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Suvarnabhumi Airport gives away 2,000 teddy bears for Christmas and New Year",
-        "url": "https://www.bangkokpost.com/learning/easy/3378508/suvarnabhumi-airport-gives-away-2000-teddy-bears-for-christmas-and-new-year",
-        "summary": "Suvarnabhumi International Airport has begun spreading holiday cheer by giving away 2,000 white teddy bears to arriving international passengers as part of its Christmas and New Year celebrations.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-25T03:32:00+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "southeast_asia"
-      },
-      {
-        "title": "Six sentenced to jail for 2024 school bus fire",
-        "url": "https://www.bangkokpost.com/learning/easy/3378257/six-sentenced-to-jail-for-2024-school-bus-fire",
-        "summary": "Six people have been sentenced to prison over falsified inspections of a school bus that caught fire and killed 23 passengers, mostly young children, in 2024.",
-        "source": "Bangkok Post — Education (Thailand)",
-        "published": "2026-12-24T11:53:00+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -7741,6 +7753,366 @@
     ],
     "east_asia": [
       {
+        "title": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
+        "summary": "In early December, as Donald Trump rolled out the red carpet for visiting world leaders and welcomed Xi Jinping to a private dinner at the Trump Doral club in Miami, changes were already rippling through his administration and inner circle. The sudden departures in the wake of the Republican defeat in the midterm elections have raised questions about whether Trump’s second term is heading towards the kind of instability that marked his first, when senior staffers were repeatedly and often...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T14:00:26+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
+        "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting The US and China had agreed to extend their trade truce by six months, US President Donald Trump said, days after he met with Chinese leader Xi Jinping in Miami. Read the full story here. 2. Chinese Princeton PhD...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T14:00:17+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Ukraine to get first Swedish combat jets in February",
+        "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+        "summary": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable of shooting down the Russian glide bombs that are causing extensive destruction in areas close to the front line, he said in a video message broadcast from Kyiv. Also, Ukraine is in talks with the US regarding the delivery of 100 new F-16 fighter jets, he said, though Zelensky did not provide further...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T13:01:00+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
+        "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
+        "summary": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years. Retail and restaurant chains with origins in China now operate 1,165 outlets in the US, according to a report by independent research firm Twoshoe Labs. The report found that 90 China-origin chains had operations across 47 US states, as well as Washington and Puerto Rico. Roughly...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T13:00:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "US AI models are pulling ahead, but Beijing still has an edge",
+        "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+        "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth. In December, a separate assessment by the China...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T12:30:06+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+        "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+        "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s Day. It was published a day after the Standing Committee of the National People’s Congress, the top legislative body, removed former Shanghai party chief Chen Jining and other officials who are under investigation, including former Beijing vice-mayor Xia Linmao and Shenzhen’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T12:19:15+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Germany mulls ban after fireworks kill 2 over New Year",
+        "url": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
+        "summary": "At least two people died in fireworks accidents as Germany rang in the new year, authorities said late on Thursday and early on Friday, prompting debate over the country’s liberal pyrotechnics laws. Unlike countries such as France, Australia or the United States – where private fireworks are either largely banned or heavily restricted – Germany has a tradition of amateur pyrotechnics for the big night. A 39-year-old man in Saterland in northern Germany suffered fatal head injuries, local media...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:49:36+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Fatal Kowloon Peak landslide: 9 more charged",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380080/fatal-kowloon-peak-landslide-9-more-charged",
+        "summary": "Nine more people have been charged with offences including breaching a condition of stay in connection with unauthorised slope works that triggered a fatal landslide on Hong Kong’s Kowloon Peak. Police said on Friday that, among a group of people arrested earlier over the works at Fu Yung Pei Village, a mainland Chinese man, 31, and two foreign women, aged 28 and 30, had been provisionally charged with one count of breaching a condition of stay. Another mainland man, 57, and five foreign men,...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:22:04+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+        "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin, China’s ambassador in Cuba, lashed out at the United States over the attacks and pledged Beijing’s firm support for the Cuban people. “Energy storage equipment supporting 85-megawatt photovoltaic power stations has been successfully connected to the grid in Cuba with China’s help....",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:05:47+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
+        "summary": "Bipartisan legislation signed into law by US President Donald Trump on December 30 is expected to add further tension to the already fragile relationship between Beijing and Washington over the issue of arms sales to Taiwan. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (Porcupine) Act essentially grants Taiwan the same top-tier treatment for US arms transfers enjoyed by Washington’s closest allies. The bipartisan bill was introduced by US senators on May...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T11:00:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "From champagne to jail: inside Singapore Changi Airport’s unruly passenger problem",
+        "url": "https://www.scmp.com/week-asia/people/article/3380076/champagne-jail-inside-singapore-changi-airports-unruly-passenger-problem",
+        "summary": "As Singapore cements its reputation as one of the world’s most seamless aviation hubs, a string of outbursts at Changi Airport has thrust the treatment of frontline workers into the spotlight. On Tuesday, Australian Audra May Pettett, 56, was jailed for three weeks after she hurled vulgarities at Immigration and Checkpoints Authority officers and slapped an officer’s thigh at Terminal 3 in August. Pettett felt unwell after drinking two to three glasses of champagne before her flight to Brisbane,...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:36:02+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong’s 2026 mean temperature of 24.8 degrees ties 2024 as warmest year on record",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380074/hong-kongs-2026-mean-temperature-248-degrees-ties-2024-warmest-year-record",
+        "summary": "Hong Kong’s annual mean temperature reached 24.8 degrees Celsius (76.6 Fahrenheit) in 2026, tying 2024 as the city’s warmest year since records began in 1884. The Hong Kong Observatory said on Friday that the figure made 2026 one of the warmest years on record. According to the forecaster’s records, the city’s annual mean temperature first hit 24 degrees in 1998 and has soared above it eight times between 2015 and 2026. The years 2024 and 2026 are at the top of the chart with an annual mean...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:23:56+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "New Year travellers stuck for over 10 hours as Cathay flight from Taipei delayed",
+        "url": "https://www.scmp.com/news/hong-kong/transport/article/3380071/new-year-travellers-stuck-over-10-hours-cathay-flight-taipei-delayed",
+        "summary": "A Cathay Pacific Airways flight from Taipei to Hong Kong was delayed by more than 10 hours on Friday due to a technical issue, frustrating passengers travelling for the New Year holiday. Flight CX407, operated by a Boeing 777-300, was scheduled to leave Taiwan Taoyuan International Airport at about 8am but was later rescheduled to 6.30pm, according to the flight status page on Cathay’s website. The airline apologised for the delay and the inconvenience caused, and thanked customers for their...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:02:43+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380053/china-brave-mother-gathers-local-leads-alerts-police-rescue-son-cambodia-scam-gang",
+        "summary": "A mother in eastern China has touched hearts across the internet after travelling alone to Cambodia four times over 520 days in search of her missing son. Zhu Youqing, who runs a flower shop with her husband in Shaoxing, Zhejiang province, reported her eldest son, Wu, missing in July 2025. According to mainland Chinese media reports, the then-19-year-old had been searching online for a summer job when a stranger promised him a high-paying position. Telling his parents he was going to work in a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:20+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
+        "url": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
+        "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air Force had ordered the tankers, citing a Russian industry source who said the first aircraft was expected in 2027. The source did not disclose the number ordered, and neither Beijing nor Moscow has publicly confirmed the...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:17+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+        "url": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+        "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sander. Packed with office towers, the mall hosts a full line-up of high-end brands. On regular workdays, crowds pass through to grab food and coffee, but few people step inside those luxury...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T10:00:12+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+        "url": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+        "summary": "The deepening rift within Malaysia’s government has turned royal authority into a competing source of political legitimacy for Prime Minister Anwar Ibrahim and his embattled coalition partner Umno, complicating efforts to reconcile differences, analysts warn. In his New Year’s Eve address, Anwar pressed on with government business despite an unresolved cabinet dispute, piling pressure on United Malays National Organisation president Ahmad Zahid Hamidi. Anwar’s decision to push forward with a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T09:00:18+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+        "summary": "The year 2027 is shaping up to be consequential for Hong Kong’s politics, as the city not only commemorates the 30th anniversary of its return to Chinese rule but also holds both its next top leadership race and the municipal-level district council polls. Here are five things to watch in Hong Kong politics in 2027. 1. Chief executive election Hong Kong’s powerful 1,500-member Election Committee is set to select the city’s next chief executive in March. The successful candidate will assume office...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T09:00:12+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong caps 2026 with record 360 million passenger trips as arrivals jump 11%",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380054/hong-kong-caps-2026-record-360-million-passenger-trips-arrivals-jump-11",
+        "summary": "Hong Kong registered more than 360 million inbound and outbound passenger trips in 2026, a record, as arrivals from outside mainland China grew 4 per cent despite a turbulent global environment. Total passenger traffic through the city’s sea, land and air checkpoints rose more than 9 per cent year on year, the Immigration Department said on Friday. Visitor arrivals were the highest since the Covid-19 pandemic. Secretary for Culture, Sports and Tourism Rosanna Law Shuk-pui said arrivals jumped a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:48:18+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Focusing on Ocean Park’s finances ignores its scientific potential",
+        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379944/focusing-ocean-parks-finances-ignores-its-scientific-potential",
+        "summary": "Hong Kong is hearing the wrong story about Ocean Park. Focusing too much on dollars and cents ignores the true value it can provide to the city. In March, a veterinary team at Ocean Park operated on a cownose ray whose stomach had ruptured. Scans showed foreign material in its body cavity. The team spent about two hours removing the material and repairing the stomach wall. The park’s director of veterinary services Paolo Martelli said he knew of no earlier case of such a repair in this...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:30:09+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+        "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. Known domestically as Xiaohongshu, the company is driving that push through Dots Studio, its artificial intelligence division, and its AI search platform Dots – a name it happens to share with US start-up OpenAI’s...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T08:00:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
+        "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that it had carried out about 490 inspections in an operation code-named “Kinetic”, from November 15 to 28 and December 18 to 31 last year. The inspections led to 97 fixed penalty notices. “Prohibition on possessing specified...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:58:09+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
+        "url": "https://www.scmp.com/news/hong-kong/politics/article/3380041/hongkongers-mainland-visitors-mark-new-years-day-rare-pla-garrison-visit",
+        "summary": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People’s Liberation Army (PLA) garrison compound, with many saying they relished a rare glimpse inside the military site. Families with children, elderly residents and young people formed long queues outside Ngong Shuen Chau Barracks on Stonecutters Island on Friday morning. The garrison opened its doors to individual visitors on the first day of a year-long programme of holiday openings. Ho...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:30:08+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+        "url": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+        "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on Tuesday that he had already spent weeks in intensive care in December due to heart failure, after struggling for years with multiple diseases. “For nearly three years, as he battled uraemia and coronary heart disease, he never sank into despair but faced his...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T07:00:14+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Zheng Qinwen’s AI start-up investment; IShowSpeed visits Malaysia: SCMP’s 7 highlights",
+        "url": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
+        "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Chinese tennis star hits an ace with investment in US$1b AI start-up A venture capital platform linked to the family of tennis ace Zheng Qinwen has invested in a high-flying artificial intelligence start-up, as the 24-year-old joins a...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T06:41:29+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+        "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village. Indian Army teams were working alongside residents of neighbouring villages to search for survivors and assist in rescue operations, officials said. The figures released by authorities have varied. Federal minister Jitendra Singh said Thursday that at least 65...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T06:18:54+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "Hong Kong’s New Year’s Day buzzes with drones, lion dances, babies and PLA open day",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
+        "summary": "Hong Kong marked New Year’s Day with drone and lion dance shows and welcomed its first babies of 2027 shortly after midnight, as officials highlighted the 30th anniversary of the city’s return to Chinese rule and pledged to contribute further to national development. Tsim Sha Tsui was among the most popular festive spots on Friday, with visitors photographing the Avenue of Stars, strolling along the Victoria Harbour waterfront, and watching dragon and lion dances and a drone show, one of the...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:31:51+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+        "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+        "summary": "Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and pivot towards industrial, healthcare and consumer plays. While regulatory approvals from Beijing and lower valuations remained hurdles, they also said high-quality issuers with clear paths to profit...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:11:10+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
+        "summary": "The Hong Kong government should focus on nurturing young professionals in its review and reform of a fund supporting the film sector, experts have said, adding that the grants are vital to bringing new blood into the industry. However, other industry figures have called on officials to prioritise speaking to large-scale film investors, who say a commercially successful industry will naturally attract new talent. Culture minister Rosanna Law Shuk-pui last month said that the overhaul would cover...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:08:44+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
+        "title": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+        "url": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+        "summary": "As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to swell offshore liquidity, trade flows alone could not anchor lasting global demand, said Bruno S. Sergi, a Harvard University instructor specialising in development economics and emerging markets. “The challenge is...",
+        "source": "South China Morning Post — Education",
+        "published": "2027-01-01T05:00:12+00:00",
+        "stream": "higher",
+        "streams": [
+          "higher"
+        ],
+        "region": "east_asia"
+      },
+      {
         "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
         "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
         "summary": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom said in November he was commuting all death sentences across California to life imprisonment, renewing the spotlight on the death penalty in the United States, one of the few wealthy countries to retain capital punishment. But the Democratic governor, who is widely expected to make a run for the White...",
@@ -7803,7 +8175,7 @@
       {
         "title": "At least 5 babies born in Hong Kong in first 20 minutes of New Year’s Day",
         "url": "https://www.scmp.com/news/hong-kong/society/article/3380014/least-5-babies-born-hong-kong-first-20-minutes-new-years-day",
-        "summary": "Hong Kong welcomed at least five babies into the world in the first 20 minutes of New Year’s Day, with a boy born at the stroke of midnight becoming the latest addition to a family of five. The baby, weighing 3.04kg (6.7lbs), was delivered naturally at CUHK Medical Centre, a private teaching hospital owned by the Chinese University of Hong Kong. He is his parents’ third child. Seven minutes later, a girl weighing 3.19kg was born at Pamela Youde Nethersole Eastern Hospital in Chai Wan, becoming...",
+        "summary": "Hong Kong welcomed at least five babies in the first 20 minutes of New Year’s Day, including a boy born at the stroke of midnight who became the fifth member of his family. The baby, who weighed 3.04kg (6.7lbs), was delivered naturally at CUHK Medical Centre, a private teaching hospital owned by the Chinese University of Hong Kong. He is his parents’ third child. His parents, Mr and Mrs Tsoy, both 37, said they had not expected him to arrive three weeks before his January 21 due date, let alone...",
         "source": "South China Morning Post — Education",
         "published": "2027-01-01T03:13:40+00:00",
         "stream": "higher",
@@ -7854,366 +8226,6 @@
         "summary": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and surrounding areas, “twenty-three terrorists were neutralised, and a large cache of ammo recovered”, the military’s media wing said in a statement, adding that “eighteen brave sons of the soil” had been killed. Balochistan has been hit by a wave of separatist-linked...",
         "source": "South China Morning Post — Education",
         "published": "2027-01-01T02:01:57+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ambition, tragedy, reforms and the milestones that defined the year in Hong Kong",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379994/ambition-tragedy-reforms-and-milestones-defined-year-hong-kong",
-        "summary": "Hong Kong made substantial strides last year, from drafting its first five-year plan and posting solid economic growth to breaking ground on major Northern Metropolis infrastructure. Some breakthroughs grew out of ambition, while others were forged in tragedy and crisis. The South China Morning Post looks back at the milestones that defined the city in 2026. Inaugural five-year blueprint In September, Chief Executive John Lee Ka-chiu announced Hong Kong’s first socio-economic blueprint for...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T02:00:43+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
-        "summary": "A full reversal in US-China ties is unlikely in 2027, but friction and periodic volatility will be hard to avoid, veteran Peking University academic Wang Jisi predicts. “Stability will hinge not only on how often the two countries’ leaders meet, but on whether both sides remain willing to engage in dialogue when their next major dispute arises,” Wang said in an article published in the state-run Global Times on Wednesday. Wang, founding president of the university’s Institute of International...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T02:00:35+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Mainland Chinese woman dies after being hit by taxi in Hong Kong’s Wan Chai",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3380007/mainland-chinese-woman-dies-after-being-hit-taxi-hong-kongs-wan-chai",
-        "summary": "A mainland Chinese woman has died after being hit by a taxi in Hong Kong’s Wan Chai district in the early hours of New Year’s Day, with the driver arrested on suspicion of causing death by dangerous driving. Police said they received a report of an accident at 3.41am on Friday outside the former Wan Chai Police Station at 123 Gloucester Road. The taxi driver, aged 64, was travelling westbound along Gloucester Road when he allegedly ran his vehicle into the woman, a 30-year-old mainland Chinese...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T01:57:27+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "How Hong Kong must combat rising sea levels and threat of inundation",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379847/how-hong-kong-must-combat-rising-sea-levels-and-threat-inundation",
-        "summary": "The past year is set to be one of the warmest four on record, the others being the previous three years, as World Meteorological Organisation (WMO) secretary general Celeste Saulo warned that the state of the global climate “gives new meaning to the phrase off the charts”. In Hong Kong, 2026 saw the hottest December day, hottest October, warmest autumn and an all-time high of 36.9 degrees Celsius at the Observatory on August 9, since records began in 1884. November became the first month on...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T01:30:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hongkongers face wave of fee increases in 2027, from power to parking to bus fares",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379967/hongkongers-face-wave-fee-increases-2027-power-parking-bus-fares",
-        "summary": "Hongkongers are bracing for a wave of higher household, banking and commuting costs as the new year begins, with major utilities, public housing car parks and a retail bank implementing fee increases from Friday. While commuters will get a brief two-day reprieve on New Year’s Day before franchised bus fares go up, households and motorists will feel the pinch right away. Sze Lai-shan, deputy director of the Society for Community Organisation (SoCO), said rising prices had hit struggling...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T00:30:07+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
-        "url": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
-        "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly sophisticated tools. Maybank Singapore disclosed on Sunday that about 1,160 customers had been affected by the breach, including 138 who experienced unauthorised fund transfers totalling S$227,000 (US$174,000). The breach comes amid a surge in cyberattacks that...",
-        "source": "South China Morning Post — Education",
-        "published": "2027-01-01T00:00:16+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "US stocks close out year with worst final trading day since 2015",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015",
-        "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in US Treasury yields added to pressures. The S&P 500 Index fell for a fourth straight day on Thursday, shedding 0.9 per cent as it trimmed some losses late in the session, while the Nasdaq 100 Index dropped 1.1 per cent. Top decliners...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T23:57:17+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-        "url": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-        "summary": "After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. A wide interest rate gap between Japan and the US has been the primary driver of the yen’s weakness, as investors favour higher-yielding dollar assets over lower-return Japanese ones. Markets, however, widely expect the Bank...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T23:00:15+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-        "summary": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian passenger vehicles and automotive parts to 35 per cent from 25 per cent, the White House said, reigniting a simmering trade war with Canada, but stopping short of the doubling of tariffs he had previously threatened. Canadian core automobile parts will face a 35 per cent ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for ‌preferential treatment under the US-Canada-Mexico Agreement on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T22:50:16+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
-        "summary": "US President Donald Trump announced on Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations, filling a post left vacant after Trump picked Mike Waltz to become White House press secretary. The Republican president’s announcement of a replacement for Waltz follows a number of departures and dismissals that left the high-level positions at the US Mission vacant at a moment of turmoil for both Washington and the UN as a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T22:28:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
-        "url": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
-        "summary": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons. Kosinski, who joined the University of Hong Kong Business School as a visiting professor in August, has been trying to understand how large language models (LLMs) function and reason since before the release of modern AI chatbots. “In AI, the leadership so far was in the Bay...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T22:00:18+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "India is happy to manufacture for the West – but it won’t cut China out",
-        "url": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
-        "summary": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West raised a glass to life after Chinese factories. Yet by December 28, more than 300 Chinese suppliers had set up shop at a trade fair in Mumbai, selling everything from textiles to machinery. Many in the West welcome India’s factories. But India isn’t walking away...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T21:30:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-        "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-        "summary": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told French citizens in his 10th and final new year speech. “Each day, I have tried to keep the commitments I made to you.” Macron was elected in 2017 as a fresh-faced moderniser, but after ‌two terms and nearly a decade in power, the Europhile centrist leaves...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T21:15:29+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-        "url": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-        "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest shake-ups to American automotive policy in ‌decades, Trump signed a bill into law on Wednesday that bans Chinese carmakers from the United States until at least 2042. The Connected Vehicle Security Act of 2026 goes into effect on January 1 and marks a win for...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T20:39:45+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-        "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-        "summary": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been married by now, perhaps even a father. “It has been five years. As Shaoxiong’s mother, I often dream of him,” Li said in an interview. “His passing was the cruellest blow, one that devastated our whole family.” On November 9, 2021, Li’s son Zheng Shaoxiong was...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T20:03:41+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "World welcomes 2027 with fireworks and fanfare",
-        "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-        "summary": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia were among the first to kick off global New Year’s celebrations with fireworks that included Sydney’s biggest-ever harbour display amid heightened security following the country’s worst mass shooting in decades a year ago. As the stroke of midnight swept inexorably westward from one time zone to the next,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T17:29:24+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Yacht catches fire off Hong Kong’s Kwun Tong before New Year’s Eve fireworks",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379992/yacht-catches-fire-hong-kongs-kwun-tong-new-years-eve-fireworks",
-        "summary": "A yacht caught fire less than an hour before Hong Kong’s New Year’s Eve fireworks display over Victoria Harbour, with 14 people evacuated. Police received multiple reports at about 11.30pm on Thursday about a burning boat off Kwun Tong Public Pier. Firefighters and marine police were sent to put out the fire and evacuate the 14 people on board. They were taken by a police boat to Kwun Tong pier, where ambulances were waiting. Officers suspected the engine could have caught fire. The Fire...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T16:59:21+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
-        "summary": "Hong Kong Adventist Hospital has revealed that a data breach reported last month was far larger than first thought, spanning two hospitals and compromising personal data for 646,000 people at one site and 965,000 at the other. The Health Bureau said it was highly concerned about the incident. As a precaution, it immediately suspended the connection between the hospital and its eHealth system. The private hospital said on Thursday night that a thorough investigation of the Stubbs Road leak...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T16:08:36+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
-        "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
-        "summary": "Iran is preparing for two more years of “no war, no peace” during the remainder of President Donald Trump’s term as it seeks to weaken the US capacity to resume large-scale hostilities, according to a regional security analyst. The fragile stalemate between the two combatants could soon unravel, however, with Trump reportedly weighing a resumption of major military operations against Iran and Tehran warning on Thursday that renewed fighting could engulf the wider Middle East. Ali Alfoneh, a...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:45:56+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-        "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-        "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and Beijing. The year also saw US Marines on Okinawa receive new truck-mounted anti-ship missile launchers, adding American firepower near waters the Chinese navy uses to reach the open Pacific. Some of Washington’s most ambitious weapons, however, remain further from...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:30:07+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-        "url": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-        "summary": "President Xi Jinping applauded China for its economic resilience, pointed ahead to the Communist Party’s national congress and called for all-out efforts to build a “world-class military” in his annual televised New Year’s address on Thursday. Xi noted that the party would hold its five-yearly national congress in 2027 to map out a “grand blueprint for Chinese modernisation”. “We must unite as one, forge ahead with determination and do solid work across all fronts to welcome the successful...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T14:12:02+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ocean Park separates panda Ying Ying from her twin cubs after she pushes one away",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379984/ocean-park-separates-panda-ying-ying-her-twin-cubs-after-she-pushes-one-away",
-        "summary": "Hong Kong’s Ocean Park has temporarily separated twin giant panda cubs from their mother after online footage showed her growling at and swatting one of them, appearing to push it away. The theme park in Wong Chuk Hang said on Thursday that adult “Ying Ying” had behaved differently from her usual interactions with her two-year-old cubs, “Jia Jia” and “De De”. The park said she had driven away De De, the younger of the twins. “To ensure the safety and animal welfare of the three giant pandas, the...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:40:14+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows",
-        "summary": "A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce. Global shipment volumes of multilayer ceramic capacitors (MLCCs) – critical parts that regulate electrical currents in products ranging from smartphones to data centres – are projected to edge down 1 per cent year on year in 2027, TrendForce data released on...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:30:09+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Ex-lawmaker Lo Wai-kwok takes the reins of Hong Kong’s new building maintenance body",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379978/ex-lawmaker-lo-wai-kwok-takes-reins-hong-kongs-new-building-maintenance-body",
-        "summary": "A former lawmaker for the engineering sector will take the reins of a new Hong Kong government body set up to support owners in renovating their buildings under an overhaul triggered by the deadly Tai Po fire in November 2025. The Development Bureau announced on Thursday that Lo Wai-kwok, 74, will chair the board of the Building Maintenance Support and Services Council for three years from Friday. The government also appointed six official and nine non-official board members from the building,...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T13:02:55+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
-        "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-        "summary": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all Hungarians. Hungary’s largest ‌ethnic minority, the Roma have long suffered poverty and discrimination, with a court jailing four neo-Nazis for killing Roma families in a spree of racist violence in 2008 and 2009 that shocked the country at the time. Police...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:34:45+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "A China-hawkish US Congress will test American dream for Asian-Americans",
-        "url": "https://www.scmp.com/opinion/world-opinion/article/3379715/china-hawkish-us-congress-will-test-american-dream-asian-americans",
-        "summary": "Come January 3, a Democrat-led Congress could pose a challenge not only to China but also to Asian-Americans living in the United States. The Democrats’ midterm victory was one of the largest electoral waves in recent American political history. While affordability was widely cited as the primary driver, the swing was also seen as a repudiation of US President Donald Trump’s “Make America Great Again” movement – particularly its hardline anti-immigration agenda and the aggressive enforcement...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:30:08+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
-        "url": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
-        "summary": "People’s Liberation Army activities around Taiwan dropped in 2026, reversing the steady escalation seen in recent years. From August 2022 to the end of 2025, fighter jets, warships and coastguard vessels approached the island on almost a daily basis. This year’s reversal, which was especially marked with regard to aerial activities, was attributed to a number of reasons. Analysts cited the stabilisation of relations between Beijing and Washington, changes to the PLA’s training and the possible...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:08:23+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Hong Kong welcomes 2027 as John Lee says city will ‘shine even brighter’",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
-        "summary": "Hong Kong’s leader has vowed that the city will “shine even brighter” as it marks the 30th anniversary of its return to Chinese rule in 2027, pledging to drive economic growth and improve livelihoods, while crowds packed both sides of Victoria Harbour for the New Year’s Eve fireworks. In a New Year video address on Thursday, Chief Executive John Lee Ka-chiu said that 2027 would be a pivotal moment to celebrate the success of the “one country, two systems” framework. “I thank President Xi...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T12:02:05+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-        "url": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-        "summary": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to reassure Beijing of his desire to avoid confrontation could paradoxically increase the risk of a cross-strait war, raising questions about the reliability of Taiwan’s most important security partner. US news outlet Axios reported on Sunday that a text message...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:31:53+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
-        ],
-        "region": "east_asia"
-      },
-      {
-        "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
-        "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
-        "summary": "Political unrest in Bangladesh following ousted leader Sheikh Hasina’s failed bid to re-enter the country could undermine international confidence in its garment industry just as India stands to gain greater access to Western markets through new trade agreements, according to analysts. The stakes are high for Bangladesh, with garments accounting for more than 80 per cent of its export earnings, 10 per cent of its economic output and 4 million jobs. Bangladeshi authorities rebuffed Hasina’s bid...",
-        "source": "South China Morning Post — Education",
-        "published": "2026-12-31T11:30:15+00:00",
         "stream": "higher",
         "streams": [
           "higher"
@@ -8663,11 +8675,47 @@
     ],
     "north_america": [
       {
+        "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+        "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+        "summary": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+        "source": "New York Times — Education",
+        "published": "2027-01-01T14:00:05+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "Opinion: Democracy Doesn’t Begin at 18",
+        "url": "https://www.the74million.org/article/democracy-doesnt-begin-at-18/",
+        "summary": "In the days since the midterms, I’ve been thinking about a question that can get lost in conversations about voter turnout: Where do young people who are still too young to cast a ballot fit into our democracy? Before I could even vote, I understood the importance of political participation. In 2014, I saw myself […]",
+        "source": "The 74 Million",
+        "published": "2027-01-01T11:30:00+00:00",
+        "stream": "school",
+        "streams": [
+          "school"
+        ],
+        "region": "north_america"
+      },
+      {
+        "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+        "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+        "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+        "source": "New York Times — Education",
+        "published": "2027-01-01T10:00:25+00:00",
+        "stream": "policy",
+        "streams": [
+          "policy"
+        ],
+        "region": "north_america"
+      },
+      {
         "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
         "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
         "summary": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
         "source": "New York Times — Education",
-        "published": "2027-01-01T01:16:35+00:00",
+        "published": "2027-01-01T01:16:36+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -8848,18 +8896,6 @@
         "summary": "Entering a skilled trade or attending college remains a strong path of upward mobility.",
         "source": "New York Times — Education",
         "published": "2026-12-28T21:15:14+00:00",
-        "stream": "policy",
-        "streams": [
-          "policy"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "‘Education Is Better Than Eating’",
-        "url": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-        "summary": "American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.",
-        "source": "New York Times — Education",
-        "published": "2026-12-28T20:53:53+00:00",
         "stream": "policy",
         "streams": [
           "policy"
@@ -9115,30 +9151,6 @@
         "stream": "tvet",
         "streams": [
           "tvet"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "The trends shaping K-12 education this year",
-        "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
-        "summary": "As students and educators settle into the 2026-27 school year, K-12 leaders are navigating a landscape shaped by rapid technological change, persistent academic challenges, and growing pressure to demonstrate that new tools and strategies actually improve teaching and learning.",
-        "source": "eSchool News",
-        "published": "2026-12-24T10:00:00+00:00",
-        "stream": "school",
-        "streams": [
-          "school"
-        ],
-        "region": "north_america"
-      },
-      {
-        "title": "ED Restricts APA Accreditation Arm",
-        "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
-        "summary": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
-        "source": "Inside Higher Ed",
-        "published": "2026-12-23T22:00:00+00:00",
-        "stream": "higher",
-        "streams": [
-          "higher"
         ],
         "region": "north_america"
       }
